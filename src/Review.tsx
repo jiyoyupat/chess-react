@@ -385,6 +385,7 @@ export default function Review({
       <div className="boardrow">
         <Board
           id="review-board"
+          animate={active}
           position={fen}
           flipped={flipped}
           player={player}

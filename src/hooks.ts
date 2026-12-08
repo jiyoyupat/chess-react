@@ -12,25 +12,43 @@ import {
 } from './analysis'
 import { loadOpenings, type OpeningDb } from './openings'
 import { playGameEnd, playMove, type MoveSound } from './sound'
-import { ANALYSIS_MS, ENGINE_URL, RATING_COLOR, RATING_ORDER, type Arrow, type Color, type MoveOption } from './helpers'
+import { ENGINE_URL, RATING_COLOR, RATING_ORDER, type Arrow, type Color, type MoveOption } from './helpers'
+
+/** Analysis time per position: more time means a deeper, more reliable evaluation. */
+export const ANALYSIS_LEVELS = [
+  { ms: 400, label: 'Fast' },
+  { ms: 1000, label: 'Normal' },
+  { ms: 2500, label: 'Deep' },
+]
 
 /** One shared analyzer (MultiPV 2, level 20) plus a per-FEN cache of its results. */
 export function useEvals() {
-  const [analyzer, setAnalyzer] = useState<Engine | null>(null)
+  const [analyzer, setAnalyzer] = useState<{ engine: Engine; ms: number } | null>(null)
   const [evals, setEvals] = useState<Record<string, Analysis>>({})
+  const [ms, setMsState] = useState(() => {
+    const saved = Number(localStorage.getItem('analysisMs'))
+    return ANALYSIS_LEVELS.some((l) => l.ms === saved) ? saved : ANALYSIS_LEVELS[0].ms
+  })
   const evalsRef = useRef(evals) // latest evaluations, for async callbacks
   evalsRef.current = evals
   const requested = useRef(new Set<string>())
 
+  // A new analysis time restarts the engine (dropping queued searches) and re-analyzes from scratch.
   useEffect(() => {
     const b = new Engine(ENGINE_URL)
     b.setMultiPv(2) // the second line shows whether the best move was the only good one
-    setAnalyzer(b)
+    setAnalyzer({ engine: b, ms })
     return () => {
       b.terminate()
       requested.current.clear()
     }
-  }, [])
+  }, [ms])
+
+  function setMs(value: number) {
+    localStorage.setItem('analysisMs', String(value))
+    setEvals({})
+    setMsState(value)
+  }
 
   // Analyze every position not yet evaluated (results are cached per FEN).
   const analyze = useCallback(
@@ -44,13 +62,13 @@ export function useEvals() {
           setEvals((p) => ({ ...p, [f]: t }))
           continue
         }
-        analyzer.search(f, ANALYSIS_MS).then((r) => setEvals((p) => ({ ...p, [f]: toAnalysis(f, r) })))
+        analyzer.engine.search(f, analyzer.ms).then((r) => setEvals((p) => ({ ...p, [f]: toAnalysis(f, r) })))
       }
     },
     [analyzer],
   )
 
-  return { evals, evalsRef, analyze }
+  return { evals, evalsRef, analyze, ms, setMs }
 }
 export type EvalStore = ReturnType<typeof useEvals>
 
@@ -117,7 +135,10 @@ export function useMoveOptions(fen: string, game: Chess, evalsRef: { current: Re
       const prevLoss = prev && prevBefore ? moveLoss(prev.color, prevBefore, best) : 0
       const groups = new Map<Rating, MoveOption[]>()
       const all: MoveOption[] = []
+      const seen = new Set<string>() // a search cut off mid-iteration can list the same move on two lines
       for (const l of r.lines) {
+        if (seen.has(l.move)) continue
+        seen.add(l.move)
         const ev = toAnalysis(fen, { move: l.move, score: l.score })
         const review = rateMove(g.turn(), l.move, best, ev, { fen, prevLoss })
         const san = uciToSan(fen, l.move)

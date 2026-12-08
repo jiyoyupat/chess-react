@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import { Icon } from './icons'
 import { isMuted, setMuted } from './sound'
-import { useEvals } from './hooks'
+import { ANALYSIS_LEVELS, useEvals } from './hooks'
 import type { Color } from './helpers'
 import Play from './Play'
 import Review, { type ReviewRequest } from './Review'
@@ -41,6 +41,19 @@ export default function App() {
             </button>
           ))}
         </nav>
+        <select
+          className="depthsel"
+          value={store.ms}
+          onChange={(e) => store.setMs(Number(e.target.value))}
+          title="Analysis time per position: deeper analysis is more reliable but slower"
+          aria-label="Analysis depth"
+        >
+          {ANALYSIS_LEVELS.map((l) => (
+            <option key={l.ms} value={l.ms}>
+              {l.label} ({l.ms / 1000}s)
+            </option>
+          ))}
+        </select>
         <button
           className="soundbtn"
           onClick={() => {
@@ -54,7 +67,7 @@ export default function App() {
         </button>
       </header>
       <div hidden={tab !== 'play'}>
-        <Play store={store} onReview={sendToReview} />
+        <Play store={store} active={tab === 'play'} onReview={sendToReview} />
       </div>
       <div hidden={tab !== 'review'}>
         <Review store={store} active={tab === 'review'} incoming={incoming} />

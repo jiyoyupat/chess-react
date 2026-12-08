@@ -37,6 +37,14 @@
   font-weight: 600;
 }
 
+.depthsel {
+  margin-left: 12px;
+  padding: 4px 6px;
+  font-size: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
 .header .soundbtn {
   display: inline-flex;
   align-items: center;

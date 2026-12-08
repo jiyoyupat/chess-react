@@ -7,6 +7,7 @@ type Square2 = { sourceSquare: string; targetSquare: string | null }
 
 export type BoardProps = {
   id: string // must be unique per mounted board: piece animations look squares up by DOM id
+  animate: boolean // false while the page is hidden: a hidden board has no square size and animating would throw
   position: string | Record<string, { pieceType: string }>
   flipped: boolean
   player: Color
@@ -120,7 +121,7 @@ export function Board(p: BoardProps) {
               left: 3,
               userSelect: 'none',
             },
-            showAnimations: true,
+            showAnimations: p.animate,
             animationDurationInMs: 250,
             allowDragging: p.allowDragging,
           }}

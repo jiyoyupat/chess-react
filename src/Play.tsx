@@ -78,9 +78,11 @@ function editorFen(e: Editor): string {
 
 export default function Play({
   store,
+  active,
   onReview,
 }: {
   store: EvalStore
+  active: boolean
   onReview: (pgn: string, player: Color) => void
 }) {
   const { evals, evalsRef, analyze } = store
@@ -489,6 +491,7 @@ export default function Play({
     <div className="boardrow">
       <Board
         id="play-board"
+        animate={active}
         position={
           editor
             ? Object.fromEntries(Object.entries(editor.pieces).map(([sq, p]) => [sq, { pieceType: p }]))
