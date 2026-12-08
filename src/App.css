@@ -18,6 +18,50 @@
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
 }
 
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-left: 18px;
+}
+
+.tabs button {
+  padding: 5px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.tabs button[aria-selected='true'] {
+  background: rgba(59, 130, 246, 0.25);
+  border-color: #3b82f6;
+  font-weight: 600;
+}
+
+.header .soundbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  margin-left: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #fff;
+  font-weight: 600;
+}
+
+.placeholder {
+  margin: 40px auto;
+  max-width: 420px;
+  opacity: 0.7;
+}
+
 .app h1 {
   margin: 0;
   font-size: 20px;
@@ -74,10 +118,13 @@
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
 }
 
-.badge.best { background: #3b82f6; }
+.badge.book { background: #a88865; }
 .badge.pending { background: #6b7280; }
+.badge.brilliant { background: #3b82f6; }
+.badge.great { background: #3b82f6; }
 .badge.excellent { background: #22b8cf; }
 .badge.good { background: #9aa5b1; }
+.badge.miss { background: #d9a81c; color: #222; }
 .badge.inaccuracy { background: #f5c518; color: #222; }
 .badge.mistake { background: #ff8c1a; }
 .badge.blunder { background: #ff3b3b; }
@@ -271,6 +318,38 @@
 .hint ul {
   margin: 4px 0 0;
   padding-left: 20px;
+}
+
+/* Hint panel under the board: best move, reasoning and threats side by side. */
+.hintwide {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) minmax(0, 2fr) minmax(0, 1.5fr);
+  gap: 20px;
+  margin: 10px 0 0;
+  padding: 12px 0 0;
+  border-left: 0;
+  border-top: 3px solid #ff3b3b;
+  font-size: 14px;
+}
+
+.hintwide.foe {
+  border-top-color: #8b5cf6;
+}
+
+.hintwide section p {
+  margin: 4px 0 0;
+}
+
+.hintwide .hintmove {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .hintwide {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 
 /* Move options: one button per rating, coloured by rating. */
@@ -479,6 +558,18 @@
   color: #3b82f6;
 }
 
+.pgn-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.pgn-actions button {
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
 .moves {
   width: 100%;
   border-collapse: collapse;
@@ -565,19 +656,37 @@
   opacity: 0.6;
 }
 
-.mv.best { color: #3b82f6; }
+.mv.book { color: #a88865; }
+.mv.brilliant { color: #3b82f6; }
+.mv.great { color: #3b82f6; }
 .mv.excellent { color: #22b8cf; }
 .mv.good { color: #9aa5b1; }
+.mv.miss { color: #d9a81c; }
 .mv.inaccuracy { color: #f5c518; }
 .mv.mistake { color: #ff8c1a; }
 .mv.blunder { color: #ff3b3b; }
 
-.mv.best, .mv.excellent, .mv.inaccuracy, .mv.mistake, .mv.blunder {
+.mv.brilliant, .mv.great, .mv.excellent, .mv.miss, .mv.inaccuracy, .mv.mistake, .mv.blunder {
   font-weight: 600;
 }
 
 .mv.pick {
   cursor: pointer;
+}
+
+.moves .varrow td {
+  padding: 2px 6px 4px 18px;
+  font-size: 11px;
+  line-height: 1.8;
+  border-left: 2px solid rgba(128, 128, 128, 0.4);
+}
+
+.varrow .mv {
+  padding: 1px 3px;
+}
+
+.varrow small {
+  opacity: 0.6;
 }
 
 .mv.cur {
@@ -591,4 +700,90 @@
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   font-size: 11px;
   resize: vertical;
+}
+
+/* Game summary: evaluation of the finished game, under the board. */
+.summary {
+  margin: 12px 0 0;
+  padding: 12px 0 0;
+  border-top: 3px solid #3b82f6;
+  text-align: left;
+  font-size: 14px;
+}
+
+.summary-head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.summary-head small {
+  opacity: 0.7;
+}
+
+.summary-head button {
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(0, 1.4fr) minmax(0, 1.4fr);
+  gap: 24px;
+}
+
+.summary-grid ul {
+  margin: 4px 0 12px;
+  padding-left: 18px;
+}
+
+.summary-grid li {
+  margin-bottom: 4px;
+}
+
+.summary-grid p {
+  margin: 4px 0 12px;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4px 0 12px;
+}
+
+.summary-table th {
+  text-align: left;
+  font-size: 12px;
+  opacity: 0.7;
+  padding: 2px 6px;
+}
+
+.summary-table td {
+  padding: 3px 6px;
+}
+
+.summary .bar {
+  height: 4px;
+  margin-top: 2px;
+  border-radius: 2px;
+  background: rgba(128, 128, 128, 0.25);
+  overflow: hidden;
+}
+
+.summary .bar span {
+  display: block;
+  height: 100%;
+  background: #3b82f6;
+}
+
+.summary .bar.foe span {
+  background: #8b5cf6;
+}
+
+@media (max-width: 800px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }

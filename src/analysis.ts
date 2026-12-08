@@ -6,14 +6,27 @@ export type Analysis = {
   cp: number // centipawns; mate scores are converted to +/-10000
   mate: number | null // positive: White mates in n; negative: Black mates in n; 0: already checkmate
   best: string | null // best move (UCI) from this position
+  alt: number | null // centipawns (White's view) of the second best move; null when unknown or only one legal move
 }
 
-export type Rating = 'best' | 'excellent' | 'good' | 'inaccuracy' | 'mistake' | 'blunder'
+export type Rating =
+  | 'book'
+  | 'brilliant'
+  | 'great'
+  | 'excellent'
+  | 'good'
+  | 'miss'
+  | 'inaccuracy'
+  | 'mistake'
+  | 'blunder'
 
 export const RATINGS: Record<Rating, { label: string; symbol: string }> = {
-  best: { label: 'Best', symbol: '★' },
+  book: { label: 'Book', symbol: '≡' },
+  brilliant: { label: 'Brilliant', symbol: '★' },
+  great: { label: 'Great Move', symbol: '!!' },
   excellent: { label: 'Excellent', symbol: '!' },
   good: { label: 'Good', symbol: '✓' },
+  miss: { label: 'Miss', symbol: '—' },
   inaccuracy: { label: 'Inaccuracy', symbol: '?!' },
   mistake: { label: 'Mistake', symbol: '?' },
   blunder: { label: 'Blunder', symbol: '??' },
@@ -21,23 +34,30 @@ export const RATINGS: Record<Rating, { label: string; symbol: string }> = {
 
 const MATE_CP = 10000
 
+function scoreToCp(s: { cp: number; mate: number | null }): number {
+  return s.mate !== null ? Math.sign(s.mate) * MATE_CP : s.cp
+}
+
 export function toAnalysis(fen: string, r: SearchResult): Analysis {
   const sign = fen.split(' ')[1] === 'w' ? 1 : -1
-  const s = r.score
-  if (!s) return { cp: 0, mate: null, best: r.move }
+  // With MultiPV > 1 the last reported score may belong to a lower line, so use line 1 explicitly.
+  const s = r.lines?.[0]?.score ?? r.score
+  if (!s) return { cp: 0, mate: null, best: r.move, alt: null }
+  const second = r.lines?.[1]?.score
+  const alt = second ? sign * scoreToCp(second) : null
   if (s.mate !== null) {
-    return { cp: sign * Math.sign(s.mate) * MATE_CP, mate: sign * s.mate, best: r.move }
+    return { cp: sign * Math.sign(s.mate) * MATE_CP, mate: sign * s.mate, best: r.move, alt }
   }
-  return { cp: sign * s.cp, mate: null, best: r.move }
+  return { cp: sign * s.cp, mate: null, best: r.move, alt }
 }
 
 /** Finished positions do not need engine analysis. */
 export function terminalAnalysis(fen: string): Analysis | null {
   const g = new Chess(fen)
   if (g.isCheckmate()) {
-    return { cp: g.turn() === 'w' ? -MATE_CP : MATE_CP, mate: 0, best: null }
+    return { cp: g.turn() === 'w' ? -MATE_CP : MATE_CP, mate: 0, best: null, alt: null }
   }
-  if (g.isDraw()) return { cp: 0, mate: null, best: null }
+  if (g.isDraw()) return { cp: 0, mate: null, best: null, alt: null }
   return null
 }
 
@@ -48,21 +68,71 @@ export function winPct(cp: number): number {
 
 export type MoveReview = { rating: Rating; loss: number; accuracy: number; best: string | null }
 
+/** Win-chance points (0-100) the mover gave up with a move. */
+export function moveLoss(color: 'w' | 'b', before: Analysis, after: Analysis): number {
+  const sign = color === 'w' ? 1 : -1
+  return Math.max(0, winPct(sign * before.cp) - winPct(sign * after.cp))
+}
+
+/**
+ * True when the move leaves a minor piece or better newly en prise for more than it captures.
+ * Pins are not considered, so this is a heuristic.
+ */
+function isSacrifice(fen: string, uci: string): boolean {
+  const g = new Chess(fen)
+  const mover = g.turn()
+  const hangingBefore = new Set(findThreats(g, mover).map((t) => t.square))
+  let move
+  try {
+    move = g.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] })
+  } catch {
+    return false
+  }
+  const taken = move.captured ? PIECE_VALUE[move.captured] : 0
+  return findThreats(g, mover).some((t) => {
+    const piece = g.get(t.square)
+    if (!piece) return false
+    const wasHanging = t.square === move.to ? hangingBefore.has(move.from) : hangingBefore.has(t.square)
+    return !wasHanging && PIECE_VALUE[piece.type] >= 3 && PIECE_VALUE[piece.type] > taken
+  })
+}
+
+export type RateContext = {
+  fen?: string // position before the move; enables Brilliant detection
+  prevLoss?: number // win-chance points the opponent just gave up with their previous move
+}
+
 export function rateMove(
   color: 'w' | 'b',
   uci: string,
   before: Analysis,
   after: Analysis,
+  ctx: RateContext = {},
 ): MoveReview {
   const sign = color === 'w' ? 1 : -1
-  const loss = Math.max(0, winPct(sign * before.cp) - winPct(sign * after.cp))
+  const beforePct = winPct(sign * before.cp)
+  const loss = moveLoss(color, before, after)
   let rating: Rating
-  if (uci === before.best || loss < 0.5) rating = 'best'
-  else if (loss < 2) rating = 'excellent'
-  else if (loss < 5) rating = 'good'
-  else if (loss < 10) rating = 'inaccuracy'
-  else if (loss < 20) rating = 'mistake'
-  else rating = 'blunder'
+  if (uci === before.best || loss < 2) {
+    rating = 'excellent'
+    // Not already completely winning, and the move did not throw the position away.
+    const notWinning = beforePct < 90
+    const notLosing = winPct(sign * after.cp) >= 40
+    if (notWinning && notLosing && ctx.fen && isSacrifice(ctx.fen, uci)) rating = 'brilliant'
+    else if (
+      notWinning &&
+      uci === before.best &&
+      before.alt !== null &&
+      beforePct - winPct(sign * before.alt) >= 15 // every other move is much worse: an only move
+    ) {
+      rating = 'great'
+    }
+  } else if (loss < 5) rating = 'good'
+  else if (loss < 20) {
+    // The opponent just erred and this move did not make them pay for it.
+    if ((ctx.prevLoss ?? 0) >= 10) rating = 'miss'
+    else rating = loss < 10 ? 'inaccuracy' : 'mistake'
+  } else rating = 'blunder'
   const accuracy = Math.min(100, Math.max(0, 103.1668 * Math.exp(-0.04354 * loss) - 3.1669))
   return { rating, loss, accuracy, best: before.best }
 }
@@ -130,7 +200,11 @@ export function findThreats(game: Chess, color: Color): Threat[] {
  * Heuristic explanation of why a move is good, built from concrete features of the move
  * (captures, checks, threats, development...) plus the engine evaluation when available.
  */
-export function explainMove(fen: string, uci: string, evalNow?: Analysis): string[] {
+export function explainMove(fen: string, uci: string, evalNow?: Analysis, foe = false): string[] {
+  // foe: explain the move of an enemy (they/their) instead of the user (you/your).
+  const my = foe ? 'their' : 'your'
+  const I = foe ? 'they' : 'you'
+  const Cap = foe ? 'They' : 'You'
   const g = new Chess(fen)
   const mover = g.turn()
   const opp: Color = mover === 'w' ? 'b' : 'w'
@@ -146,28 +220,28 @@ export function explainMove(fen: string, uci: string, evalNow?: Analysis): strin
   const name = PIECE_NAME[move.piece]
 
   if (g.isCheckmate()) reasons.push('It delivers checkmate.')
-  else if (g.inCheck()) reasons.push('It gives check, forcing the opponent to respond.')
+  else if (g.inCheck()) reasons.push(foe ? 'It gives check, forcing you to respond.' : 'It gives check, forcing the opponent to respond.')
 
   if (move.captured) {
     const free = g.attackers(move.to, opp).length === 0
     reasons.push(
       free
-        ? `It captures the ${PIECE_NAME[move.captured]} on ${move.to}, and your ${name} is safe there, so you win material.`
+        ? `It captures the ${PIECE_NAME[move.captured]} on ${move.to}, and ${my} ${name} is safe there, so ${I} win material.`
         : `It captures the ${PIECE_NAME[move.captured]} on ${move.to}. The ${name} can be recaptured, but the engine judges the exchange favorable.`,
     )
   }
 
   if (move.isKingsideCastle() || move.isQueensideCastle()) {
-    reasons.push('Castling puts your king in safety and brings a rook toward the center.')
+    reasons.push(`Castling puts ${my} king in safety and brings a rook toward the center.`)
   }
   if (move.promotion) reasons.push(`It promotes the pawn to a ${PIECE_NAME[move.promotion]}.`)
 
   if (threatsBefore.some((t) => t.square === move.from)) {
-    reasons.push(`It moves your ${name} out of danger: on ${move.from} it was under attack.`)
+    reasons.push(`It moves ${my} ${name} out of danger: on ${move.from} it was under attack.`)
   } else {
     const threatsAfter = findThreats(g, mover).map((t) => t.square)
     const fixed = threatsBefore.find((t) => !threatsAfter.includes(t.square))
-    if (fixed) reasons.push(`It resolves the threat against your ${fixed.text.split(' is attacked')[0]}.`)
+    if (fixed) reasons.push(`It resolves the threat against ${my} ${fixed.text.split(' is attacked')[0]}.`)
   }
 
   // Targets the moved piece now attacks that are undefended or worth more than the attacker.
@@ -189,10 +263,10 @@ export function explainMove(fen: string, uci: string, evalNow?: Analysis): strin
   if (plyBefore < 24) {
     const homeRank = mover === 'w' ? '1' : '8'
     if ((move.piece === 'n' || move.piece === 'b') && move.from[1] === homeRank) {
-      reasons.push(`It develops your ${name}, getting a minor piece into the game.`)
+      reasons.push(`It develops ${my} ${name}, getting a minor piece into the game.`)
     }
     if (move.piece === 'p' && ['d4', 'e4', 'd5', 'e5'].includes(move.to)) {
-      reasons.push('It claims central space, which gives your pieces more room.')
+      reasons.push(`It claims central space, which gives ${my} pieces more room.`)
     } else if (move.piece === 'p' && ['c4', 'c5', 'f4', 'f5'].includes(move.to)) {
       reasons.push('It fights for the center from the side.')
     }
@@ -203,20 +277,22 @@ export function explainMove(fen: string, uci: string, evalNow?: Analysis): strin
     if (evalNow.mate !== null && evalNow.mate !== 0) {
       reasons.push(
         sign * evalNow.mate > 0
-          ? `The engine sees a forced checkmate in ${Math.abs(evalNow.mate)}.`
-          : `You are facing a forced mate in ${Math.abs(evalNow.mate)}; this move holds out the longest.`,
+          ? foe
+            ? `They have a forced checkmate in ${Math.abs(evalNow.mate)}.`
+            : `The engine sees a forced checkmate in ${Math.abs(evalNow.mate)}.`
+          : `${Cap} are facing a forced mate in ${Math.abs(evalNow.mate)}; this move holds out the longest.`,
       )
     } else if (evalNow.mate === null) {
       const v = (sign * evalNow.cp) / 100
       if (Math.abs(v) < 0.3) reasons.push('The position is roughly equal; this keeps the balance.')
-      else if (v > 0) reasons.push(`You are better (+${v.toFixed(2)}); this move keeps your advantage.`)
-      else reasons.push(`You are worse (${v.toFixed(2)}); this is the most resilient defense.`)
+      else if (v > 0) reasons.push(`${Cap} are better (+${v.toFixed(2)}); this move keeps ${my} advantage.`)
+      else reasons.push(`${Cap} are worse (${v.toFixed(2)}); this is the most resilient defense.`)
     }
   }
 
   if (reasons.length === 0) {
     reasons.push(
-      'A quiet positional move: no tactics, but the engine prefers the better placement of your pieces and pawn structure.',
+      `A quiet positional move: no tactics, but the engine prefers the better placement of ${my} pieces and pawn structure.`,
     )
   }
   return reasons

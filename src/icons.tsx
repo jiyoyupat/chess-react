@@ -83,6 +83,13 @@ const PATHS = {
       <path d="M3 3l18 18" />
     </>
   ),
+  mainLine: (
+    <>
+      <path d="M7 3v18" />
+      <path d="M7 15c0-5 10-2 10-8" strokeDasharray="2.5 3" />
+      <circle cx="17" cy="5" r="2" />
+    </>
+  ),
   white: <circle cx="12" cy="12" r="7" fill="#fff" />,
   black: <circle cx="12" cy="12" r="7" fill="#222" />,
 }

@@ -1,0 +1,131 @@
+import type { CSSProperties } from 'react'
+import { Chessboard } from 'react-chessboard'
+import { RATINGS, formatEval, winPct, type Analysis, type Rating } from './analysis'
+import { GLYPH, PROMOTIONS, type Arrow, type Color, type PromotionPiece } from './helpers'
+
+type Square2 = { sourceSquare: string; targetSquare: string | null }
+
+export type BoardProps = {
+  id: string // must be unique per mounted board: piece animations look squares up by DOM id
+  position: string | Record<string, { pieceType: string }>
+  flipped: boolean
+  player: Color
+  mine: string[] // pieces captured by `player`
+  theirs: string[] // pieces captured by the opponent
+  lead: number // material balance from `player`'s view
+  current: Analysis | undefined // evaluation of the shown position
+  hideEval?: boolean
+  badge: { square: string; rating: Rating | 'pending' } | null
+  promo: { from: string; to: string; color: Color } | null
+  onPromote: (from: string, to: string, piece: PromotionPiece) => void
+  onCancelPromo: () => void
+  squareStyles: Record<string, CSSProperties>
+  arrows: Arrow[]
+  allowDragging: boolean
+  onPieceDrop: (a: Square2) => boolean
+  onPieceDrag?: (a: { square: string | null }) => void
+  onSquareClick: (a: { square: string }) => void
+}
+
+/** Captured-pieces column, evaluation bar and the board itself (three siblings of the `.boardrow`). */
+export function Board(p: BoardProps) {
+  const opponent: Color = p.player === 'w' ? 'b' : 'w'
+  const whitePct = p.current ? winPct(p.current.cp) : 50
+  const { badge, promo } = p
+  return (
+    <>
+      <div className="captured" aria-label="Captured pieces">
+        <div className="capgroup" title={`Captured by ${opponent === 'w' ? 'White' : 'Black'}`}>
+          {p.theirs.map((x, i) => (
+            <span key={i}>{GLYPH[p.player][x]}</span>
+          ))}
+          {p.lead < 0 && <small>+{-p.lead}</small>}
+        </div>
+        <div className="capgroup" title={`Captured by ${p.player === 'w' ? 'White' : 'Black'}`}>
+          {p.mine.map((x, i) => (
+            <span key={i}>{GLYPH[opponent][x]}</span>
+          ))}
+          {p.lead > 0 && <small>+{p.lead}</small>}
+        </div>
+      </div>
+      <div
+        className={`evalbar${p.flipped ? ' flipped' : ''}`}
+        title="Position evaluation"
+        style={p.hideEval ? { visibility: 'hidden' } : undefined}
+      >
+        <div className="evalfill" style={{ height: `${whitePct}%` }} />
+        <span
+          className={`evaltext${whitePct >= 50 !== p.flipped ? '' : ' top'}${whitePct >= 50 ? '' : ' blackside'}`}
+        >
+          {formatEval(p.current)}
+        </span>
+      </div>
+      <div className="board">
+        {badge && (
+          <div
+            className="badgecell"
+            style={{
+              left: `${(p.flipped ? 7 - 'abcdefgh'.indexOf(badge.square[0]) : 'abcdefgh'.indexOf(badge.square[0])) * 12.5}%`,
+              top: `${(p.flipped ? Number(badge.square[1]) - 1 : 8 - Number(badge.square[1])) * 12.5}%`,
+            }}
+          >
+            <span
+              className={`badge ${badge.rating}`}
+              title={badge.rating === 'pending' ? 'Analyzing…' : RATINGS[badge.rating].label}
+            >
+              {badge.rating === 'pending' ? '…' : RATINGS[badge.rating].symbol}
+            </span>
+          </div>
+        )}
+        {promo && (
+          <div className="promo" role="dialog" aria-label="Choose promotion piece">
+            <strong>Promote to:</strong>
+            <div className="promo-options">
+              {PROMOTIONS.map((o) => (
+                <button key={o.piece} title={o.label} onClick={() => p.onPromote(promo.from, promo.to, o.piece)}>
+                  <span className="glyph">{promo.color === 'w' ? o.white : o.black}</span>
+                  <span>{o.label}</span>
+                </button>
+              ))}
+            </div>
+            <button onClick={p.onCancelPromo}>Cancel</button>
+          </div>
+        )}
+        <Chessboard
+          options={{
+            id: p.id,
+            position: p.position,
+            boardOrientation: p.flipped ? 'black' : 'white',
+            onPieceDrop: p.onPieceDrop,
+            onPieceDrag: p.onPieceDrag,
+            onSquareClick: p.onSquareClick,
+            squareStyles: p.squareStyles,
+            arrows: p.arrows,
+            allowDragOffBoard: true,
+            lightSquareNotationStyle: { color: '#6b3f1d' },
+            darkSquareNotationStyle: { color: '#fff6e5' },
+            alphaNotationStyle: {
+              fontWeight: 900,
+              fontSize: 15,
+              position: 'absolute',
+              bottom: 1,
+              right: 4,
+              userSelect: 'none',
+            },
+            numericNotationStyle: {
+              fontWeight: 900,
+              fontSize: 15,
+              position: 'absolute',
+              top: 2,
+              left: 3,
+              userSelect: 'none',
+            },
+            showAnimations: true,
+            animationDurationInMs: 250,
+            allowDragging: p.allowDragging,
+          }}
+        />
+      </div>
+    </>
+  )
+}
