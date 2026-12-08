@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 import { Chess, type Move, type Square } from 'chess.js'
 import { Engine } from './engine'
 import { RATINGS, explainMove, findThreats, formatEval, uciToSan, type Rating } from './analysis'
-import { LINES, plain } from './trainer'
 import { Icon } from './icons'
 import { Rich } from './Rich'
 import { Board } from './Board'
@@ -98,9 +97,6 @@ export default function Play({
   const [hintFen, setHintFen] = useState<string | null>(null) // position the hint was requested for
   const sideRef = useRef<HTMLDivElement>(null)
   const [flip, setFlip] = useState(false)
-  const [training, setTraining] = useState<{ line: number; mistakes: number } | null>(null)
-  const [pick, setPick] = useState(0) // opening selected in the trainer dropdown
-  const [notice, setNotice] = useState<string | null>(null) // trainer feedback
   const [pendingPromo, setPendingPromo] = useState<{ from: string; to: string } | null>(null)
   const [practice, setPractice] = useState(() => localStorage.getItem('practice') === '1')
   const book = useOpenings()
@@ -115,9 +111,6 @@ export default function Play({
   const hideAnalysis = practice && !isOver // practice mode: analysis is revealed when the game ends
   const mover = override ? game.turn() : player // whose pieces you can move right now
   const engineTurn = !isOver && !override && !editor && game.turn() !== player
-  const ply = game.history().length
-  const line = training ? LINES[training.line] : null
-  const inLine = line !== null && ply < line.moves.length // still following the book line
   const opts = useMoveOptions(fen, game, evalsRef, !isOver && !editor && game.turn() === mover)
 
   useEffect(() => {
@@ -130,18 +123,10 @@ export default function Play({
     engine?.setSkill(skill)
   }, [engine, skill])
 
-  // Computer's turn: play the book move while training, otherwise ask Stockfish.
+  // Computer's turn: ask Stockfish.
   // The result is ignored if the state has changed in the meantime.
   useEffect(() => {
     if (!engineTurn) return
-    if (inLine && line) {
-      const timer = setTimeout(() => {
-        gameRef.current.move(line.moves[gameRef.current.history().length])
-        setRedoStack([])
-        setFen(gameRef.current.fen())
-      }, botDelay())
-      return () => clearTimeout(timer)
-    }
     if (!engine) return
     let cancelled = false
     let timer: ReturnType<typeof setTimeout> | undefined
@@ -164,7 +149,7 @@ export default function Play({
       cancelled = true
       clearTimeout(timer)
     }
-  }, [engine, engineTurn, fen, inLine, line])
+  }, [engine, engineTurn, fen])
 
   useEffect(() => {
     const g = game.history({ verbose: true })
@@ -191,19 +176,10 @@ export default function Play({
       return false
     }
     try {
-      const m = game.move({ from, to, promotion })
-      if (m.color === player && inLine && line && plain(m.san) !== plain(line.moves[ply])) {
-        game.undo()
-        setTraining((t) => t && { ...t, mistakes: t.mistakes + 1 })
-        setNotice(`${m.san} is not the book move. Try again (Hint shows the book move).`)
-        setSelected(null)
-        setPendingPromo(null)
-        return false
-      }
+      game.move({ from, to, promotion })
     } catch {
       return false
     }
-    setNotice(null)
     setSelected(null)
     setPendingPromo(null)
     setRedoStack([])
@@ -239,8 +215,6 @@ export default function Play({
     setRedoStack([])
     setSelected(null)
     setPendingPromo(null)
-    setTraining(null)
-    setNotice(null)
     setPlayer(color)
     setFlip(false)
     setFen(gameRef.current.fen())
@@ -254,26 +228,6 @@ export default function Play({
     setHintFen(null)
     opts.reset()
     setRedoStack([])
-  }
-
-  function startTraining(lineIndex: number, color: Color) {
-    gameRef.current = new Chess()
-    setCustom(false)
-    setEditor(null)
-    setRedoStack([])
-    setSelected(null)
-    setPendingPromo(null)
-    setHintFen(null)
-    setNotice(null)
-    setTraining({ line: lineIndex, mistakes: 0 })
-    setPlayer(color)
-    setFlip(false)
-    setFen(gameRef.current.fen())
-  }
-
-  function stopTraining() {
-    setTraining(null)
-    setNotice(null)
   }
 
   function startEditor() {
@@ -354,8 +308,6 @@ export default function Play({
     setSelected(null)
     setPendingPromo(null)
     setHintFen(null)
-    setNotice(null)
-    setTraining(null)
     setRedoStack([])
     setFen(g.fen())
   }
@@ -390,20 +342,9 @@ export default function Play({
   const history = game.history({ verbose: true })
   const showHint = hintFen === fen && !isOver && game.turn() === mover
   const threats = showHint ? findThreats(game, mover) : []
-  const hintBook = showHint && inLine && line ? line.moves[ply] : null
-  let hintBest: string | null = null
-  if (hintBook) {
-    try {
-      const m = new Chess(fen).move(hintBook)
-      hintBest = m.from + m.to + (m.promotion ?? '')
-    } catch {
-      hintBest = null
-    }
-  } else if (showHint) {
-    hintBest = evals[fen]?.best ?? null
-  }
-  const hintSan = hintBook ?? (hintBest ? uciToSan(fen, hintBest) : null)
-  const hintWhy = hintBest ? explainMove(fen, hintBest, hintBook ? undefined : evals[fen]) : []
+  const hintBest = showHint ? (evals[fen]?.best ?? null) : null
+  const hintSan = hintBest ? uciToSan(fen, hintBest) : null
+  const hintWhy = hintBest ? explainMove(fen, hintBest, evals[fen]) : []
 
   const squareStyles = buildSquareStyles({
     game,
@@ -456,7 +397,7 @@ export default function Play({
       setPgnCopied(true)
       setTimeout(() => setPgnCopied(false), 1500)
     } catch {
-      setNotice('Could not copy to the clipboard. Use Download PGN instead.')
+      alert('Could not copy to the clipboard. Use Download PGN instead.')
     }
   }
 
@@ -553,7 +494,7 @@ export default function Play({
                 </button>
                 <button
                   onClick={switchSide}
-                  disabled={training !== null || editor !== null}
+                  disabled={editor !== null}
                   title="Switch sides: keep the current position and play the other color"
                   aria-label="Switch sides"
                 >
@@ -689,38 +630,6 @@ export default function Play({
                 {editor.error && <p className="notice">{editor.error}</p>}
               </div>
             )}
-            <div className="trainer">
-              <strong>Opening trainer</strong>
-              {training && line ? (
-                <>
-                  <p>
-                    {line.name}:{' '}
-                    {inLine
-                      ? `move ${Math.floor(ply / 2) + 1} of ${Math.ceil(line.moves.length / 2)}`
-                      : 'line complete! Keep playing or pick another opening.'}{' '}
-                    · mistakes: {training.mistakes}
-                  </p>
-                  {notice && (
-                    <p className="notice">
-                      <Rich text={notice} />
-                    </p>
-                  )}
-                  <button onClick={stopTraining}>{inLine ? 'Stop training' : 'Finish'}</button>
-                </>
-              ) : (
-                <div className="controls">
-                  <select value={pick} onChange={(e) => setPick(Number(e.target.value))}>
-                    {LINES.map((l, i) => (
-                      <option key={l.name} value={i}>
-                        {l.name}
-                      </option>
-                    ))}
-                  </select>
-                  <button onClick={() => startTraining(pick, 'w')}>Train as White</button>
-                  <button onClick={() => startTraining(pick, 'b')}>Train as Black</button>
-                </div>
-              )}
-            </div>
             {feedback && !hideAnalysis && (
               <p className="feedback">
                 <Rich text={feedback} />
@@ -781,7 +690,7 @@ export default function Play({
       </aside>
     </div>
     {showHint && (
-      <HintPanel foe={false} book={hintBook !== null} san={hintSan} best={hintBest} why={hintWhy} threats={threats} />
+      <HintPanel foe={false} book={false} san={hintSan} best={hintBest} why={hintWhy} threats={threats} />
     )}
     </>
   )

@@ -6,13 +6,18 @@ import { ANALYSIS_LEVELS, useEvals } from './hooks'
 import type { Color } from './helpers'
 import Play from './Play'
 import Review, { type ReviewRequest } from './Review'
+import Train from './Train'
+import Puzzles from './Puzzles'
+import Traps from './Traps'
 
-type Tab = 'play' | 'review' | 'train'
+type Tab = 'play' | 'review' | 'train' | 'puzzles' | 'traps'
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'play', label: 'Play' },
   { id: 'review', label: 'Review' },
-  { id: 'train', label: 'Train' },
+  { id: 'train', label: 'Train to 1k' },
+  { id: 'puzzles', label: 'Puzzles' },
+  { id: 'traps', label: 'Traps' },
 ]
 
 export default function App() {
@@ -73,7 +78,13 @@ export default function App() {
         <Review store={store} active={tab === 'review'} incoming={incoming} />
       </div>
       <div hidden={tab !== 'train'}>
-        <p className="placeholder">Train: coming soon.</p>
+        <Train store={store} active={tab === 'train'} onReview={sendToReview} />
+      </div>
+      <div hidden={tab !== 'puzzles'}>
+        <Puzzles active={tab === 'puzzles'} />
+      </div>
+      <div hidden={tab !== 'traps'}>
+        <Traps active={tab === 'traps'} />
       </div>
     </main>
   )
