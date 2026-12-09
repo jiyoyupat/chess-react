@@ -98,6 +98,43 @@ button.primary {
   aspect-ratio: 1;
 }
 
+/* Smooth piece slide: the library only sets a duration (default "ease"). */
+.board [data-piece] {
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform;
+  position: relative;
+  z-index: 2;
+}
+
+.board [data-piece] img {
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.2));
+}
+
+/* Faint hover tint on the square under the pointer (below the piece). */
+.board [data-square]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0);
+  transition: background 0.15s ease;
+  pointer-events: none;
+}
+
+@media not all and (hover: none) {
+  .board [data-square]:hover::after {
+    background: rgba(255, 255, 255, 0.2);
+  }
+  .board.fog [data-square]:hover::after {
+    background: rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* Review: a misty veil over the squares while you are off the PGN (custom branch). */
+.board.fog [data-square]::after {
+  background: rgba(255, 255, 255, 0.32);
+  transition-duration: 0.35s;
+}
+
 /* Move-quality badge, anchored to the top-right corner of the destination square. */
 .badgecell {
   position: absolute;

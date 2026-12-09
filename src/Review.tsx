@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { Chess, type Square } from 'chess.js'
-import { RATINGS, explainMove, findThreats, formatEval, uciToSan, type Rating } from './analysis'
+import { RATINGS, explainMove, explainPlayed, findThreats, formatEval, uciToSan, type Rating } from './analysis'
 import { Icon } from './icons'
 import { Rich } from './Rich'
 import { Board } from './Board'
@@ -26,6 +26,7 @@ import {
   capturedPieces,
   dedupeArrows,
   estimateElo,
+  RATING_COLOR,
   type Arrow,
   type Color,
   type PromotionPiece,
@@ -254,6 +255,8 @@ export default function Review({
   // Feedback for the last move played.
   let feedback: string | null = null
   let badge: { square: string; rating: Rating | 'pending' } | null = null
+  let why: string[] = [] // why the last move got its rating
+  let whyRating: Rating | null = null
   if (history.length > 0) {
     const i = history.length - 1
     const r = reviews[i]
@@ -263,6 +266,12 @@ export default function Review({
       const { label, symbol } = RATINGS[r.rating]
       feedback = `${history[i].color === player ? 'You: ' : 'Opponent: '}${history[i].san} ${symbol} ${label}`
       badge = { square: history[i].to, rating: r.rating }
+      const before = evals[history[i].before]
+      const after = evals[history[i].after]
+      if (before && after) {
+        why = explainPlayed(history[i], before, after, r, history[i].color !== player)
+        whyRating = r.rating
+      }
       if (r.best) {
         const played = history[i].from + history[i].to + (history[i].promotion ?? '')
         const san = played === r.best ? null : uciToSan(history[i].before, r.best)
@@ -386,6 +395,7 @@ export default function Review({
         <Board
           id="review-board"
           animate={active}
+          fog={review !== null && review.cur !== 0 && !mainIds.includes(review.cur)}
           position={fen}
           flipped={flipped}
           player={player}
@@ -536,6 +546,18 @@ export default function Review({
                 <p className="feedback">
                   <Rich text={feedback} />
                 </p>
+              )}
+              {whyRating && why.length > 0 && (
+                <div className="hint why" style={{ borderLeftColor: RATING_COLOR[whyRating] }}>
+                  <strong>{['brilliant', 'great', 'excellent', 'good'].includes(whyRating) ? 'Why it works' : 'What went wrong'}</strong>
+                  <ul>
+                    {why.map((t) => (
+                      <li key={t}>
+                        <Rich text={t} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               )}
               {opts.show && <OptionsPanel opts={opts} />}
               {info && <OpeningPanel info={info} />}

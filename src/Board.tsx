@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react'
 import { Chessboard } from 'react-chessboard'
 import { RATINGS, formatEval, winPct, type Analysis, type Rating } from './analysis'
 import { GLYPH, PROMOTIONS, type Arrow, type Color, type PromotionPiece } from './helpers'
+import { PIECES } from './pieces'
 
 type Square2 = { sourceSquare: string; targetSquare: string | null }
 
@@ -16,6 +17,7 @@ export type BoardProps = {
   lead: number // material balance from `player`'s view
   current: Analysis | undefined // evaluation of the shown position
   hideEval?: boolean
+  fog?: boolean // hazy squares: the position is off the imported PGN (custom branch)
   badge: { square: string; rating: Rating | 'pending' } | null
   promo: { from: string; to: string; color: Color } | null
   onPromote: (from: string, to: string, piece: PromotionPiece) => void
@@ -61,7 +63,7 @@ export function Board(p: BoardProps) {
           {formatEval(p.current)}
         </span>
       </div>
-      <div className="board">
+      <div className={`board${p.fog ? ' fog' : ''}`}>
         {badge && (
           <div
             className="badgecell"
@@ -121,8 +123,10 @@ export function Board(p: BoardProps) {
               left: 3,
               userSelect: 'none',
             },
+            pieces: PIECES,
+            dropSquareStyle: { boxShadow: 'inset 0 0 0 4px rgba(255, 255, 255, 0.6)' },
             showAnimations: p.animate,
-            animationDurationInMs: 250,
+            animationDurationInMs: 360,
             allowDragging: p.allowDragging,
           }}
         />

@@ -1,4 +1,4 @@
-import { Chess, type Color, type PieceSymbol, type Square } from 'chess.js'
+import { Chess, type Color, type Move, type PieceSymbol, type Square } from 'chess.js'
 import type { SearchResult } from './engine'
 
 /** Position evaluation from White's point of view. */
@@ -296,4 +296,105 @@ export function explainMove(fen: string, uci: string, evalNow?: Analysis, foe = 
     )
   }
   return reasons
+}
+
+const GOOD_RATINGS: Rating[] = ['brilliant', 'great', 'excellent', 'good']
+
+/**
+ * Explains an already played move: why it is good, or what went wrong with it
+ * (inaccuracy, mistake, blunder, miss). Built from the engine evaluations before and
+ * after the move plus concrete board features, so it is a heuristic. `foe`: the move
+ * was played by the opponent of the user.
+ */
+export function explainPlayed(m: Move, before: Analysis, after: Analysis, rv: MoveReview, foe: boolean): string[] {
+  if (rv.rating === 'book') return []
+  const uci = m.from + m.to + (m.promotion ?? '')
+  const my = foe ? 'their' : 'your'
+  const bestSan = before.best && before.best !== uci ? uciToSan(m.before, before.best) : null
+
+  if (GOOD_RATINGS.includes(rv.rating)) {
+    const out: string[] = []
+    if (rv.rating === 'brilliant') {
+      out.push('It gives up material, but the engine shows the resulting position is still good.')
+    } else if (rv.rating === 'great') {
+      out.push('It is the only move that keeps the position under control; the alternatives are clearly worse.')
+    } else if (rv.rating === 'good' && bestSan) {
+      out.push(`Not the engine's top choice (${bestSan}), but it gives up very little.`)
+    }
+    return [...out, ...explainMove(m.before, uci, before, foe)].slice(0, 3)
+  }
+
+  const sign = m.color === 'w' ? 1 : -1
+  const pct = (a: Analysis) => Math.round(winPct(sign * a.cp))
+  const out: string[] = []
+  const mateAfter = after.mate !== null && after.mate !== 0 ? sign * after.mate : null
+  const mateBefore = before.mate !== null && before.mate !== 0 ? sign * before.mate : null
+
+  if (rv.rating === 'miss') {
+    out.push(
+      foe
+        ? 'Your previous move was an error, but this move does not take advantage of it.'
+        : "The opponent's previous move was an error, but this move does not take advantage of it.",
+    )
+  }
+  out.push(
+    `${foe ? 'Their' : 'Your'} winning chances fell from ${pct(before)}% to ${pct(after)}% (eval ${formatEval(before)} → ${formatEval(after)}, from White's side).`,
+  )
+
+  if (mateAfter !== null && mateAfter < 0) {
+    out.push(`It allows a forced checkmate in ${Math.abs(mateAfter)}.`)
+  } else if (mateBefore !== null && mateBefore > 0 && !(mateAfter !== null && mateAfter > 0)) {
+    out.push(`It lets a forced checkmate in ${mateBefore} slip away.`)
+  }
+
+  // The best reply: what punishes the move.
+  const g = new Chess(m.after)
+  const hangs = findThreats(g, m.color)
+  const hangsBefore = findThreats(new Chess(m.before), m.color)
+  const g2 = new Chess(m.after)
+  let rep: Move | null = null
+  if (after.best && after.mate !== 0) {
+    try {
+      rep = g2.move({ from: after.best.slice(0, 2), to: after.best.slice(2, 4), promotion: after.best[4] })
+    } catch {
+      rep = null
+    }
+  }
+  const punish = foe ? 'You can punish it with' : 'The opponent can punish it with'
+  if (rep && !g2.isCheckmate()) {
+    if (rep.captured) {
+      const wins = g2.attackers(rep.to, m.color).length === 0 || PIECE_VALUE[rep.captured] > PIECE_VALUE[rep.piece]
+      out.push(`${punish} ${rep.san}, ${wins ? 'winning' : 'trading off'} ${my} ${PIECE_NAME[rep.captured]} on ${rep.to}.`)
+    } else if (g2.inCheck()) {
+      out.push(`${punish} ${rep.san}, giving check.`)
+    } else {
+      const fresh = findThreats(g2, m.color).find((t) => !hangs.some((h) => h.square === t.square))
+      const target = fresh ? g2.get(fresh.square) : null
+      out.push(
+        fresh && target
+          ? `${punish} ${rep.san}, attacking ${my} ${PIECE_NAME[target.type]} on ${fresh.square}.`
+          : `${punish} ${rep.san}.`,
+      )
+    }
+  }
+
+  // Pieces this move leaves en prise (or an existing threat it ignores).
+  for (const t of hangs) {
+    if (rep?.captured && t.square === rep.to) continue
+    const already = hangsBefore.some((b) => b.square === t.square || (t.square === m.to && b.square === m.from))
+    out.push(already ? `It does not deal with the threat: ${my} ${t.text}.` : `After it, ${my} ${t.text}.`)
+    if (out.length >= 5) break
+  }
+
+  // What was better.
+  if (bestSan) {
+    let better = `Better was ${bestSan}.`
+    if (mateBefore !== null && mateBefore > 0) better = `Better was ${bestSan}, a forced checkmate in ${mateBefore}.`
+    else {
+      const first = explainMove(m.before, before.best!, undefined, foe)[0]
+      if (first && !first.startsWith('A quiet')) better += ` ${first}`
+    }
+    out.push(better)
+  }
+  return out.slice(0, 6)
 }
