@@ -4,6 +4,7 @@ import { RATINGS, explainMove, explainPlayed, findThreats, formatEval, uciToSan,
 import { Icon } from './icons'
 import { Rich } from './Rich'
 import { Board } from './Board'
+import { GameFinder } from './GameFinder'
 import { HintPanel, OpeningPanel, OptionsPanel, SummaryPanel } from './panels'
 import { bookPositions, findOpening, makeRater } from './rating'
 import {
@@ -416,7 +417,7 @@ export default function Review({
         />
         <aside className="side">
           <div className="sidebox">
-            <div className="info">
+            <div className={`info${review ? '' : ' full'}`}>
               <div className="pinned">
                 <p className="status">
                   {review ? `Reviewing: move ${ply} of ${lineMoves.length}` : 'Import a game to review it.'}
@@ -485,6 +486,7 @@ export default function Review({
                     {review && <button onClick={() => setImportOpen(false)}>Cancel</button>}
                   </div>
                   {pgnError && <p className="notice">{pgnError}</p>}
+                  <GameFinder onPick={(pgn, color) => load(pgn, color)} />
                 </div>
               )}
               {review && (
