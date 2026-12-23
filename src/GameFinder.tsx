@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { fetchGames, type FoundGame, type Site } from './gameSource'
+import { fetchChessComGame, fetchGames, type FoundGame, type Site } from './gameSource'
 import type { Color } from './helpers'
 
 const SITE_NAME: Record<Site, string> = { chesscom: 'Chess.com', lichess: 'Lichess' }
@@ -18,7 +18,11 @@ export function GameFinder({ onPick }: { onPick: (pgn: string, color: Color) => 
   const [games, setGames] = useState<FoundGame[] | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [gameId, setGameId] = useState('')
+  const [idLoading, setIdLoading] = useState(false)
+  const [idError, setIdError] = useState<string | null>(null)
   const abort = useRef<AbortController | null>(null)
+  const abortId = useRef<AbortController | null>(null)
 
   async function search() {
     const name = user.trim()
@@ -44,8 +48,50 @@ export function GameFinder({ onPick }: { onPick: (pgn: string, color: Color) => 
     }
   }
 
+  async function fetchById() {
+    const input = gameId.trim()
+    if (!input) return
+    abortId.current?.abort()
+    const ctl = new AbortController()
+    abortId.current = ctl
+    setIdLoading(true)
+    setIdError(null)
+    try {
+      const g = await fetchChessComGame(input, user.trim(), ctl.signal)
+      if (ctl.signal.aborted) return
+      onPick(g.pgn, g.color)
+    } catch (e) {
+      if (ctl.signal.aborted) return
+      setIdError(e instanceof Error ? e.message : 'Could not fetch the game.')
+    } finally {
+      if (abortId.current === ctl) setIdLoading(false)
+    }
+  }
+
   return (
     <div className="finder">
+      <strong>Fetch a Chess.com game by ID or link</strong>
+      <form
+        className="controls"
+        onSubmit={(e) => {
+          e.preventDefault()
+          void fetchById()
+        }}
+      >
+        <input
+          value={gameId}
+          onChange={(e) => setGameId(e.target.value)}
+          placeholder="game ID or chess.com/game/live/…"
+          aria-label="Chess.com game ID or link"
+          autoCapitalize="off"
+          autoCorrect="off"
+          spellCheck={false}
+        />
+        <button className="primary" type="submit" disabled={!gameId.trim() || idLoading}>
+          {idLoading ? 'Loading…' : 'Fetch'}
+        </button>
+      </form>
+      {idError && <p className="notice">{idError}</p>}
       <strong>Fetch games by username</strong>
       <form
         className="controls"

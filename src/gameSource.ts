@@ -50,7 +50,7 @@ async function getJson<T>(url: string, signal: AbortSignal, notFound: string): P
   return res.json() as Promise<T>
 }
 
-type ChessComGame = { pgn?: string; rules?: string; time_class?: string }
+type ChessComGame = { pgn?: string; url?: string; rules?: string; time_class?: string }
 
 /** The latest games, newest first, from the Chess.com public API (month archives, newest month first). */
 async function fromChessCom(user: string, signal: AbortSignal): Promise<FoundGame[]> {
@@ -107,6 +107,60 @@ async function fromLichess(user: string, signal: AbortSignal): Promise<FoundGame
     if (game) out.push(game)
   }
   return out
+}
+
+/** The numeric game id from a Chess.com game link or a bare id, or null when it is neither. */
+export function parseChessComGameId(input: string): string | null {
+  const s = input.trim()
+  if (/^\d+$/.test(s)) return s
+  return s.match(/chess\.com\/(?:[a-z]{2}(?:-[A-Z]{2})?\/)?(?:analysis\/)?game\/(?:live|daily)\/(\d+)/i)?.[1] ?? null
+}
+
+type ChessComCallback = { game?: { pgnHeaders?: { White?: string; Black?: string; Date?: string } } }
+
+/** One Chess.com game by its id (or link). `me` decides which side is "yours" when it is one of the players. */
+export async function fetchChessComGame(input: string, me: string, signal: AbortSignal): Promise<FoundGame> {
+  const id = parseChessComGameId(input)
+  if (!id) throw new Error('Enter a Chess.com game link or numeric game ID.')
+  const notFound = 'No Chess.com game with this ID.'
+  // The public API has no lookup by id: the callback tells who played and when, the player's monthly archive has the PGN.
+  let info: ChessComCallback
+  try {
+    info = await getJson<ChessComCallback>(`https://www.chess.com/callback/live/game/${id}`, signal, notFound)
+  } catch (e) {
+    if (!(e instanceof Error) || e.message !== notFound) throw e
+    info = await getJson<ChessComCallback>(`https://www.chess.com/callback/daily/game/${id}`, signal, notFound)
+  }
+  const h = info.game?.pgnHeaders
+  const player = h?.White || h?.Black
+  const date = h?.Date?.match(/^(\d{4})\.(\d{2})\./)
+  if (!player || !date) throw new Error(notFound)
+  const year = Number(date[1])
+  const month = Number(date[2])
+  const months = [[year, month]]
+  // Dates in the headers are not always in the archive's (UTC) month; also check the neighbours.
+  months.push(month === 12 ? [year + 1, 1] : [year, month + 1], month === 1 ? [year - 1, 12] : [year, month - 1])
+  const name = encodeURIComponent(player.toLowerCase())
+  for (const [y, m] of months) {
+    let games: ChessComGame[]
+    try {
+      ;({ games } = await getJson<{ games: ChessComGame[] }>(
+        `https://api.chess.com/pub/player/${name}/games/${y}/${String(m).padStart(2, '0')}`,
+        signal,
+        notFound,
+      ))
+    } catch (e) {
+      if (e instanceof Error && e.message === notFound) continue
+      throw e
+    }
+    const hit = games.find((g) => g.pgn && g.url?.match(/\/(\d+)\/?$/)?.[1] === id)
+    if (!hit?.pgn) continue
+    if (hit.rules !== 'chess') throw new Error('Only standard chess games are supported.')
+    const isMe = header(hit.pgn, 'Black').toLowerCase() === me.toLowerCase()
+    const game = toGame(hit.pgn, isMe ? me : header(hit.pgn, 'White'), hit.time_class ?? '')
+    if (game) return game
+  }
+  throw new Error(notFound)
 }
 
 export function fetchGames(site: Site, user: string, signal: AbortSignal): Promise<FoundGame[]> {
