@@ -1,0 +1,1139 @@
+{
+  "name": "Reti",
+  "author": "Lukasz Jarmula",
+  "color": "w",
+  "notes": {
+    "Nf3": {
+      "text": "1.Nf3 is the Reti. White develops the knight, controls e5 and d4, and keeps the pawn structure flexible. about +0.3.",
+      "arrows": [
+        "f3e5:blue",
+        "f3d4:blue"
+      ]
+    },
+    "Nf3 d5": {
+      "text": "1...d5 takes the center. about +0.3.",
+      "arrows": [
+        "d5c4:blue",
+        "d5e4:blue"
+      ]
+    },
+    "Nf3 d5 g3": {
+      "text": "2.g3 prepares Bg2 so that the bishop pressures the d5-pawn and the long diagonal. about +0.2.",
+      "arrows": [
+        "f1g2:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6": {
+      "text": "2...Nf6 develops the knight and adds pressure on d5 and e4. about +0.2.",
+      "arrows": [
+        "f6d5:blue",
+        "f6e4:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2": {
+      "text": "3.Bg2 puts the bishop on the long diagonal, aiming at d5 and the queenside. about equal.",
+      "arrows": [
+        "g2d5:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6": {
+      "text": "3...Nc6 develops the knight and eyes d4. about +0.2.",
+      "arrows": [
+        "c6d4:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4": {
+      "text": "4.d4 takes the center. about +0.2.",
+      "arrows": [
+        "d4e5:blue",
+        "d4c5:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4": {
+      "text": "4...Bg4 attacks the f3-knight. about +0.8.",
+      "arrows": [
+        "g4f3:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5": {
+      "text": "5.Ne5 attacks the g4-bishop and the c6-knight. about +0.8.",
+      "arrows": [
+        "e5g4:red",
+        "e5c6:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Nxe5": {
+      "text": "5...Nxe5 takes the knight. about +0.9."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Nxe5 dxe5": {
+      "text": "6.dxe5 attacks the f6-knight. about +1.0.",
+      "arrows": [
+        "e5f6:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Nxe5 dxe5 Nd7": {
+      "text": "6...Nd7 retreats the knight. about +1.0."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Nxe5 dxe5 Nd7 Qxd5": {
+      "text": "7.Qxd5 wins the d5-pawn and attacks the d7-knight. White wins a pawn (about +1.1).",
+      "arrows": [
+        "d5d7:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Nxe5 dxe5 Nd7 Qxd5 c6": {
+      "text": "7...c6 attacks the queen. about +1.1.",
+      "arrows": [
+        "c6d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Nxe5 dxe5 Nd7 Qxd5 c6 Qd4": {
+      "text": "8.Qd4 retreats the queen and keeps the extra pawn. about +1.1."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Bf5": {
+      "text": "5...Bf5 retreats the bishop. about +0.9."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Bf5 c4": {
+      "text": "6.c4 attacks the d5-pawn. about +0.9.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Bf5 c4 e6": {
+      "text": "6...e6 defends the d5-pawn. about +0.9.",
+      "arrows": [
+        "e6d5:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 Nc6 d4 Bg4 Ne5 Bf5 c4 e6 Qa4": {
+      "text": "7.Qa4 pins the c6-knight against the king. about +1.0.",
+      "arrows": [
+        "a4c6:red",
+        "a4e8:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6": {
+      "text": "3...e6 supports the d5-pawn and opens the f8-bishop. about +0.3.",
+      "arrows": [
+        "e6d5:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O": {
+      "text": "4.O-O castles. about equal."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7": {
+      "text": "4...Be7 prepares to castle. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4": {
+      "text": "5.c4 attacks the d5-pawn. about +0.4.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O": {
+      "text": "5...O-O castles. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3": {
+      "text": "6.b3 prepares Bb2 and the long diagonal. about equal."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6": {
+      "text": "6...b6 prepares ...Bb7 to fight for the long diagonal. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2": {
+      "text": "7.Bb2 develops the bishop on the long diagonal. about equal.",
+      "arrows": [
+        "b2f6:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7": {
+      "text": "7...Bb7 develops the bishop on the long diagonal. about equal.",
+      "arrows": [
+        "b7f3:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3": {
+      "text": "8.e3 supports the d4 push and prepares Nc3. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5": {
+      "text": "8...c5 challenges the center. about equal.",
+      "arrows": [
+        "c5d4:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3": {
+      "text": "9.Nc3 develops the knight and adds pressure on d5. about +0.2.",
+      "arrows": [
+        "c3d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3 Nc6": {
+      "text": "9...Nc6 develops the knight. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3 Nc6 cxd5": {
+      "text": "10.cxd5 opens the c-file. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3 Nc6 cxd5 Nxd5": {
+      "text": "10...Nxd5 recaptures. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3 Nc6 cxd5 Nxd5 Nxd5": {
+      "text": "11.Nxd5 trades the knights. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3 Nc6 cxd5 Nxd5 Nxd5 Qxd5": {
+      "text": "11...Qxd5 recaptures. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O b3 b6 Bb2 Bb7 e3 c5 Nc3 Nc6 cxd5 Nxd5 Nxd5 Qxd5 d4": {
+      "text": "12.d4 takes the center. about +0.3.",
+      "arrows": [
+        "d4c5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6": {
+      "text": "3...c6 supports the d5-pawn and prepares the Slav-style setup. about +0.2.",
+      "arrows": [
+        "c6d5:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O": {
+      "text": "4.O-O castles. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5": {
+      "text": "4...Bf5 develops the bishop outside the pawn chain. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4": {
+      "text": "5.c4 attacks the d5-pawn. about +0.3.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6": {
+      "text": "5...e6 solidifies the center. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3": {
+      "text": "6.Qb3 attacks the b7-pawn. about +0.2.",
+      "arrows": [
+        "b3b7:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6": {
+      "text": "6...Qb6 defends b7 and offers a queen trade. about +0.2.",
+      "arrows": [
+        "b6b3:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3": {
+      "text": "7.d3 opens the c1-bishop and avoids the trade for now. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7": {
+      "text": "7...Nbd7 develops the knight. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3": {
+      "text": "8.Be3 attacks the b6-queen. about +0.2.",
+      "arrows": [
+        "e3b6:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5": {
+      "text": "8...Bc5 challenges the bishop. about +0.3.",
+      "arrows": [
+        "c5e3:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5": {
+      "text": "9.Bxc5 trades the bishops. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5 Nxc5": {
+      "text": "9...Nxc5 recaptures and attacks the b3-queen. about +0.2.",
+      "arrows": [
+        "c5b3:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5 Nxc5 Qc3": {
+      "text": "10.Qc3 retreats the queen. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5 Nxc5 Qc3 O-O": {
+      "text": "10...O-O castles. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5 Nxc5 Qc3 O-O b4": {
+      "text": "11.b4 kicks the c5-knight. about +0.3.",
+      "arrows": [
+        "b4c5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5 Nxc5 Qc3 O-O b4 Ncd7": {
+      "text": "11...Ncd7 retreats the knight. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Bc5 Bxc5 Nxc5 Qc3 O-O b4 Ncd7 Nbd2": {
+      "text": "12.Nbd2 develops the knight. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Qxb3": {
+      "text": "8...Qxb3 trades the queens. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Qxb3 axb3": {
+      "text": "9.axb3 recaptures and opens the a-file. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Qxb3 axb3 a6": {
+      "text": "9...a6 prevents Nb5. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Qxb3 axb3 a6 Nc3": {
+      "text": "10.Nc3 develops the knight. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Qxb3 axb3 a6 Nc3 Be7": {
+      "text": "10...Be7 develops the bishop. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 c4 e6 Qb3 Qb6 d3 Nbd7 Be3 Qxb3 axb3 a6 Nc3 Be7 Nh4": {
+      "text": "11.Nh4 attacks the f5-bishop. about +0.3.",
+      "arrows": [
+        "h4f5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4": {
+      "text": "4...Bg4 attacks the f3-knight. about +0.2.",
+      "arrows": [
+        "g4f3:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3": {
+      "text": "5.d3 prepares Nbd2 and e4. about equal."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6": {
+      "text": "5...e6 opens the f8-bishop. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2": {
+      "text": "6.Nbd2 develops the knight. about equal."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6": {
+      "text": "6...Bd6 develops the bishop. about equal."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4": {
+      "text": "7.e4 takes the center. about equal.",
+      "arrows": [
+        "e4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4 O-O": {
+      "text": "7...O-O castles. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4 O-O h3": {
+      "text": "8.h3 asks the g4-bishop. about +0.2.",
+      "arrows": [
+        "h3g4:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4 O-O h3 Bxf3": {
+      "text": "8...Bxf3 gives up the bishop pair. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4 O-O h3 Bxf3 Qxf3": {
+      "text": "9.Qxf3 recaptures. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4 O-O h3 Bxf3 Qxf3 Nbd7": {
+      "text": "9...Nbd7 develops the knight. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 e6 Nbd2 Bd6 e4 O-O h3 Bxf3 Qxf3 Nbd7 d4": {
+      "text": "10.d4 takes the center. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5": {
+      "text": "3...c5 builds a Benoni-style setup. about equal.",
+      "arrows": [
+        "c5d4:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O": {
+      "text": "4.O-O castles. about equal."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6": {
+      "text": "4...Nc6 develops the knight. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4": {
+      "text": "5.d4 challenges the c5-pawn. about +0.4.",
+      "arrows": [
+        "d4c5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6": {
+      "text": "5...e6 supports the d5-pawn. about +0.5."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4": {
+      "text": "6.c4 attacks the d5-pawn. about +0.4.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4": {
+      "text": "6...dxc4 takes the pawn. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5": {
+      "text": "7.dxc5 takes the pawn and opens the d-file. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1": {
+      "text": "7...Qxd1 trades the queens. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1": {
+      "text": "8.Rxd1 recaptures. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5": {
+      "text": "8...Bxc5 takes the pawn. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2": {
+      "text": "9.Nbd2 attacks the c4-pawn. about +0.3.",
+      "arrows": [
+        "d2c4:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3": {
+      "text": "9...c3 pushes the pawn to break up the queenside. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3 bxc3": {
+      "text": "10.bxc3 recaptures. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3 bxc3 O-O": {
+      "text": "10...O-O castles. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3 bxc3 O-O Nb3": {
+      "text": "11.Nb3 attacks the c5-bishop. about +0.3.",
+      "arrows": [
+        "b3c5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3 bxc3 O-O Nb3 Be7": {
+      "text": "11...Be7 retreats the bishop. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 c5 O-O Nc6 d4 e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3 bxc3 O-O Nb3 Be7 c4": {
+      "text": "12.c4 gains space. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6": {
+      "text": "3...g6 prepares a kingside fianchetto. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4": {
+      "text": "4.c4 attacks the d5-pawn. about equal.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7": {
+      "text": "4...Bg7 develops the bishop. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5": {
+      "text": "5.cxd5 takes the pawn. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5": {
+      "text": "5...Nxd5 recaptures. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4": {
+      "text": "6.d4 takes the center. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O": {
+      "text": "6...O-O castles. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O": {
+      "text": "7.O-O castles. about +0.3."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6": {
+      "text": "7...Nc6 develops the knight. about +0.4.",
+      "arrows": [
+        "c6d4:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4": {
+      "text": "8.e4 attacks the d5-knight. about +0.5.",
+      "arrows": [
+        "e4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4 Nb6": {
+      "text": "8...Nb6 retreats the knight. about +0.8."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4 Nb6 d5": {
+      "text": "9.d5 attacks the c6-knight. about +0.4.",
+      "arrows": [
+        "d5c6:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4 Nb6 d5 Na5": {
+      "text": "9...Na5 retreats the knight. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4 Nb6 d5 Na5 Qe1": {
+      "text": "10.Qe1 attacks the a5-knight. about +0.4.",
+      "arrows": [
+        "e1a5:red"
+      ]
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4 Nb6 d5 Na5 Qe1 Nac4": {
+      "text": "10...Nac4 jumps to the c4 outpost. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 Bg7 cxd5 Nxd5 d4 O-O O-O Nc6 e4 Nb6 d5 Na5 Qe1 Nac4 Nc3": {
+      "text": "11.Nc3 develops the knight. about +0.4."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 c6": {
+      "text": "4...c6 prepares ...dxc4 and ...Bg7. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 c6 b3": {
+      "text": "5.b3 protects the c4-pawn and prepares Bb2. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 c6 b3 Bg7": {
+      "text": "5...Bg7 develops the bishop. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 c6 b3 Bg7 Bb2": {
+      "text": "6.Bb2 develops the bishop on the long diagonal. about +0.1."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 c6 b3 Bg7 Bb2 O-O": {
+      "text": "6...O-O castles. about +0.2."
+    },
+    "Nf3 d5 g3 Nf6 Bg2 g6 c4 c6 b3 Bg7 Bb2 O-O O-O": {
+      "text": "7.O-O castles. about +0.2."
+    },
+    "Nf3 d5 g3 c5": {
+      "text": "2...c5 challenges the center from the flank. about equal.",
+      "arrows": [
+        "c5d4:blue"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2": {
+      "text": "3.Bg2 develops the bishop. about equal."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6": {
+      "text": "3...Nc6 develops the knight. about +0.3."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4": {
+      "text": "4.d4 challenges the c5-pawn. about +0.2.",
+      "arrows": [
+        "d4c5:red"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4": {
+      "text": "4...cxd4 takes the pawn. about +0.2."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4": {
+      "text": "5.Nxd4 recaptures. about +0.2."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5": {
+      "text": "5...e5 attacks the d4-knight. about +0.3.",
+      "arrows": [
+        "e5d4:red"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6": {
+      "text": "6.Nxc6 takes the knight. about +0.3."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6": {
+      "text": "6...bxc6 recaptures. about +0.4."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4": {
+      "text": "7.c4 attacks the d5-pawn. about +0.3.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6": {
+      "text": "7...Be6 defends the d5-pawn. about +0.4.",
+      "arrows": [
+        "e6d5:blue"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3": {
+      "text": "8.Nc3 attacks the d5-pawn again. about +0.4.",
+      "arrows": [
+        "c3d5:red"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3 Bb4": {
+      "text": "8...Bb4 pins the c3-knight. about +1.0.",
+      "arrows": [
+        "b4c3:red"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3 Bb4 O-O": {
+      "text": "9.O-O castles. about +1.0."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3 Bb4 O-O Bxc3": {
+      "text": "9...Bxc3 takes the knight. about +1.1."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3 Bb4 O-O Bxc3 bxc3": {
+      "text": "10.bxc3 recaptures. about +1.1."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3 Bb4 O-O Bxc3 bxc3 Ne7": {
+      "text": "10...Ne7 develops the knight. about +1.3."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 cxd4 Nxd4 e5 Nxc6 bxc6 c4 Be6 Nc3 Bb4 O-O Bxc3 bxc3 Ne7 Ba3": {
+      "text": "11.Ba3 attacks the e7-knight. about +1.3.",
+      "arrows": [
+        "a3e7:red"
+      ]
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 Nf6": {
+      "text": "4...Nf6 develops the knight. about +0.2."
+    },
+    "Nf3 d5 g3 c5 Bg2 Nc6 d4 Nf6 O-O": {
+      "text": "5.O-O castles. about +0.2."
+    },
+    "Nf3 d5 g3 Nc6": {
+      "text": "2...Nc6 develops the knight and eyes d4. about +0.3.",
+      "arrows": [
+        "c6d4:blue"
+      ]
+    },
+    "Nf3 d5 g3 Nc6 d4": {
+      "text": "3.d4 takes the center. about +0.3."
+    },
+    "Nf3 d5 g3 Nc6 d4 Nf6": {
+      "text": "3...Nf6 develops the knight. about +0.4."
+    },
+    "Nf3 d5 g3 Nc6 d4 Nf6 Bg2": {
+      "text": "4.Bg2 develops the bishop. about +0.4."
+    },
+    "Nf3 d5 g3 Bg4": {
+      "text": "2...Bg4 attacks the f3-knight. about +0.2.",
+      "arrows": [
+        "g4f3:red"
+      ]
+    },
+    "Nf3 d5 g3 Bg4 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.2."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3": {
+      "text": "3...Bxf3 gives up the bishop. about +0.4."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3": {
+      "text": "4.Bxf3 recaptures and the bishop now eyes d5 and b7. about +0.5.",
+      "arrows": [
+        "f3d5:red",
+        "f3b7:blue"
+      ]
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5": {
+      "text": "4...e5 takes the center. about +1.2."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4": {
+      "text": "5.c4 attacks the d5-pawn. about +1.2.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4 e4": {
+      "text": "5...e4 attacks the f3-bishop. about +1.8.",
+      "arrows": [
+        "e4f3:red"
+      ]
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4 e4 Bg2": {
+      "text": "6.Bg2 retreats the bishop. about +1.9."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4 e4 Bg2 c6": {
+      "text": "6...c6 defends the d5-pawn. about +2.2."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4 e4 Bg2 c6 cxd5": {
+      "text": "7.cxd5 takes the pawn. about +2.2."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4 e4 Bg2 c6 cxd5 cxd5": {
+      "text": "7...cxd5 recaptures. about +2.2."
+    },
+    "Nf3 d5 g3 Bg4 Bg2 Bxf3 Bxf3 e5 c4 e4 Bg2 c6 cxd5 cxd5 Nc3": {
+      "text": "8.Nc3 attacks the d5-pawn. about +2.1.",
+      "arrows": [
+        "c3d5:red"
+      ]
+    },
+    "Nf3 d5 g3 g6": {
+      "text": "2...g6 prepares a kingside fianchetto. about +0.2."
+    },
+    "Nf3 d5 g3 g6 c4": {
+      "text": "3.c4 attacks the d5-pawn. about equal.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 d5 g3 g6 c4 dxc4": {
+      "text": "3...dxc4 takes the pawn. about equal."
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3": {
+      "text": "4.Na3 prepares to regain the pawn. about equal.",
+      "arrows": [
+        "a3c4:red"
+      ]
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3 Bg7": {
+      "text": "4...Bg7 develops the bishop. about equal."
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3 Bg7 Nxc4": {
+      "text": "5.Nxc4 regains the pawn. about equal."
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3 Bg7 Nxc4 Nf6": {
+      "text": "5...Nf6 develops the knight. about +0.2."
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3 Bg7 Nxc4 Nf6 Bg2": {
+      "text": "6.Bg2 develops the bishop. about equal."
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3 Bg7 Nxc4 Nf6 Bg2 O-O": {
+      "text": "6...O-O castles. about +0.2."
+    },
+    "Nf3 d5 g3 g6 c4 dxc4 Na3 Bg7 Nxc4 Nf6 Bg2 O-O O-O": {
+      "text": "7.O-O castles. about +0.3."
+    },
+    "Nf3 d5 g3 e6": {
+      "text": "2...e6 supports the d5-pawn. about equal."
+    },
+    "Nf3 d5 g3 e6 Bg2": {
+      "text": "3.Bg2 develops the bishop. about equal."
+    },
+    "Nf3 d5 g3 e6 Bg2 Nf6": {
+      "text": "3...Nf6 develops the knight. about +0.2."
+    },
+    "Nf3 d5 g3 e6 Bg2 Nf6 O-O": {
+      "text": "4.O-O castles. about equal."
+    },
+    "Nf3 d5 g3 c6": {
+      "text": "2...c6 supports the d5-pawn. about +0.2."
+    },
+    "Nf3 d5 g3 c6 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.2."
+    },
+    "Nf3 d5 g3 c6 Bg2 Nf6": {
+      "text": "3...Nf6 develops the knight. about +0.2."
+    },
+    "Nf3 d5 g3 c6 Bg2 Nf6 O-O": {
+      "text": "4.O-O castles. about +0.2."
+    },
+    "Nf3 Nf6": {
+      "text": "1...Nf6 develops the knight and keeps the center flexible. about +0.3.",
+      "arrows": [
+        "f6e4:blue",
+        "f6d5:blue"
+      ]
+    },
+    "Nf3 Nf6 g3": {
+      "text": "2.g3 prepares Bg2. about equal.",
+      "arrows": [
+        "f1g2:blue"
+      ]
+    },
+    "Nf3 Nf6 g3 g6": {
+      "text": "2...g6 prepares a kingside fianchetto. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7": {
+      "text": "3...Bg7 develops the bishop. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4": {
+      "text": "4.c4 takes space on the queenside. about equal.",
+      "arrows": [
+        "c4d5:blue"
+      ]
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O": {
+      "text": "4...O-O castles. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3": {
+      "text": "5.Nc3 develops the knight. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6": {
+      "text": "5...d6 prepares ...e5. about +0.3."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O": {
+      "text": "6.O-O castles. about +0.4."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O e5": {
+      "text": "6...e5 takes the center. about +0.4."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O e5 d3": {
+      "text": "7.d3 supports the center and prepares e4 or Rb1. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O e5 d3 Nc6": {
+      "text": "7...Nc6 develops the knight. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O e5 d3 Nc6 Rb1": {
+      "text": "8.Rb1 prepares the b4 advance. about +0.3.",
+      "arrows": [
+        "b1b4:blue"
+      ]
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O e5 d3 Nc6 Rb1 a5": {
+      "text": "8...a5 stops b4. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 d6 O-O e5 d3 Nc6 Rb1 a5 a3": {
+      "text": "9.a3 prepares b4 anyway. about +0.2."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6": {
+      "text": "5...c6 prepares ...d5. about +0.3."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4": {
+      "text": "6.e4 takes the center. about +0.3."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5": {
+      "text": "6...d5 challenges the center. about +0.4.",
+      "arrows": [
+        "d5e4:red",
+        "d5c4:red"
+      ]
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5": {
+      "text": "7.cxd5 takes the pawn. about +0.3."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5 cxd5": {
+      "text": "7...cxd5 recaptures. about +0.3."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5 cxd5 e5": {
+      "text": "8.e5 attacks the f6-knight. about +0.3.",
+      "arrows": [
+        "e5f6:red"
+      ]
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5 cxd5 e5 Ne4": {
+      "text": "8...Ne4 jumps to e4 and attacks the c3-knight. about +0.3.",
+      "arrows": [
+        "e4c3:red"
+      ]
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5 cxd5 e5 Ne4 d4": {
+      "text": "9.d4 takes the center. about +0.3."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5 cxd5 e5 Ne4 d4 Nc6": {
+      "text": "9...Nc6 develops the knight. about +0.5."
+    },
+    "Nf3 Nf6 g3 g6 Bg2 Bg7 c4 O-O Nc3 c6 e4 d5 cxd5 cxd5 e5 Ne4 d4 Nc6 O-O": {
+      "text": "10.O-O castles. about +0.5."
+    },
+    "Nf3 Nf6 g3 b6": {
+      "text": "2...b6 prepares ...Bb7 to fight for the long diagonal. about +0.4."
+    },
+    "Nf3 Nf6 g3 b6 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.4."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7": {
+      "text": "3...Bb7 develops the bishop. about +0.5."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O": {
+      "text": "4.O-O castles. about +0.4."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6": {
+      "text": "4...e6 opens the f8-bishop. about +0.3."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4": {
+      "text": "5.c4 takes space on the queenside. about +0.4."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7": {
+      "text": "5...Be7 prepares to castle. about +0.4."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3": {
+      "text": "6.Nc3 develops the knight. about +0.3."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O": {
+      "text": "6...O-O castles. about +0.3."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1": {
+      "text": "7.Re1 prepares e4. about +0.2."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5": {
+      "text": "7...d5 takes the center. about +0.2."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5": {
+      "text": "8.cxd5 takes the pawn. about +0.2."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 Nxd5": {
+      "text": "8...Nxd5 recaptures. about +0.2."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 Nxd5 e4": {
+      "text": "9.e4 attacks the d5-knight. about +0.2.",
+      "arrows": [
+        "e4d5:red"
+      ]
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 Nxd5 e4 Nxc3": {
+      "text": "9...Nxc3 takes the knight. about +0.2."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 Nxd5 e4 Nxc3 bxc3": {
+      "text": "10.bxc3 recaptures and builds a big center. about +0.2."
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 Nxd5 e4 Nxc3 bxc3 c5": {
+      "text": "10...c5 attacks the center. about +0.2.",
+      "arrows": [
+        "c5d4:blue"
+      ]
+    },
+    "Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 Nxd5 e4 Nxc3 bxc3 c5 d4": {
+      "text": "11.d4 takes the center. about +0.2."
+    },
+    "Nf3 Nc6": {
+      "text": "1...Nc6 develops the knight and eyes d4 and b4. about +0.4.",
+      "arrows": [
+        "c6d4:blue"
+      ]
+    },
+    "Nf3 Nc6 d4": {
+      "text": "2.d4 takes the center. about +0.5.",
+      "arrows": [
+        "d4e5:blue",
+        "d4c5:blue"
+      ]
+    },
+    "Nf3 Nc6 d4 d5": {
+      "text": "2...d5 takes the center. about +0.4."
+    },
+    "Nf3 Nc6 d4 d5 c4": {
+      "text": "3.c4 attacks the d5-pawn. about +0.5.",
+      "arrows": [
+        "c4d5:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4": {
+      "text": "3...dxc4 takes the pawn. about +0.9."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5": {
+      "text": "4.d5 attacks the c6-knight. about +0.9.",
+      "arrows": [
+        "d5c6:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8": {
+      "text": "4...Nb8 retreats the knight. about +0.9."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4": {
+      "text": "5.e4 supports the d5-pawn. about +1.1."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6": {
+      "text": "5...e6 attacks the d5-pawn. about +1.1.",
+      "arrows": [
+        "e6d5:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4": {
+      "text": "6.Bxc4 regains the pawn. about +0.9."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5": {
+      "text": "6...exd5 takes the pawn. about +0.7."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5": {
+      "text": "7.Bxd5 recaptures and attacks f7. about +0.7.",
+      "arrows": [
+        "d5f7:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6": {
+      "text": "7...Nf6 attacks the d5-bishop. about +0.7.",
+      "arrows": [
+        "f6d5:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+": {
+      "text": "8.Bxf7+ takes the pawn with check. about +1.5.",
+      "arrows": [
+        "f7e8:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+ Kxf7": {
+      "text": "8...Kxf7 takes the bishop. about +1.5."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8": {
+      "text": "9.Qxd8 takes the queen on the open d-file. about +1.5."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+": {
+      "text": "9...Bb4+ checks the king. about +1.2.",
+      "arrows": [
+        "b4e1:red"
+      ]
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+ Qd2": {
+      "text": "10.Qd2 blocks the check. about +0.8."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+ Qd2 Bxd2+": {
+      "text": "10...Bxd2+ takes the queen with check. about +1.3."
+    },
+    "Nf3 Nc6 d4 d5 c4 dxc4 d5 Nb8 e4 e6 Bxc4 exd5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+ Qd2 Bxd2+ Nfxd2": {
+      "text": "11.Nfxd2 retakes the bishop. White has an extra pawn (about +1.3)."
+    },
+    "Nf3 c5": {
+      "text": "1...c5 takes space on the queenside. about +0.6.",
+      "arrows": [
+        "c5d4:blue"
+      ]
+    },
+    "Nf3 c5 g3": {
+      "text": "2.g3 prepares Bg2. about equal."
+    },
+    "Nf3 c5 g3 Nc6": {
+      "text": "2...Nc6 develops the knight. about equal."
+    },
+    "Nf3 c5 g3 Nc6 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.2."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6": {
+      "text": "3...g6 prepares a kingside fianchetto. about +0.2."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O": {
+      "text": "4.O-O castles. about equal."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7": {
+      "text": "4...Bg7 develops the bishop. about equal."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4": {
+      "text": "5.c4 takes space on the queenside. about equal."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6": {
+      "text": "5...Nf6 develops the knight. about +0.3."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4": {
+      "text": "6.d4 challenges the c5-pawn. about +0.4.",
+      "arrows": [
+        "d4c5:red"
+      ]
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4": {
+      "text": "6...cxd4 takes the pawn. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4": {
+      "text": "7.Nxd4 recaptures. about +0.3."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O": {
+      "text": "7...O-O castles. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3": {
+      "text": "8.Nc3 develops the knight. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4": {
+      "text": "8...Nxd4 trades the knights. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4": {
+      "text": "9.Qxd4 recaptures. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4 d6": {
+      "text": "9...d6 opens the c8-bishop. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4 d6 Qd3": {
+      "text": "10.Qd3 retreats the queen. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4 d6 Qd3 Bf5": {
+      "text": "10...Bf5 develops the bishop. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4 d6 Qd3 Bf5 e4": {
+      "text": "11.e4 attacks the f5-bishop. about +0.4.",
+      "arrows": [
+        "e4f5:red"
+      ]
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4 d6 Qd3 Bf5 e4 Be6": {
+      "text": "11...Be6 retreats the bishop. about +0.4."
+    },
+    "Nf3 c5 g3 Nc6 Bg2 g6 O-O Bg7 c4 Nf6 d4 cxd4 Nxd4 O-O Nc3 Nxd4 Qxd4 d6 Qd3 Bf5 e4 Be6 b3": {
+      "text": "12.b3 prepares Bb2. about +0.4."
+    },
+    "Nf3 d6": {
+      "text": "1...d6 prepares ...e5. about +0.6."
+    },
+    "Nf3 d6 g3": {
+      "text": "2.g3 prepares Bg2. about +0.3."
+    },
+    "Nf3 d6 g3 e5": {
+      "text": "2...e5 takes the center. about +0.2."
+    },
+    "Nf3 d6 g3 e5 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.2."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6": {
+      "text": "3...Nc6 develops the knight. about +0.3."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4": {
+      "text": "4.c4 takes space on the queenside. about +0.2."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4 Nf6": {
+      "text": "4...Nf6 develops the knight. about +0.4."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4 Nf6 Nc3": {
+      "text": "5.Nc3 develops the knight. about +0.4."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4 Nf6 Nc3 Be7": {
+      "text": "5...Be7 prepares to castle. about +0.5."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4 Nf6 Nc3 Be7 d4": {
+      "text": "6.d4 challenges the e5-pawn. about +0.6.",
+      "arrows": [
+        "d4e5:red"
+      ]
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4 Nf6 Nc3 Be7 d4 exd4": {
+      "text": "6...exd4 takes the pawn. about +0.6."
+    },
+    "Nf3 d6 g3 e5 Bg2 Nc6 c4 Nf6 Nc3 Be7 d4 exd4 Nxd4": {
+      "text": "7.Nxd4 recaptures. about +0.6."
+    },
+    "Nf3 g6": {
+      "text": "1...g6 prepares a kingside fianchetto. about +0.4."
+    },
+    "Nf3 g6 g3": {
+      "text": "2.g3 prepares Bg2. about +0.2."
+    },
+    "Nf3 g6 g3 Bg7": {
+      "text": "2...Bg7 develops the bishop. about +0.1."
+    },
+    "Nf3 g6 g3 Bg7 Bg2": {
+      "text": "3.Bg2 develops the bishop. about equal."
+    },
+    "Nf3 e6": {
+      "text": "1...e6 prepares ...d5. about +0.3."
+    },
+    "Nf3 e6 g3": {
+      "text": "2.g3 prepares Bg2. about equal."
+    },
+    "Nf3 e6 g3 d5": {
+      "text": "2...d5 takes the center. about equal."
+    },
+    "Nf3 f5": {
+      "text": "1...f5 is the Dutch Defence. about +0.6."
+    },
+    "Nf3 f5 g3": {
+      "text": "2.g3 prepares Bg2. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6": {
+      "text": "2...Nf6 develops the knight. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2": {
+      "text": "3.Bg2 develops the bishop. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6": {
+      "text": "3...e6 prepares ...Be7. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O": {
+      "text": "4.O-O castles. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O Be7": {
+      "text": "4...Be7 prepares to castle. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O Be7 c4": {
+      "text": "5.c4 takes space on the queenside. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O": {
+      "text": "5...O-O castles. about +0.6."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O Nc3": {
+      "text": "6.Nc3 develops the knight. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O Nc3 d6": {
+      "text": "6...d6 prepares ...e5. about +0.6."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 e6 O-O Be7 c4 O-O Nc3 d6 b4": {
+      "text": "7.b4 grabs queenside space. about +0.6."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6": {
+      "text": "3...g6 prepares a Leningrad setup. about +0.6."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O": {
+      "text": "4.O-O castles. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O Bg7": {
+      "text": "4...Bg7 develops the bishop. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O Bg7 c4": {
+      "text": "5.c4 takes space on the queenside. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O Bg7 c4 O-O": {
+      "text": "5...O-O castles. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O Bg7 c4 O-O Nc3": {
+      "text": "6.Nc3 develops the knight. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O Bg7 c4 O-O Nc3 d6": {
+      "text": "6...d6 prepares ...e5. about +0.5."
+    },
+    "Nf3 f5 g3 Nf6 Bg2 g6 O-O Bg7 c4 O-O Nc3 d6 d4": {
+      "text": "7.d4 takes the center. about +0.5."
+    }
+  }
+}
