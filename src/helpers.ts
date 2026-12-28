@@ -150,3 +150,20 @@ export function dedupeArrows(arrows: Arrow[]): Arrow[] {
     (a, i) => !arrows.some((b, j) => j > i && b.startSquare === a.startSquare && b.endSquare === a.endSquare),
   )
 }
+
+/**
+ * Scroll the nearest scrollable ancestor just enough to show `el`. Unlike `scrollIntoView` it never
+ * scrolls the page itself, which on small screens (list below the board) made the page jump down.
+ */
+export function keepInView(el: Element | null | undefined) {
+  if (!el) return
+  let box = el.parentElement
+  while (box && !(box.scrollHeight > box.clientHeight && /(auto|scroll)/.test(getComputedStyle(box).overflowY))) {
+    box = box.parentElement
+  }
+  if (!box) return
+  const e = el.getBoundingClientRect()
+  const b = box.getBoundingClientRect()
+  if (e.top < b.top) box.scrollTop += e.top - b.top
+  else if (e.bottom > b.bottom) box.scrollTop += e.bottom - b.bottom
+}

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { keepInView } from './helpers'
 
 type Item = { title: string; pgn: string }
 
@@ -62,7 +63,7 @@ export function LinePicker({ items, current, anyLabel, onPick }: Props) {
   }, [pos])
 
   useEffect(() => {
-    if (pos) list.current?.querySelector('.on')?.scrollIntoView({ block: 'nearest' })
+    if (pos) keepInView(list.current?.querySelector('.on'))
   }, [pos])
 
   const label = current === null ? (anyLabel ?? '') : `#${current + 1}`

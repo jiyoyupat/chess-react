@@ -3,8 +3,9 @@ import { Chess, type Square } from 'chess.js'
 import { Board } from './Board'
 import { useMoveSound, type EvalStore } from './hooks'
 import { REPERTOIRES, noteFor, type Tone } from './repertoire'
-import { buildSquareStyles, capturedPieces, dedupeArrows, type Arrow } from './helpers'
+import { buildSquareStyles, capturedPieces, dedupeArrows, keepInView, type Arrow } from './helpers'
 import { LinePicker } from './LinePicker'
+import { Icon } from './icons'
 import { NoteText } from './NoteText'
 
 type Mode = 'study' | 'practice'
@@ -42,7 +43,6 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
     return REPERTOIRES.some((r) => r.id === saved) ? saved! : REPERTOIRES[0].id
   })
   const [mode, setMode] = useState<Mode>(() => (localStorage.getItem('openingMode') === 'practice' ? 'practice' : 'study'))
-  const [flip, setFlip] = useState(false)
   // Study: Next / Previous variation start at the move where the line leaves its neighbour instead of at move 1.
   const [skipShared, setSkipShared] = useState(() => localStorage.getItem('openingSkipShared') === '1')
   // Study: the line being browsed and how many of its moves are shown.
@@ -223,7 +223,7 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
 
   // Keep the current move visible in the scrolling list.
   useEffect(() => {
-    boxRef.current?.querySelector('.cur')?.scrollIntoView({ block: 'nearest' })
+    keepInView(boxRef.current?.querySelector('.cur'))
   }, [ply, lineIdx])
 
   function tryMove(from: string, to: string): boolean {
@@ -369,7 +369,7 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
         id="openings-board"
         animate={active}
         position={fen}
-        flipped={flip !== (player === 'b')}
+        flipped={player === 'b'}
         player={player}
         mine={mine}
         theirs={theirs}
@@ -407,8 +407,10 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     aria-pressed={player === c}
                     disabled={player === c || !REPERTOIRES.some((r) => r.color === c)}
                     title={`Play ${c === 'w' ? 'White' : 'Black'}`}
+                    aria-label={c === 'w' ? 'White' : 'Black'}
+                    className="sidebtn"
                   >
-                    {c === 'w' ? 'White' : 'Black'}
+                    <Icon name={c === 'w' ? 'white' : 'black'} />
                   </button>
                 ))}
                 {sameSide.length > 1 && (
@@ -420,9 +422,7 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     ))}
                   </select>
                 )}
-                <button onClick={() => setFlip(!flip)} aria-pressed={flip}>
-                  Flip
-                </button>
+                {picker}
               </div>
               <div className="controls" style={{ marginTop: 6 }}>
                 {bad && (
@@ -438,18 +438,17 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     <button className={done ? 'primary' : undefined} onClick={() => startPractice(target)}>
                       {done ? 'Next' : 'Restart'}
                     </button>
-                    {picker}
                   </>
                 ) : (
                   <>
-                    <button onClick={() => goTo(0)} disabled={ply === 0} title="Start (Home)" aria-label="Start">
+                    <button onClick={() => goTo(0)} disabled={ply === 0} title="Start (Home)" aria-label="Start" className="stepbtn">
                       «
                     </button>
-                    <button onClick={() => goTo(ply - 1)} disabled={ply === 0} title="Back (left arrow)" aria-label="Back">
+                    <button onClick={() => goTo(ply - 1)} disabled={ply === 0} title="Back (left arrow)" aria-label="Back" className="stepbtn">
                       ‹
                     </button>
                     <button
-                      className="primary"
+                      className="primary stepbtn"
                       onClick={() => goTo(ply + 1)}
                       disabled={ply === line.length}
                       title="Next move (right arrow)"
@@ -461,19 +460,25 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                       onClick={() => goTo(line.length)}
                       disabled={ply === line.length}
                       title="End (End)"
-                      aria-label="End"
+                      aria-label="End" className="stepbtn"
                     >
                       »
                     </button>
-                    <button onClick={() => stepLine(-1)} disabled={lineIdx <= 0} title="Previous variation (up arrow)">
-                      Previous variation
+                    <button
+                      onClick={() => stepLine(-1)}
+                      disabled={lineIdx <= 0}
+                      title="Previous variation (up arrow)"
+                      aria-label="Previous variation" className="stepbtn"
+                    >
+                      ↑
                     </button>
                     <button
                       onClick={() => stepLine(1)}
                       disabled={lineIdx >= rep.lines.length - 1}
                       title="Next variation (down arrow)"
+                      aria-label="Next variation" className="stepbtn"
                     >
-                      Next variation
+                      ↓
                     </button>
                     <label className="inlinecheck" title="Next / Previous variation start where the line leaves its neighbour">
                       <input
@@ -486,7 +491,6 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                       />
                       Skip shared moves
                     </label>
-                    {picker}
                   </>
                 )}
               </div>

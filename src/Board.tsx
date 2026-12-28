@@ -72,7 +72,7 @@ export function Board(p: BoardProps) {
         title="Position evaluation"
         style={p.hideEval ? { visibility: 'hidden' } : undefined}
       >
-        <div className="evalfill" style={{ height: `${whitePct}%` }} />
+        <div className="evalfill" style={{ '--pct': `${whitePct}%` } as CSSProperties} />
         <span
           className={`evaltext${whitePct >= 50 !== p.flipped ? '' : ' top'}${whitePct >= 50 ? '' : ' blackside'}`}
         >

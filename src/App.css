@@ -287,8 +287,11 @@ button.primary:hover:not(:disabled) {
 }
 
 .evalfill {
+  height: var(--pct);
   background: #f0f0f0;
-  transition: height 0.4s;
+  transition:
+    height 0.4s,
+    width 0.4s;
 }
 
 .evaltext {
@@ -467,10 +470,24 @@ button.primary:hover:not(:disabled) {
   cursor: pointer;
 }
 
+.controls button.stepbtn {
+  min-width: 64px;
+  font-size: 15px;
+}
+
 .controls .linesel {
   flex: 1 1 140px;
   min-width: 0;
   max-width: 100%;
+}
+
+.controls button.sidebtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
 }
 
 .iconbar button {
@@ -483,7 +500,8 @@ button.primary:hover:not(:disabled) {
   border-radius: 8px;
 }
 
-.iconbar button[aria-pressed='true'] {
+.iconbar button[aria-pressed='true'],
+.controls button.sidebtn[aria-pressed='true'] {
   background: var(--accent-soft);
   border-color: var(--accent);
 }
@@ -720,13 +738,41 @@ button.primary:hover:not(:disabled) {
     font-size: 12px;
   }
 
+  /* Evaluation bar: a thin horizontal strip above the board, so the board gets the full width. */
   .evalbar {
-    flex-basis: 20px;
-    width: 20px;
+    order: -1;
+    flex: 1 0 100%;
+    width: auto;
+    max-width: calc(100dvh - 70px);
+    height: 14px;
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .evalbar.flipped {
+    justify-content: flex-end;
+  }
+
+  .evalfill {
+    width: var(--pct);
+    height: 100%;
   }
 
   .evaltext {
-    font-size: 8px;
+    writing-mode: horizontal-tb;
+    transform: translateY(-50%);
+    top: 50%;
+    bottom: auto;
+    left: 6px;
+    right: auto;
+    font-size: 10px;
+    line-height: 1;
+  }
+
+  .evaltext.top {
+    top: 50%;
+    left: auto;
+    right: 6px;
   }
 
   .side {
@@ -1040,7 +1086,6 @@ button.primary:hover:not(:disabled) {
 
 /* Variation picker: trigger button + popover list (title, optional PGN). */
 .controls .linepick {
-  margin-left: auto;
   display: inline-flex;
   align-items: center;
   gap: 6px;

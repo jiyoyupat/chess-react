@@ -27,6 +27,7 @@ import {
   capturedPieces,
   dedupeArrows,
   estimateElo,
+  keepInView,
   RATING_COLOR,
   type Arrow,
   type Color,
@@ -109,7 +110,7 @@ export default function Review({
 
   // Keep the current move in view.
   useEffect(() => {
-    sideRef.current?.querySelector('.cur')?.scrollIntoView({ block: 'nearest' })
+    keepInView(sideRef.current?.querySelector('.cur'))
   }, [fen])
 
   function jumpTo(r: ReviewState, id: number) {
