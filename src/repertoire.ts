@@ -71,6 +71,7 @@ const baseName = (path: string) => (path.split('/').pop() ?? path).replace(/\.\w
 
 function parseLines(text: string): string[][] {
   const lines: string[][] = []
+  const seen = new Set<string>()
   for (const row of text.split('\n')) {
     const game = new Chess()
     try {
@@ -79,7 +80,11 @@ function parseLines(text: string): string[][] {
       console.warn('Skipping an unplayable opening line:', row)
       continue
     }
-    if (game.history().length > 0) lines.push(game.history())
+    const key = game.history().join(' ')
+    if (key && !seen.has(key)) {
+      seen.add(key)
+      lines.push(game.history())
+    }
   }
   return lines
 }

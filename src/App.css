@@ -112,6 +112,7 @@ button.primary:hover:not(:disabled) {
 .board {
   position: relative;
   flex: 0 1 calc(100vh - 90px);
+  flex: 0 1 calc(100dvh - 90px);
   min-width: 0;
   aspect-ratio: 1;
 }
@@ -511,6 +512,12 @@ button.primary:hover:not(:disabled) {
   margin-top: 6px;
 }
 
+.editor p.opennote {
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 300;
+}
+
 .palette-row {
   display: flex;
   gap: 4px;
@@ -610,6 +617,28 @@ button.primary:hover:not(:disabled) {
   background: rgba(255, 255, 255, 0.16);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
   white-space: nowrap;
+}
+
+.mv {
+  display: inline-block;
+  font-size: 0.82em;
+  font-weight: 800;
+  line-height: 1.25;
+  padding: 1px 6px;
+  border-radius: 5px;
+  vertical-align: 0.06em;
+  white-space: nowrap;
+}
+
+.mv.w {
+  background: #f4f4f3;
+  color: #262522;
+}
+
+.mv.b {
+  background: #1b1a18;
+  color: #f4f4f3;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
 }
 
 .statrow {
@@ -869,6 +898,25 @@ button.primary:hover:not(:disabled) {
   max-width: 100%;
 }
 
+.notemv {
+  font-weight: 800;
+}
+
+.notesq {
+  font-weight: 800;
+  cursor: default;
+}
+
+.inlinecheck {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  opacity: 0.85;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
 .checklist {
   list-style: none;
   margin: 6px 0;
@@ -1092,4 +1140,105 @@ button.primary:hover:not(:disabled) {
 
 .linefoot input {
   accent-color: var(--accent);
+}
+
+/* Phones and small tablets: header wraps with scrollable tabs, tighter spacing, taller side panel. */
+@media (max-width: 800px) {
+  .app {
+    padding: 6px 8px;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    padding: 6px 8px;
+  }
+
+  .header img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .app h1 {
+    font-size: 17px;
+    white-space: nowrap;
+  }
+
+  .tabs {
+    order: 5;
+    flex: 1 0 100%;
+    margin-left: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tabs button {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    white-space: nowrap;
+  }
+
+  /* In landscape the board must not be taller than the screen. */
+  .board {
+    max-width: calc(100dvh - 70px);
+  }
+
+  .side {
+    height: clamp(380px, 62dvh, 580px);
+  }
+
+  .sidebox {
+    padding: 8px;
+  }
+
+  .promo {
+    max-width: 96%;
+    padding: 8px 10px;
+  }
+
+  .promo-options {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .promo-options button {
+    min-width: 56px;
+  }
+
+  .summary-head {
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .badge {
+    top: -6px;
+    right: -6px;
+    min-width: 20px;
+    height: 20px;
+    font-size: 11px;
+    border-radius: 10px;
+  }
+}
+
+/* Touch screens: bigger tap targets, and 16px fields so iOS does not zoom in on focus. */
+@media (pointer: coarse) {
+  .controls button,
+  .pgn-actions button {
+    min-height: 36px;
+  }
+
+  .iconbar button,
+  .header .soundbtn {
+    width: 40px;
+    height: 40px;
+  }
+
+  input,
+  textarea {
+    font-size: 16px;
+  }
 }

@@ -5,6 +5,7 @@ import { useMoveSound, type EvalStore } from './hooks'
 import { REPERTOIRES, noteFor, type Tone } from './repertoire'
 import { buildSquareStyles, capturedPieces, dedupeArrows, type Arrow } from './helpers'
 import { LinePicker } from './LinePicker'
+import { NoteText } from './NoteText'
 
 type Mode = 'study' | 'practice'
 
@@ -42,6 +43,8 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
   })
   const [mode, setMode] = useState<Mode>(() => (localStorage.getItem('openingMode') === 'practice' ? 'practice' : 'study'))
   const [flip, setFlip] = useState(false)
+  // Study: Next / Previous variation start at the move where the line leaves its neighbour instead of at move 1.
+  const [skipShared, setSkipShared] = useState(() => localStorage.getItem('openingSkipShared') === '1')
   // Study: the line being browsed and how many of its moves are shown.
   const [lineIdx, setLineIdx] = useState(0)
   const [ply, setPly] = useState(0)
@@ -55,6 +58,8 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
   // Study: the opponent's reply to a move played on the board is on its way.
   const [reply, setReply] = useState(false)
   const [selected, setSelected] = useState<string | null>(null)
+  // Square named in the note under the mouse, for the position it was hovered in.
+  const [hover, setHover] = useState<{ square: string; key: string } | null>(null)
   // Bumped on every jump (new line, restart, ...) so the board is rebuilt instead of animating a big change.
   const [boardKey, setBoardKey] = useState(0)
   const boxRef = useRef<HTMLDivElement>(null)
@@ -166,10 +171,12 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
     jump()
   }
 
-  // Next / previous variation: land where it leaves the neighbouring line, so the new moves are one step away.
+  // Next / previous variation: start the neighbouring line from the first move, or (with the checkbox) from where it
+  // leaves the line next to it, so the new moves are one step away.
   function stepLine(delta: 1 | -1) {
     const i = lineIdx + delta
     if (i < 0 || i >= rep.lines.length) return
+    if (!skipShared) return pickLine(i)
     setLineIdx(i)
     setPly(delta === 1 ? divergence[i] : divergence[lineIdx])
     jump()
@@ -312,6 +319,12 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
       boxShadow: `inset 0 0 0 3px ${ARROW_COLOR[s.tone]}`,
     }
   }
+  if (hover && hover.key === movesKey) {
+    squareStyles[hover.square] = {
+      ...squareStyles[hover.square],
+      backgroundColor: 'rgba(59, 130, 246, 0.45)',
+    }
+  }
 
   const tableMoves = practice ? path : line
   const cell = (i: number) =>
@@ -452,6 +465,9 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     >
                       »
                     </button>
+                    <button onClick={() => stepLine(-1)} disabled={lineIdx <= 0} title="Previous variation (up arrow)">
+                      Previous variation
+                    </button>
                     <button
                       onClick={() => stepLine(1)}
                       disabled={lineIdx >= rep.lines.length - 1}
@@ -459,6 +475,17 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     >
                       Next variation
                     </button>
+                    <label className="inlinecheck" title="Next / Previous variation start where the line leaves its neighbour">
+                      <input
+                        type="checkbox"
+                        checked={skipShared}
+                        onChange={(e) => {
+                          setSkipShared(e.target.checked)
+                          localStorage.setItem('openingSkipShared', e.target.checked ? '1' : '0')
+                        }}
+                      />
+                      Skip shared moves
+                    </label>
                     {picker}
                   </>
                 )}
@@ -472,12 +499,11 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     : `${rep.name}. Step through the line with the arrow keys or the buttons, or play your own moves on the board (the opponent answers by itself). Moves marked with a dot have an explanation.`}
                 </p>
               ) : (
-                <p>
-                  <b>{format(moves, moves.length - 1, 1)}</b>{' '}
+                <p className="opennote">
                   {bad ? (
-                    <span className="muted">is not a move of this repertoire.</span>
+                    <span className="muted">This is not a move of this repertoire.</span>
                   ) : note ? (
-                    note.text
+                    <NoteText text={note.text} onHover={(square) => setHover(square ? { square, key: movesKey } : null)} />
                   ) : (
                     <span className="muted">No comment on this move.</span>
                   )}

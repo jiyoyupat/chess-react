@@ -1,0 +1,2730 @@
+{
+  "name": "Queen's Gambit Accepted",
+  "author": "Aleksa Alimpic",
+  "color": "b",
+  "notes": {
+    "d4": {
+      "text": "White takes the center with the queen's pawn. It controls e5 and c5, and it opens the diagonal for the c1-bishop.",
+      "squares": [
+        "d4:green"
+      ]
+    },
+    "d4 d5": {
+      "text": "Black answers symmetrically. The pawn on d5 controls e4 and c4, so White cannot play e2-e4 for free.",
+      "arrows": [
+        "d5e4:blue",
+        "d5c4:blue"
+      ]
+    },
+    "d4 d5 c4": {
+      "text": "The Queen's Gambit. White offers the c-pawn to deflect Black's d-pawn from the center. It is not a real sacrifice: White can usually win the pawn back.",
+      "arrows": [
+        "c4d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4": {
+      "text": "The Queen's Gambit Accepted. Black takes the pawn and plans to give it back at a good moment, using the time White spends on recovering it to develop and to strike at the center with ...e6, ...c5 or ...e5.",
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3": {
+      "text": "3.Nc3 prepares e4 at once, so that White gets a big center before taking the pawn back. Black has several answers, and the repertoire chooses the sharp 3...e5.",
+      "arrows": [
+        "c3e4:blue"
+      ],
+      "squares": [
+        "c4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5": {
+      "text": "3...e5! Black hits the center before White can play e4. The pawn on e5 attacks d4, and White has to decide what to do with the pawn on d4. The engine calls it slightly better for White (about +0.4), but it is a practical choice because the lines are simple.",
+      "arrows": [
+        "e5d4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5": {
+      "text": "4.dxe5 wins a pawn at once, but 4...Qxd1+ forces the queens off and then Black takes back on e5 or keeps the pawn on c4. Black is a little better in all lines (about -0.5).",
+      "arrows": [
+        "d8d1:red"
+      ],
+      "squares": [
+        "e5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+": {
+      "text": "4...Qxd1+ trades queens with check. White has to recapture, and the choice is between losing the right to castle (Kxd1) and keeping it at the cost of a clumsy knight (Nxd1).",
+      "arrows": [
+        "d1e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Kxd1": {
+      "text": "5.Kxd1 keeps the knight on c3, but the king is stuck in the center for good, and White cannot castle. This is the main line. Material is equal: each side has a pawn that the other has to recover.",
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Kxd1 Be6": {
+      "text": "5...Be6 defends the pawn on c4 and develops the bishop. Black will follow with ...Nc6 to win the pawn on e5, or with ...O-O-O.",
+      "arrows": [
+        "e6c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Kxd1 Be6 e4": {
+      "text": "6.e4 builds a center and takes d5 away from the bishop, but the pawn on e5 still has no defender. The engine rates it about -0.5.",
+      "arrows": [
+        "e4d5:red"
+      ],
+      "squares": [
+        "e5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Kxd1 Be6 e4 Nc6": {
+      "text": "6...Nc6 attacks the pawn on e5 and brings a new piece into play.",
+      "arrows": [
+        "c6e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Kxd1 Be6 e4 Nc6 Nf3": {
+      "text": "7.Nf3 defends e5. Now Black can castle queenside with check.",
+      "arrows": [
+        "f3e5:blue"
+      ],
+      "squares": [
+        "e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Kxd1 Be6 e4 Nc6 Nf3 O-O-O+": {
+      "text": "7...O-O-O+! Castling with check along the open d-file: the rook on d8 attacks the king on d1. White has to block, and Black is clearly better (about -1.2).",
+      "arrows": [
+        "d8d1:red"
+      ],
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1": {
+      "text": "5.Nxd1 keeps the right to castle, but the knight is badly placed on d1 and will need two moves to get back into the game.",
+      "squares": [
+        "d1:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6": {
+      "text": "5...Nc6 attacks the pawn on e5 at once.",
+      "arrows": [
+        "c6e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6 Nf3": {
+      "text": "6.Nf3 defends the pawn.",
+      "arrows": [
+        "f3e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6 Nf3 Be6": {
+      "text": "6...Be6 defends the pawn on c4. Each side has won a pawn, but Black's pieces are better coordinated.",
+      "arrows": [
+        "e6c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6 Nf3 Be6 Nc3": {
+      "text": "7.Nc3 brings the knight back, which cost White two moves for nothing."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6 Nf3 Be6 Nc3 O-O-O": {
+      "text": "7...O-O-O puts the rook on the open d-file and the king on a safe square. Black has the initiative (about -0.8).",
+      "squares": [
+        "d8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6 Nf3 Be6 Nc3 O-O-O e3": {
+      "text": "8.e3 opens the bishop on f1 so White can try to win the pawn on c4.",
+      "arrows": [
+        "f1c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 dxe5 Qxd1+ Nxd1 Nc6 Nf3 Be6 Nc3 O-O-O e3 Nge7": {
+      "text": "8...Nge7 develops the last minor piece and keeps the pawn on c4 defended. Black has the more active position and a lasting initiative.",
+      "arrows": [
+        "e7d5:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5": {
+      "text": "4.d5 closes the center and takes space. White wants e4 and Bxc4, but the pawn on d5 can become a target. Black is a bit better (about -0.7) if it develops correctly.",
+      "squares": [
+        "d5:green"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6": {
+      "text": "4...Nf6 develops and attacks the new pawn. Black will undermine it with ...c6.",
+      "arrows": [
+        "f6d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4": {
+      "text": "5.e4 defends the pawn on d5 and prepares Bxc4. The engine would play 5...b5, keeping the pawn on c4, but the repertoire move 5...c6 also gives a good game.",
+      "arrows": [
+        "e4d5:blue"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6": {
+      "text": "5...c6! undermines the pawn on d5. White takes back on c4, and the position becomes open and about equal (0.0).",
+      "arrows": [
+        "c6d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4": {
+      "text": "6.Bxc4 regains the pawn, and the bishop eyes f7.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5": {
+      "text": "6...cxd5 opens the c-file and attacks the bishop.",
+      "arrows": [
+        "d5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5 exd5": {
+      "text": "7.exd5 recaptures with the pawn. White has given up the e-file and Black will develop with ...Bd6 and ...O-O, then play on the open e-file.",
+      "arrows": [
+        "d5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5 exd5 Bd6": {
+      "text": "7...Bd6 defends the pawn on e5 and prepares to castle.",
+      "arrows": [
+        "d6e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5 exd5 Bd6 Nf3": {
+      "text": "8.Nf3 attacks the pawn on e5, but the bishop on d6 defends it.",
+      "arrows": [
+        "f3e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5 exd5 Bd6 Nf3 O-O": {
+      "text": "8...O-O. Black is castled, the pawn on e5 is protected, and the e-file is open for the rook. The game is balanced.",
+      "squares": [
+        "e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5 Nxd5": {
+      "text": "7.Nxd5 takes the pawn with the knight, and the knight attacks f6 and e7. The idea is to keep the center closed, but there is a tactical answer.",
+      "arrows": [
+        "d5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 d5 Nf6 e4 c6 Bxc4 cxd5 Nxd5 Nxe4": {
+      "text": "7...Nxe4 takes the pawn on e4. The knight is protected and the position is equal.",
+      "arrows": [
+        "e4f2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3": {
+      "text": "4.e3 is the quiet way: White opens the bishop to take back c4 and delays the fight in the center. The engine rates it as the best move, about +0.3.",
+      "arrows": [
+        "f1c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4": {
+      "text": "4...exd4 takes the pawn and attacks the knight on c3 and the pawn on e3.",
+      "arrows": [
+        "d4c3:red",
+        "d4e3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4": {
+      "text": "5.exd4 recaptures with the pawn. White gets a pawn on d4 and open lines for the bishops, and Black's extra pawn on c4 is going to be given back.",
+      "arrows": [
+        "f1c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6": {
+      "text": "5...Nf6 develops with an eye on d5 and e4.",
+      "arrows": [
+        "f6e4:blue",
+        "f6d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6 Bxc4": {
+      "text": "6.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6 Bxc4 Bd6": {
+      "text": "6...Bd6 develops the bishop on the b8-h2 diagonal, and it points at h2. Black is solid.",
+      "arrows": [
+        "d6h2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6 Bxc4 Bd6 Nf3": {
+      "text": "7.Nf3 develops and covers h2.",
+      "arrows": [
+        "f3h2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6 Bxc4 Bd6 Nf3 O-O": {
+      "text": "7...O-O. Black is castled and has an equal position."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6 Bxc4 Bd6 Nf3 O-O O-O": {
+      "text": "8.O-O. Both sides have finished development."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 exd4 Nf6 Bxc4 Bd6 Nf3 O-O O-O Nc6": {
+      "text": "8...Nc6 brings the last piece into play and attacks the pawn on d4. The position is equal (about +0.2).",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4": {
+      "text": "5.Qxd4 puts the queen in the center, but 5...Qxd4 forces an endgame.",
+      "arrows": [
+        "d4d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4": {
+      "text": "5...Qxd4 trades queens. White will recapture with the pawn.",
+      "arrows": [
+        "d4e3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4": {
+      "text": "6.exd4 leaves White with an isolated pawn on d4. It is a small weakness, but White gets active pieces in return.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6": {
+      "text": "6...Nf6 develops the knight. Black is fine, and the game is about equal.",
+      "arrows": [
+        "f6e4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6 Bxc4": {
+      "text": "7.Bxc4 regains the pawn."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6 Bxc4 Bd6": {
+      "text": "7...Bd6 develops, and Black will castle next.",
+      "arrows": [
+        "d6h2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6 Bxc4 Bd6 Nf3": {
+      "text": "8.Nf3 develops."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6 Bxc4 Bd6 Nf3 O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6 Bxc4 Bd6 Nf3 O-O O-O": {
+      "text": "9.O-O."
+    },
+    "d4 d5 c4 dxc4 Nc3 e5 e3 exd4 Qxd4 Qxd4 exd4 Nf6 Bxc4 Bd6 Nf3 O-O O-O Nc6": {
+      "text": "9...Nc6 attacks the isolated pawn on d4. Black has an easy equal game.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3": {
+      "text": "3.Nf3 is the natural developing move. White prepares e3 and Bxc4, and keeps the options of g3 and Nc3 open.",
+      "arrows": [
+        "f3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6": {
+      "text": "3...Nf6 develops and controls e4 and d5, so White cannot easily build a center with e4.",
+      "arrows": [
+        "f6e4:blue",
+        "f6d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3": {
+      "text": "4.e3 is the most common move. White prepares Bxc4 and develops quietly.",
+      "arrows": [
+        "f1c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6": {
+      "text": "4...e6 opens the bishop on f8 and prepares ...c5. Black will not hold on to the pawn but fights for the center instead.",
+      "arrows": [
+        "f8a3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4": {
+      "text": "5.Bxc4 regains the pawn and the bishop takes the long diagonal toward g8.",
+      "arrows": [
+        "c4g8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5": {
+      "text": "5...c5. Black hits the center at once, and the game turns into a typical Queen's Gambit Accepted: the pawn on d4 and the bishop on c4 become the targets.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O": {
+      "text": "6.O-O. White castles before the center opens.",
+      "squares": [
+        "g1:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4": {
+      "text": "6...cxd4 takes the pawn. White can recapture with the pawn or with the knight.",
+      "arrows": [
+        "d4e3:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4": {
+      "text": "7.exd4 gives White an isolated pawn on d4, and White gets active pieces in return: the bishop on c4, the open e-file and attacking chances on the kingside.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7": {
+      "text": "7...Be7 develops the bishop and prepares ...O-O.",
+      "squares": [
+        "e7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3": {
+      "text": "8.Nc3 develops the knight, and White supports the pawn on d4 and the pressure on d5.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O": {
+      "text": "8...O-O. Black is castled and has a solid position. The plan is ...a6, ...b5, ...Bb7 and ...Nbd7-b6 or ...Nd5 to blockade the isolated pawn.",
+      "squares": [
+        "d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1": {
+      "text": "9.Re1 puts the rook on the e-file and prepares Bg5 or the attack on e6.",
+      "arrows": [
+        "e1e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1 a6": {
+      "text": "9...a6 prepares ...b5 to kick the bishop from c4 and to gain space.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1 a6 Bg5": {
+      "text": "10.Bg5 pins the knight on f6 against the bishop on e7. White wants to exploit it in some lines.",
+      "arrows": [
+        "g5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1 a6 Bg5 b5": {
+      "text": "10...b5 attacks the bishop on c4 and gains space on the queenside. The game is roughly equal.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1 a6 Bg5 b5 Bb3": {
+      "text": "11.Bb3 keeps the bishop on the diagonal that points at f7.",
+      "arrows": [
+        "b3f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1 a6 Bg5 b5 Bb3 Bb7": {
+      "text": "11...Bb7 develops the last bishop on the long diagonal. Black is at least equal and has a clear plan: ...Nbd7 and ...Nb6-d5.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Re1": {
+      "text": "8.Re1 reaches the same position as 8.Nc3 with a different move order.",
+      "arrows": [
+        "e1e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Re1 O-O": {
+      "text": "8...O-O. Black castles.",
+      "squares": [
+        "g8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3": {
+      "text": "9.Nc3. The position is the same as in the line with 8.Nc3 O-O 9.Re1.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4": {
+      "text": "7.Nxd4 recaptures with the knight. White's structure is healthy, and the knight on d4 is centralized, but the bishop on c4 can become a target for ...Nc6 or ...a6 and ...b5.",
+      "squares": [
+        "d4:green"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7": {
+      "text": "7...Be7 develops and prepares ...O-O.",
+      "squares": [
+        "e7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3": {
+      "text": "8.Nc3 develops the knight.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O": {
+      "text": "8...O-O. Black is castled, with a solid position."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3": {
+      "text": "9.a3 prepares b4 to gain space and chase the bishop away later.",
+      "arrows": [
+        "a3b4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6": {
+      "text": "9...a6 prepares ...b5.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6 b4": {
+      "text": "10.b4 gains space on the queenside and prepares Bb2.",
+      "squares": [
+        "b4:green"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6 b4 b5": {
+      "text": "10...b5 attacks the bishop on c4, which has to retreat.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6 b4 b5 Bb3": {
+      "text": "11.Bb3 keeps the bishop on the a2-g8 diagonal.",
+      "arrows": [
+        "b3f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6 b4 b5 Bb3 Bb7": {
+      "text": "11...Bb7 develops and attacks along the long diagonal.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6 b4 b5 Bb3 Bb7 Bb2": {
+      "text": "12.Bb2 completes development. The position is level.",
+      "arrows": [
+        "b2g7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O a3 a6 b4 b5 Bb3 Bb7 Bb2 Nbd7": {
+      "text": "12...Nbd7 develops the last minor piece and prepares ...Qb6 or ...Rc8. Black is equal."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O b3": {
+      "text": "9.b3 prepares Bb2 on the long diagonal. This is a quieter plan than a3 and b4.",
+      "arrows": [
+        "b3b2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O b3 a6": {
+      "text": "9...a6 prepares ...b5.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2": {
+      "text": "10.Bb2 puts the bishop on the long diagonal, aiming at g7.",
+      "arrows": [
+        "b2g7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2 b5": {
+      "text": "10...b5 attacks the bishop on c4.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2 b5 Be2": {
+      "text": "11.Be2 retreats the bishop to the safe square e2."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2 b5 Be2 Bb7": {
+      "text": "11...Bb7 completes the setup, and the position is equal. The bishops on b2 and b7 are both on the long diagonal.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3": {
+      "text": "6.Nc3 develops and leaves the king in the center for a while, so Black can take on d4 at once.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3 cxd4": {
+      "text": "6...cxd4 takes the pawn on d4.",
+      "arrows": [
+        "d4c3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3 cxd4 exd4": {
+      "text": "7.exd4 recaptures, and White has an isolated pawn on d4, with active pieces.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3 cxd4 exd4 Be7": {
+      "text": "7...Be7 develops the bishop.",
+      "squares": [
+        "e7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3 cxd4 exd4 Be7 O-O": {
+      "text": "8.O-O. This transposes into the main line."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3 cxd4 exd4 Be7 O-O O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 Nc3 cxd4 exd4 Be7 O-O O-O Re1": {
+      "text": "9.Re1. The main line has appeared by a different order.",
+      "arrows": [
+        "e1e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Bg5": {
+      "text": "4.Bg5 develops the bishop outside the pawn chain and eyes the knight on f6. Black answers actively.",
+      "arrows": [
+        "g5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Bg5 Ne4": {
+      "text": "4...Ne4! attacks the bishop, and the knight is very well placed in the center. White has to move the bishop (about -0.3).",
+      "arrows": [
+        "e4g5:red"
+      ],
+      "squares": [
+        "g5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Bg5 Ne4 Bh4": {
+      "text": "5.Bh4 keeps the bishop on the diagonal, so the pawn on e7 is under some pressure.",
+      "arrows": [
+        "h4e7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Bg5 Ne4 Bh4 c5": {
+      "text": "5...c5! hits d4 and prepares ...Qa5+. White's center is under pressure, and the engine gives Black about 0.8.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Bg5 Ne4 Bh4 c5 e3": {
+      "text": "6.e3 defends the pawn on d4 and prepares Bxc4.",
+      "arrows": [
+        "e3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Bg5 Ne4 Bh4 c5 e3 Qa5+": {
+      "text": "6...Qa5+ checks the king along the diagonal and Black keeps the edge (about -0.5).",
+      "arrows": [
+        "a5e1:red"
+      ],
+      "squares": [
+        "e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3": {
+      "text": "4.g3 fianchettoes the bishop to win back the pawn on c4 along the long diagonal.",
+      "arrows": [
+        "g3g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6": {
+      "text": "4...Nc6 develops and attacks the pawn on d4. White has no time for the pawn on c4 now.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2": {
+      "text": "5.Bg2 develops the bishop, but d4 is only defended by the knight and the queen.",
+      "arrows": [
+        "g2b7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5": {
+      "text": "5...e5! Black strikes in the center at once and attacks d4. The engine gives Black the edge (about -0.5).",
+      "arrows": [
+        "e5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 Nxe5": {
+      "text": "6.Nxe5 captures the pawn, but Black has a good answer in ...Nxe5.",
+      "arrows": [
+        "e5c6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 Nxe5 Nxe5": {
+      "text": "6...Nxe5 takes the knight on e5. White has to take back with the pawn."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 Nxe5 Nxe5 dxe5": {
+      "text": "7.dxe5 recaptures, and Black has a strong move.",
+      "squares": [
+        "d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 Nxe5 Nxe5 dxe5 Qxd1+": {
+      "text": "7...Qxd1+ trades the queens with check.",
+      "arrows": [
+        "d1e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 Nxe5 Nxe5 dxe5 Qxd1+ Kxd1": {
+      "text": "8.Kxd1 is forced: White loses the right to castle. Each side has won a pawn, but White's king is stuck in the center.",
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 Nxe5 Nxe5 dxe5 Qxd1+ Kxd1 Ng4": {
+      "text": "8...Ng4 attacks the pawns on e5 and f2. White cannot defend both, so Black regains the pawn (about -0.5).",
+      "arrows": [
+        "g4e5:red",
+        "g4f2:red"
+      ],
+      "squares": [
+        "e5:yellow",
+        "f2:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 O-O": {
+      "text": "6.O-O castles, and it looks natural but it does not help the pawn on d4.",
+      "squares": [
+        "g1:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 O-O exd4": {
+      "text": "6...exd4 takes a second pawn. White gets compensation in development and the long diagonal for the bishop, but the engine still prefers Black (about -0.6).",
+      "arrows": [
+        "d4e3:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 dxe5": {
+      "text": "6.dxe5 is a mistake: Black does not need to hurry to take the pawn back.",
+      "arrows": [
+        "d8d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 dxe5 Qxd1+": {
+      "text": "6...Qxd1+ trades queens.",
+      "arrows": [
+        "d1e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 dxe5 Qxd1+ Kxd1": {
+      "text": "7.Kxd1 forced. The king is stuck in the center.",
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 dxe5 Qxd1+ Kxd1 Ng4": {
+      "text": "7...Ng4 attacks the pawn on e5 and the pawn on f2 together. White is in trouble (about -1.3).",
+      "arrows": [
+        "g4e5:red",
+        "g4f2:red"
+      ],
+      "squares": [
+        "f2:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 dxe5 Qxd1+ Kxd1 Ng4 Ke1": {
+      "text": "8.Ke1 defends f2, but the pawn on e5 falls.",
+      "arrows": [
+        "e1f2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 g3 Nc6 Bg2 e5 dxe5 Qxd1+ Kxd1 Ng4 Ke1 Ngxe5": {
+      "text": "8...Ngxe5 regains the pawn. The engine prefers 8...Bc5 (about -1.3), but this is also good for Black.",
+      "arrows": [
+        "e5f3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+": {
+      "text": "4.Qa4+ checks and wins back the pawn on c4. The repertoire answer is 4...Nbd7, after which Black gets queenside play with ...e6, ...a6 and ...b5.",
+      "arrows": [
+        "a4e8:red"
+      ],
+      "squares": [
+        "e8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7": {
+      "text": "4...Nbd7 blocks the check with a developing move. White takes the pawn on c4."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4": {
+      "text": "5.Qxc4 regains the pawn. The queen is on an open diagonal, so Black will gain tempi against it with ...a6 and ...b5.",
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6": {
+      "text": "5...e6 prepares ...a6 and ...b5, and opens the bishop on f8.",
+      "squares": [
+        "f8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Nc3": {
+      "text": "6.Nc3 develops the knight and prepares e4.",
+      "arrows": [
+        "c3e4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Nc3 a6": {
+      "text": "6...a6 prepares ...b5, which will chase the queen away.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Nc3 a6 e4": {
+      "text": "7.e4 builds a strong center.",
+      "arrows": [
+        "e4d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Nc3 a6 e4 b5": {
+      "text": "7...b5 hits the queen with the pawn, and gains time.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Nc3 a6 e4 b5 Qd3": {
+      "text": "8.Qd3 retreats the queen, and Black has gained space on the queenside.",
+      "squares": [
+        "d3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Nc3 a6 e4 b5 Qd3 Bb7": {
+      "text": "8...Bb7 develops the bishop on the long diagonal and puts pressure on e4. Black is a little better (about -0.4).",
+      "arrows": [
+        "b7e4:red"
+      ],
+      "squares": [
+        "e4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Bf4": {
+      "text": "6.Bf4 develops the bishop. The queen on c4 is exposed, so Black attacks the center with ...c5.",
+      "arrows": [
+        "f4c7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Bf4 c5": {
+      "text": "6...c5 attacks d4 and the center. Black gets good play (about -0.5).",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Bf4 c5 e3": {
+      "text": "7.e3 defends the pawn on d4.",
+      "arrows": [
+        "e3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Qa4+ Nbd7 Qxc4 e6 Bf4 c5 e3 a6": {
+      "text": "7...a6 prepares ...b5 to chase the queen away, with a comfortable game for Black.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3": {
+      "text": "4.Nc3 prepares e4, so that White can build a big center. Black has to find a way to keep the extra pawn or to challenge the center, and the repertoire uses 4...a6.",
+      "arrows": [
+        "c3e4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6": {
+      "text": "4...a6 prepares ...b5 to hold the pawn on c4. White has three main answers: e4, e3 and a4.",
+      "arrows": [
+        "a6b5:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4": {
+      "text": "5.e4 takes the center at once and threatens e5, which would drive the knight away. This is the sharpest reply.",
+      "arrows": [
+        "e4e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5": {
+      "text": "5...b5 defends the pawn on c4 and the extra pawn is kept for now.",
+      "arrows": [
+        "b5c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5": {
+      "text": "6.e5 attacks the knight on f6.",
+      "arrows": [
+        "e5f6:red"
+      ],
+      "squares": [
+        "f6:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5": {
+      "text": "6...Nd5 puts the knight in the center. It is attacked by the knight on c3 and defended by the queen.",
+      "arrows": [
+        "c3d5:red"
+      ],
+      "squares": [
+        "d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4": {
+      "text": "7.a4 attacks the pawn on b5 to open lines on the queenside.",
+      "arrows": [
+        "a4b5:red"
+      ],
+      "squares": [
+        "b5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6": {
+      "text": "7...e6 defends the knight on d5 and opens the bishop on f8.",
+      "arrows": [
+        "e6d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5": {
+      "text": "8.axb5 takes the pawn, and the pawn on b5 attacks a6.",
+      "arrows": [
+        "b5a6:red"
+      ],
+      "squares": [
+        "a6:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6": {
+      "text": "8...Nb6 retreats the knight so that it protects c4. The position is equal (about +0.1).",
+      "arrows": [
+        "b6c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6": {
+      "text": "9.bxa6 opens the a-file. Black has to recapture with the rook.",
+      "arrows": [
+        "a6b7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6": {
+      "text": "9...Rxa6 recaptures and the rooks face each other on the a-file.",
+      "arrows": [
+        "a6a1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6 Rxa6": {
+      "text": "10.Rxa6 trades the rooks.",
+      "arrows": [
+        "a6b6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6 Rxa6 Nxa6": {
+      "text": "10...Nxa6 recaptures and brings the knight to a6. It is not a great square, but it is safe and the knight can go to b4 or c5 later.",
+      "arrows": [
+        "a6c5:blue",
+        "a6b4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6 Rxa6 Nxa6 Be2": {
+      "text": "11.Be2 develops the bishop and prepares castling. The pawn on c4 is attacked, and defended by the knight on b6.",
+      "arrows": [
+        "e2c4:red"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6 Rxa6 Nxa6 Be2 Bb7": {
+      "text": "11...Bb7 develops the last piece. Black has a solid position.",
+      "arrows": [
+        "b7f3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6 Rxa6 Nxa6 Be2 Bb7 O-O": {
+      "text": "12.O-O."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 bxa6 Rxa6 Rxa6 Nxa6 Be2 Bb7 O-O Be7": {
+      "text": "12...Be7 prepares ...O-O, and the position is equal."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3": {
+      "text": "9.Be3 develops the bishop and prepares to meet ...axb5 with something.",
+      "arrows": [
+        "e3b6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7": {
+      "text": "9...Bb7 develops the bishop on the long diagonal and prepares ...Be7 and castling.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7 Be2": {
+      "text": "10.Be2 prepares castling."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7 Be2 Be7": {
+      "text": "10...Be7 prepares castling."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7 Be2 Be7 O-O": {
+      "text": "11.O-O."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7 Be2 Be7 O-O O-O": {
+      "text": "11...O-O. Both sides are castled. Black has a healthy position."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7 Be2 Be7 O-O O-O bxa6": {
+      "text": "12.bxa6 opens the a-file."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 e5 Nd5 a4 e6 axb5 Nb6 Be3 Bb7 Be2 Be7 O-O O-O bxa6 Rxa6": {
+      "text": "12...Rxa6. Black has a good position, with all the pieces developed."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4": {
+      "text": "6.a4 attacks the pawn on b5 at once.",
+      "arrows": [
+        "a4b5:red"
+      ],
+      "squares": [
+        "b5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4": {
+      "text": "6...b4! gains time on the knight and leaves the pawn on e4 hanging, since the knight no longer protects it.",
+      "arrows": [
+        "b4c3:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4 Na2": {
+      "text": "7.Na2 retreats the knight and prepares to take on b4.",
+      "arrows": [
+        "a2b4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4 Na2 Nxe4": {
+      "text": "7...Nxe4 takes the pawn on e4. The pawn on b4 is attacked by the knight on a2, but Black can defend it later with ...e6 and ...Bxb4.",
+      "arrows": [
+        "e4f2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4 Na2 Nxe4 Bxc4": {
+      "text": "8.Bxc4 regains the pawn on c4. Black is a pawn up (the pawn on e4), but White has some compensation.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4 Na2 Nxe4 Bxc4 e6": {
+      "text": "8...e6 defends the pawn on b4 with the bishop f8.",
+      "arrows": [
+        "f8b4:blue"
+      ],
+      "squares": [
+        "b4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4 Na2 Nxe4 Bxc4 e6 O-O": {
+      "text": "9.O-O. White castles and keeps compensation for the pawn, but the engine prefers Black slightly (about -0.4)."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4 b5 a4 b4 Na2 Nxe4 Bxc4 e6 O-O Bb7": {
+      "text": "9...Bb7 develops the bishop on the long diagonal.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3": {
+      "text": "5.e3 prepares Bxc4 and does not allow ...Nxe4 tactics. It is a quiet plan.",
+      "arrows": [
+        "f1c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5": {
+      "text": "5...b5 holds the pawn on c4 again.",
+      "arrows": [
+        "b5c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4": {
+      "text": "6.a4 attacks the pawn on b5.",
+      "arrows": [
+        "a4b5:red"
+      ],
+      "squares": [
+        "b5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4": {
+      "text": "6...b4 attacks the knight and gains space.",
+      "arrows": [
+        "b4c3:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Na2": {
+      "text": "7.Na2 attacks the pawn on b4, so Black has to defend it.",
+      "arrows": [
+        "a2b4:red"
+      ],
+      "squares": [
+        "b4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Na2 e6": {
+      "text": "7...e6 defends the pawn on b4 with the bishop f8, and opens the bishop.",
+      "arrows": [
+        "f8b4:blue"
+      ],
+      "squares": [
+        "b4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Na2 e6 Bxc4": {
+      "text": "8.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Na2 e6 Bxc4 Bb7": {
+      "text": "8...Bb7 develops the bishop. The engine thinks the position is slightly better for Black (about -0.2).",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Na2 e6 Bxc4 Bb7 O-O": {
+      "text": "9.O-O."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Na2 e6 Bxc4 Bb7 O-O c5": {
+      "text": "9...c5 hits the center. Black has an easy game.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Nb1": {
+      "text": "7.Nb1 retreats the knight. It can go back to d2 to recapture on c4.",
+      "arrows": [
+        "b1d2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Nb1 e6": {
+      "text": "7...e6 opens the bishop on f8, and the pawn on b4 is defended by it.",
+      "arrows": [
+        "f8b4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Nb1 e6 Bxc4": {
+      "text": "8.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Nb1 e6 Bxc4 Bb7": {
+      "text": "8...Bb7 develops the bishop.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Nb1 e6 Bxc4 Bb7 O-O": {
+      "text": "9.O-O."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e3 b5 a4 b4 Nb1 e6 Bxc4 Bb7 O-O c5": {
+      "text": "9...c5 hits the center. Black is solid and has an easy game.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4": {
+      "text": "5.a4 stops ...b5, so the pawn on c4 can no longer be held. Black develops with ...e6 and plans ...c5 or ...Bb4.",
+      "arrows": [
+        "a4b5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6": {
+      "text": "5...e6 develops and opens the bishop f8. White will take back c4, and Black aims for central counterplay.",
+      "squares": [
+        "f8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4": {
+      "text": "6.e4 takes the center.",
+      "arrows": [
+        "e4d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4": {
+      "text": "6...Bb4 pins the knight on c3 and puts pressure on e4.",
+      "arrows": [
+        "b4c3:red",
+        "b4e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5": {
+      "text": "7.e5 attacks the knight on f6.",
+      "arrows": [
+        "e5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5": {
+      "text": "7...Nd5 puts the knight in the center, where it hits c3. The position is equal.",
+      "arrows": [
+        "d5c3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2": {
+      "text": "8.Bd2 unpins the knight and protects it.",
+      "arrows": [
+        "d2c3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5": {
+      "text": "8...b5 defends the pawn on c4 and hits the pawn on a4.",
+      "arrows": [
+        "b5a4:red"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5": {
+      "text": "9.axb5 opens the a-file.",
+      "arrows": [
+        "b5a6:red"
+      ],
+      "squares": [
+        "a6:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6": {
+      "text": "9...Nb6 retreats the knight to keep an eye on c4.",
+      "arrows": [
+        "b6c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6": {
+      "text": "10.bxa6 opens the a-file.",
+      "arrows": [
+        "a6b7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6": {
+      "text": "10...Rxa6 recaptures with the rook.",
+      "arrows": [
+        "a6a1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6 Rxa6": {
+      "text": "11.Rxa6 trades the rooks.",
+      "arrows": [
+        "a6b6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6 Rxa6 Bxa6": {
+      "text": "11...Bxa6 recaptures with the bishop, which defends the pawn on c4 along the diagonal.",
+      "arrows": [
+        "a6c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6 Rxa6 Bxa6 Be2": {
+      "text": "12.Be2 attacks the pawn on c4, but it is defended by the knight on b6 and the bishop on a6.",
+      "arrows": [
+        "e2c4:red"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6 Rxa6 Bxa6 Be2 O-O": {
+      "text": "12...O-O. Black is castled; material is equal, and the pawn on c4 cramps White.",
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6 Rxa6 Bxa6 Be2 O-O O-O": {
+      "text": "13.O-O."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 e5 Nd5 Bd2 b5 axb5 Nb6 bxa6 Rxa6 Rxa6 Bxa6 Be2 O-O O-O Nc6": {
+      "text": "13...Nc6 brings the last minor piece into play and puts pressure on e5. The position is balanced (about 0.0).",
+      "arrows": [
+        "c6e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 Bxc4": {
+      "text": "7.Bxc4 regains the pawn, and the e4 pawn is attacked.",
+      "arrows": [
+        "c4e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 Bxc4 Nxe4": {
+      "text": "7...Nxe4 takes the pawn, and the knight on c3 is pinned so it cannot recapture. Black is OK.",
+      "arrows": [
+        "e4c3:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 Bxc4 Nxe4 O-O": {
+      "text": "8.O-O breaks the pin on c3 and prepares the recapture on e4.",
+      "arrows": [
+        "c3e4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e4 Bb4 Bxc4 Nxe4 O-O Nf6": {
+      "text": "8...Nf6 retreats the knight to safety. The position is equal.",
+      "squares": [
+        "f6:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3": {
+      "text": "6.e3 is solid; White prepares Bxc4.",
+      "arrows": [
+        "f1c4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5": {
+      "text": "6...c5 hits the center at once.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5 Bxc4": {
+      "text": "7.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5 Bxc4 cxd4": {
+      "text": "7...cxd4 takes the pawn on d4.",
+      "arrows": [
+        "d4e3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5 Bxc4 cxd4 exd4": {
+      "text": "8.exd4 leaves White with an isolated pawn on d4.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5 Bxc4 cxd4 exd4 Be7": {
+      "text": "8...Be7 develops the bishop."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5 Bxc4 cxd4 exd4 Be7 O-O": {
+      "text": "9.O-O. White is castled and has active pieces for the isolated pawn."
+    },
+    "d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 a4 e6 e3 c5 Bxc4 cxd4 exd4 Be7 O-O O-O": {
+      "text": "9...O-O. Black has an easy equal position."
+    },
+    "d4 d5 c4 dxc4 Bf4": {
+      "text": "3.Bf4 develops the bishop before playing e3, so that it is not locked in. White will take back c4 with e3 and Bxc4.",
+      "arrows": [
+        "f4c7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6": {
+      "text": "3...Nf6 develops and controls e4 and d5.",
+      "arrows": [
+        "f6e4:blue",
+        "f6d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3": {
+      "text": "4.e3 prepares Bxc4.",
+      "arrows": [
+        "f1c4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6": {
+      "text": "4...e6 opens the bishop on f8 and prepares ...c5.",
+      "squares": [
+        "f8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4": {
+      "text": "5.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5": {
+      "text": "5...c5 hits the center and the pawn on d4.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3": {
+      "text": "6.Nf3 defends the pawn on d4.",
+      "arrows": [
+        "f3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4": {
+      "text": "6...cxd4 takes the pawn.",
+      "arrows": [
+        "d4e3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4": {
+      "text": "7.exd4 gives White an isolated pawn on d4.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6": {
+      "text": "7...Bd6 offers the trade of the dark-squared bishops. Black removes White's most active piece.",
+      "arrows": [
+        "d6f4:red"
+      ],
+      "squares": [
+        "f4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6 Bxd6": {
+      "text": "8.Bxd6 accepts the trade."
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6 Bxd6 Qxd6": {
+      "text": "8...Qxd6 recaptures, and the queen eyes the pawn on d4.",
+      "arrows": [
+        "d6d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6 Bxd6 Qxd6 O-O": {
+      "text": "9.O-O."
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6 Bxd6 Qxd6 O-O O-O": {
+      "text": "9...O-O. Black has an easy game; the isolated pawn is a small weakness for White.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6 Bxd6 Qxd6 O-O O-O Nc3": {
+      "text": "10.Nc3 develops the knight.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Bf4 Nf6 e3 e6 Bxc4 c5 Nf3 cxd4 exd4 Bd6 Bxd6 Qxd6 O-O O-O Nc3 a6": {
+      "text": "10...a6 prepares ...b5, which would gain space. Black is fine (about -0.2).",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3": {
+      "text": "3.g3 aims to take back the pawn on c4 with the bishop on the long diagonal. Black reacts at once in the center.",
+      "arrows": [
+        "g3g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5": {
+      "text": "3...e5! hits the center before White can develop. White cannot defend the pawn on d4 and recover c4 at the same time. The engine likes Black (about -0.4).",
+      "arrows": [
+        "e5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 dxe5": {
+      "text": "4.dxe5 wins a pawn for the moment, but the queens come off.",
+      "arrows": [
+        "d8d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 dxe5 Qxd1+": {
+      "text": "4...Qxd1+ trades the queens with check.",
+      "arrows": [
+        "d1e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 dxe5 Qxd1+ Kxd1": {
+      "text": "5.Kxd1 forced. White's king has lost the right to castle.",
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 dxe5 Qxd1+ Kxd1 Nc6": {
+      "text": "5...Nc6 attacks the pawn on e5.",
+      "arrows": [
+        "c6e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 dxe5 Qxd1+ Kxd1 Nc6 Nf3": {
+      "text": "6.Nf3 defends the pawn on e5, but there is a pin.",
+      "arrows": [
+        "f3e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 dxe5 Qxd1+ Kxd1 Nc6 Nf3 Bg4": {
+      "text": "6...Bg4! pins the knight on f3 to the king on d1, and the pawn on e5 will fall. Black is clearly better (about -1.0).",
+      "arrows": [
+        "g4f3:red"
+      ],
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Nf3": {
+      "text": "4.Nf3 defends the pawn on d4 with the knight, but it does not stop the exchange.",
+      "arrows": [
+        "f3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Nf3 exd4": {
+      "text": "4...exd4 takes the pawn on d4.",
+      "arrows": [
+        "d4f3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Nf3 exd4 Nxd4": {
+      "text": "5.Nxd4 recaptures with the knight, and the knight is centralized.",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Nf3 exd4 Nxd4 Bc5": {
+      "text": "5...Bc5 attacks the knight on d4 and develops the bishop. Black has a pawn more and a comfortable game (about -0.7).",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Bg2": {
+      "text": "4.Bg2? is a mistake, because it leaves the pawn on d4 undefended.",
+      "arrows": [
+        "g2b7:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Bg2 Qxd4": {
+      "text": "4...Qxd4 takes the pawn, and the queen is safe in the center.",
+      "arrows": [
+        "d4c3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Bg2 Qxd4 Qxd4": {
+      "text": "5.Qxd4 trades queens.",
+      "arrows": [
+        "d4d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Bg2 Qxd4 Qxd4 exd4": {
+      "text": "5...exd4. Black has won a second pawn and stays two pawns up (about -1.9).",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Bg2 Qxd4 Qxd4 exd4 Nf3": {
+      "text": "6.Nf3 attacks the pawn on d4.",
+      "arrows": [
+        "f3d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 g3 e5 Bg2 Qxd4 Qxd4 exd4 Nf3 Nc6": {
+      "text": "6...Nc6 defends the pawn on d4. Black is clearly better.",
+      "arrows": [
+        "c6d4:blue"
+      ],
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+": {
+      "text": "3.Qa4+ regains the pawn at once, at the price of an early queen move. Black blocks with ...Nd7.",
+      "arrows": [
+        "a4e8:red"
+      ],
+      "squares": [
+        "e8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7": {
+      "text": "3...Nd7 blocks the check and prepares ...Ngf6 or ...e5. The knight also eyes the e5 and b6 squares.",
+      "arrows": [
+        "d7b6:blue",
+        "d7e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4": {
+      "text": "4.Qxc4 regains the pawn.",
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5": {
+      "text": "4...e5! hits the center. The queen on c4 has few good squares, and Black gains time.",
+      "arrows": [
+        "e5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5 dxe5": {
+      "text": "5.dxe5 takes the pawn, but the knight can come to e5 with tempo.",
+      "arrows": [
+        "d7e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5 dxe5 Nxe5": {
+      "text": "5...Nxe5 attacks the queen and regains the pawn.",
+      "arrows": [
+        "e5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5 dxe5 Nxe5 Qc2": {
+      "text": "6.Qc2 retreats the queen and defends against ...Nd3+.",
+      "arrows": [
+        "c2d3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5 dxe5 Nxe5 Qc2 Nf6": {
+      "text": "6...Nf6 develops with an easy game for Black (about -0.3).",
+      "arrows": [
+        "f6e4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5 d5": {
+      "text": "5.d5 gains space, but gives Black a clear target.",
+      "squares": [
+        "d5:green"
+      ]
+    },
+    "d4 d5 c4 dxc4 Qa4+ Nd7 Qxc4 e5 d5 Nb6": {
+      "text": "5...Nb6 attacks the queen with the knight, and Black stands much better (about -1.5).",
+      "arrows": [
+        "b6c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4": {
+      "text": "3.e4 takes the center at once, giving up the pawn on c4 for a while. Black replies in the center.",
+      "arrows": [
+        "e4d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5": {
+      "text": "3...e5! counterattacks in the center. White has several ways to react: Nf3, d5, dxe5 and Bxc4.",
+      "arrows": [
+        "e5d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3": {
+      "text": "4.Nf3 defends d4 and develops with an eye on e5.",
+      "arrows": [
+        "f3e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+": {
+      "text": "4...Bb4+ forces White to decide how to meet the check.",
+      "arrows": [
+        "b4e1:red"
+      ],
+      "squares": [
+        "e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3": {
+      "text": "5.Nc3 blocks the check with the knight, which is now pinned.",
+      "arrows": [
+        "b4c3:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4": {
+      "text": "5...exd4 attacks the pinned knight with a pawn. White has to react to the threat.",
+      "arrows": [
+        "d4c3:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4": {
+      "text": "6.Nxd4 recaptures with the knight, which keeps the pin on c3.",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7": {
+      "text": "6...Ne7 prepares ...Nbc6 to hit the knight on d4, and it keeps the pin on c3.",
+      "arrows": [
+        "e7c6:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4": {
+      "text": "7.Bxc4 regains the pawn on c4.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6": {
+      "text": "7...Nbc6 attacks the knight on d4 and develops.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3": {
+      "text": "8.Be3 defends the knight on d4.",
+      "arrows": [
+        "e3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O": {
+      "text": "8...O-O. Black has castled and has an even game."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O": {
+      "text": "9.O-O. White unpins the knight by castling."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4": {
+      "text": "9...Nxd4 trades the knights. The aim is to damage White's structure with ...Bxc3 later.",
+      "arrows": [
+        "d4e2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4": {
+      "text": "10.Bxd4 recaptures with the bishop.",
+      "arrows": [
+        "d4b6:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6": {
+      "text": "10...Nc6 attacks the bishop on d4.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3": {
+      "text": "11.Be3 retreats the bishop."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3": {
+      "text": "11...Bxc3 takes the knight, and White will have to recapture with the b-pawn, which breaks the queenside structure.",
+      "arrows": [
+        "c3b2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3": {
+      "text": "12.bxc3 recaptures, but the pawns on a2 and c3 are isolated and weak.",
+      "squares": [
+        "c3:red",
+        "a2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1": {
+      "text": "12...Qxd1 trades the queens and heads for a safe endgame.",
+      "arrows": [
+        "d1d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1": {
+      "text": "13.Rfxd1 recaptures with the rook. White has the bishop pair, but the weak queenside pawns balance it. The endgame is equal."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5": {
+      "text": "13...Na5 attacks the bishop on c4 to make White part with the bishop pair.",
+      "arrows": [
+        "a5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5 Be2": {
+      "text": "14.Be2 retreats the bishop."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5 Be2 Be6": {
+      "text": "14...Be6 develops the last piece. The position is equal.",
+      "arrows": [
+        "e6c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5 Bb3": {
+      "text": "14.Bb3 keeps the bishop on the diagonal."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5 Bb3 Nxb3": {
+      "text": "14...Nxb3 trades the knight for the bishop.",
+      "arrows": [
+        "b3a1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5 Bb3 Nxb3 axb3": {
+      "text": "15.axb3 recaptures, and the pawns on b3 and c3 are weak targets."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Bxc4 Nbc6 Be3 O-O O-O Nxd4 Bxd4 Nc6 Be3 Bxc3 bxc3 Qxd1 Rfxd1 Na5 Bb3 Nxb3 axb3 Be6": {
+      "text": "15...Be6 develops. White's structure is damaged, and Black has an equal endgame with chances to play for a win."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Qa4+": {
+      "text": "7.Qa4+ checks and attacks the bishop on b4.",
+      "arrows": [
+        "a4e8:red",
+        "a4b4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Qa4+ Nbc6": {
+      "text": "7...Nbc6 blocks and develops, defending the bishop and attacking the knight on d4.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Qa4+ Nbc6 Be3": {
+      "text": "8.Be3 defends the knight on d4.",
+      "arrows": [
+        "e3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Nxd4 Ne7 Qa4+ Nbc6 Be3 O-O": {
+      "text": "8...O-O. Black is castled and has a fine game."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4": {
+      "text": "6.Qxd4 offers a trade of queens.",
+      "arrows": [
+        "d4d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4": {
+      "text": "6...Qxd4 accepts, and the endgame is a bit easier for Black.",
+      "arrows": [
+        "d4c3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4": {
+      "text": "7.Nxd4 recaptures, and the knight on c3 stays pinned.",
+      "arrows": [
+        "b4c3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6": {
+      "text": "7...Nf6 attacks the pawn on e4 and develops.",
+      "arrows": [
+        "f6e4:red"
+      ],
+      "squares": [
+        "e4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3": {
+      "text": "8.f3 defends e4, but weakens the king.",
+      "arrows": [
+        "f3e4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5": {
+      "text": "8...Bc5 attacks the knight on d4.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3": {
+      "text": "9.Be3 defends the knight and prepares O-O-O.",
+      "arrows": [
+        "e3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6": {
+      "text": "9...Nc6 attacks the knight on d4 again.",
+      "arrows": [
+        "c6d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O": {
+      "text": "10.O-O-O puts the rook on the d-file and defends the knight.",
+      "arrows": [
+        "d1d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4": {
+      "text": "10...Nxd4 trades the knights.",
+      "arrows": [
+        "d4e2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4": {
+      "text": "11.Bxd4 recaptures with the bishop."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4": {
+      "text": "11...Bxd4 trades the bishops."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4 Rxd4": {
+      "text": "12.Rxd4 recaptures with the rook."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4 Rxd4 Be6": {
+      "text": "12...Be6 defends the pawn on c4 and develops, preparing ...O-O-O.",
+      "arrows": [
+        "e6c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4 Rxd4 Be6 Bxc4": {
+      "text": "13.Bxc4 regains the pawn."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4 Rxd4 Be6 Bxc4 Bxc4": {
+      "text": "13...Bxc4 trades bishops."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4 Rxd4 Be6 Bxc4 Bxc4 Rxc4": {
+      "text": "14.Rxc4 recaptures."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Be3 Nc6 O-O-O Nxd4 Bxd4 Bxd4 Rxd4 Be6 Bxc4 Bxc4 Rxc4 O-O-O": {
+      "text": "14...O-O-O. All the minor pieces are traded and the endgame is equal."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5": {
+      "text": "9.Ndb5 threatens Nc7+, which would fork the king and the rook.",
+      "arrows": [
+        "b5c7:red"
+      ],
+      "squares": [
+        "c7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6": {
+      "text": "9...Na6 defends the square c7.",
+      "arrows": [
+        "a6c7:blue"
+      ],
+      "squares": [
+        "c7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6 Bxc4": {
+      "text": "10.Bxc4 regains the pawn and the bishop eyes f7.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6 Bxc4 c6": {
+      "text": "10...c6 kicks the knight on b5. Black is slightly better.",
+      "arrows": [
+        "c6b5:red"
+      ],
+      "squares": [
+        "b5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6 Bxc4 c6 Na3": {
+      "text": "11.Na3 retreats the knight."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6 Bxc4 c6 Na3 b5": {
+      "text": "11...b5 attacks the bishop on c4.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6 Bxc4 c6 Na3 b5 Be2": {
+      "text": "12.Be2 retreats the bishop."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nc3 exd4 Qxd4 Qxd4 Nxd4 Nf6 f3 Bc5 Ndb5 Na6 Bxc4 c6 Na3 b5 Be2 b4": {
+      "text": "12...b4 attacks both knights at the same time. The engine says Black stands better (about -0.5).",
+      "arrows": [
+        "b4a3:red",
+        "b4c3:red"
+      ],
+      "squares": [
+        "a3:yellow",
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nbd2": {
+      "text": "5.Nbd2? is a mistake. The bishop on c1 is blocked, and the pawn on c4 gets a strong move.",
+      "arrows": [
+        "b4d2:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nbd2 c3": {
+      "text": "5...c3! attacks the knight and the pawn on b2.",
+      "arrows": [
+        "c3d2:red",
+        "c3b2:red"
+      ],
+      "squares": [
+        "d2:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nbd2 c3 bxc3": {
+      "text": "6.bxc3 takes the pawn, but opens the b-file.",
+      "squares": [
+        "c3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Nbd2 c3 bxc3 Bxc3": {
+      "text": "6...Bxc3 attacks the rook on a1 and the knight on d2. Black is clearly better (about -0.7).",
+      "arrows": [
+        "c3a1:red",
+        "c3d2:red"
+      ],
+      "squares": [
+        "a1:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2": {
+      "text": "5.Bd2 trades the bishops and solves the pin problem.",
+      "arrows": [
+        "d2b4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+": {
+      "text": "5...Bxd2+ takes the bishop.",
+      "arrows": [
+        "d2e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2": {
+      "text": "6.Qxd2 recaptures with the queen.",
+      "arrows": [
+        "d2d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4": {
+      "text": "6...exd4 takes the pawn on d4.",
+      "arrows": [
+        "d4f3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4": {
+      "text": "7.Qxd4 puts the queen in the center and offers a trade.",
+      "arrows": [
+        "d4d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4": {
+      "text": "7...Qxd4 trades queens."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4 Nxd4": {
+      "text": "8.Nxd4 recaptures.",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4 Nxd4 Ne7": {
+      "text": "8...Ne7 develops. The pawn on c4 stays extra for the moment.",
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4 Nxd4 Ne7 Bxc4": {
+      "text": "9.Bxc4 regains the pawn."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4 Nxd4 Ne7 Bxc4 O-O": {
+      "text": "9...O-O. Black castles. The position is equal."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4 Nxd4 Ne7 Bxc4 O-O O-O": {
+      "text": "10.O-O."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Qxd4 Qxd4 Nxd4 Ne7 Bxc4 O-O O-O Rd8": {
+      "text": "10...Rd8 attacks the knight on d4 and takes the d-file. The position is equal.",
+      "arrows": [
+        "d8d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4": {
+      "text": "7.Nxd4 recaptures with the knight and keeps the queens on the board.",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7": {
+      "text": "7...Ne7 develops."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7 Bxc4": {
+      "text": "8.Bxc4 regains the pawn."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7 Bxc4 Nbc6": {
+      "text": "8...Nbc6 attacks the knight on d4.",
+      "arrows": [
+        "c6d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7 Bxc4 Nbc6 Nxc6": {
+      "text": "9.Nxc6 trades the knights.",
+      "squares": [
+        "c6:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7 Bxc4 Nbc6 Nxc6 Nxc6": {
+      "text": "9...Nxc6 recaptures, and the queens face each other on the d-file.",
+      "arrows": [
+        "d2d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7 Bxc4 Nbc6 Nxc6 Nxc6 Qxd8+": {
+      "text": "10.Qxd8+ takes the queen with check.",
+      "arrows": [
+        "d8e8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Qxd2 exd4 Nxd4 Ne7 Bxc4 Nbc6 Nxc6 Nxc6 Qxd8+ Nxd8": {
+      "text": "10...Nxd8 recaptures, and Black reaches an equal endgame."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2": {
+      "text": "6.Nbxd2 recaptures with the knight, a bit passively.",
+      "squares": [
+        "d2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4": {
+      "text": "6...exd4 takes the pawn.",
+      "arrows": [
+        "d4f3:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4 Bxc4": {
+      "text": "7.Bxc4 regains the pawn."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4 Bxc4 Nc6": {
+      "text": "7...Nc6 defends the pawn on d4.",
+      "arrows": [
+        "c6d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4 Bxc4 Nc6 O-O": {
+      "text": "8.O-O."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4 Bxc4 Nc6 O-O Nf6": {
+      "text": "8...Nf6 attacks the pawn on e4.",
+      "arrows": [
+        "f6e4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4 Bxc4 Nc6 O-O Nf6 e5": {
+      "text": "9.e5 attacks the knight on f6.",
+      "arrows": [
+        "e5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Nf3 Bb4+ Bd2 Bxd2+ Nbxd2 exd4 Bxc4 Nc6 O-O Nf6 e5 Nd5": {
+      "text": "9...Nd5 puts the knight in the center, with an equal position.",
+      "arrows": [
+        "d5b4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5": {
+      "text": "4.d5 gains space and closes the center. White will take back the pawn on c4 later, and the pawn on d5 can become a target. Black stands better (about -0.8).",
+      "squares": [
+        "d5:green"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6": {
+      "text": "4...Nf6 attacks the pawn on e4 and the pawn on d5.",
+      "arrows": [
+        "f6e4:red",
+        "f6d5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3": {
+      "text": "5.Nc3 defends the pawn on e4.",
+      "arrows": [
+        "c3e4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6": {
+      "text": "5...c6 undermines the pawn on d5. The engine's choice is 5...b5, but ...c6 gives equal play.",
+      "arrows": [
+        "c6d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4": {
+      "text": "6.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5": {
+      "text": "6...cxd5 attacks the bishop on c4.",
+      "arrows": [
+        "d5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5": {
+      "text": "7.Bxd5 takes the pawn with the bishop.",
+      "arrows": [
+        "d5f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5": {
+      "text": "7...Nxd5 takes the bishop.",
+      "arrows": [
+        "d5c3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5": {
+      "text": "8.Nxd5 takes the knight.",
+      "arrows": [
+        "d5c7:red",
+        "d5e7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6": {
+      "text": "8...Bd6 develops and defends the pawn on e5.",
+      "arrows": [
+        "d6e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6 Nf3": {
+      "text": "9.Nf3 attacks the pawn on e5.",
+      "arrows": [
+        "f3e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6 Nf3 O-O": {
+      "text": "9...O-O."
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6 Nf3 O-O O-O": {
+      "text": "10.O-O."
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6 Nf3 O-O O-O Nc6": {
+      "text": "10...Nc6 develops the last piece. The position is equal."
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6 Nf3 O-O O-O Nc6 Be3": {
+      "text": "11.Be3 develops."
+    },
+    "d4 d5 c4 dxc4 e4 e5 d5 Nf6 Nc3 c6 Bxc4 cxd5 Bxd5 Nxd5 Nxd5 Bd6 Nf3 O-O O-O Nc6 Be3 Be6": {
+      "text": "11...Be6 attacks the knight on d5. Black is fine.",
+      "arrows": [
+        "e6d5:red"
+      ],
+      "squares": [
+        "d5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Bxc4": {
+      "text": "4.Bxc4 regains the pawn but leaves d4 under attack.",
+      "arrows": [
+        "c4f7:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Bxc4 Qxd4": {
+      "text": "4...Qxd4 takes the pawn with the queen.",
+      "arrows": [
+        "d4c4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 Bxc4 Qxd4 Qxd4": {
+      "text": "5.Qxd4 trades queens."
+    },
+    "d4 d5 c4 dxc4 e4 e5 Bxc4 Qxd4 Qxd4 exd4": {
+      "text": "5...exd4. Black is a pawn up, and White has some compensation in development (about -0.3).",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 dxe5": {
+      "text": "4.dxe5 takes the pawn, and Black trades queens.",
+      "arrows": [
+        "d8d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 dxe5 Qxd1+": {
+      "text": "4...Qxd1+ trades queens with check.",
+      "arrows": [
+        "d1e1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 dxe5 Qxd1+ Kxd1": {
+      "text": "5.Kxd1 forced. White's king is stuck in the center.",
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 dxe5 Qxd1+ Kxd1 Nc6": {
+      "text": "5...Nc6 attacks the pawn on e5.",
+      "arrows": [
+        "c6e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 dxe5 Qxd1+ Kxd1 Nc6 Nf3": {
+      "text": "6.Nf3 defends the pawn.",
+      "arrows": [
+        "f3e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e4 e5 dxe5 Qxd1+ Kxd1 Nc6 Nf3 Be6": {
+      "text": "6...Be6 defends the pawn on c4 and develops. Black has an easy game.",
+      "arrows": [
+        "e6c4:blue"
+      ],
+      "squares": [
+        "c4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3": {
+      "text": "3.e3 is a quiet move: White prepares Bxc4 and delays the fight in the center.",
+      "arrows": [
+        "f1c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6": {
+      "text": "3...Nf6 develops and controls e4 and d5.",
+      "arrows": [
+        "f6e4:blue",
+        "f6d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4": {
+      "text": "4.Bxc4 regains the pawn.",
+      "arrows": [
+        "c4e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6": {
+      "text": "4...e6 opens the bishop and prepares ...c5. This is the same setup as the lines with 3.Nf3.",
+      "squares": [
+        "f8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3": {
+      "text": "5.Nf3 transposes into the 3.Nf3 Nf6 4.e3 e6 5.Bxc4 line.",
+      "arrows": [
+        "f3e5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5": {
+      "text": "5...c5 hits the center. The play will follow the lines of the 3.Nf3 variation.",
+      "arrows": [
+        "c5d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O": {
+      "text": "6.O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4": {
+      "text": "6...cxd4."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4": {
+      "text": "7.exd4 gives White the isolated pawn on d4.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7": {
+      "text": "7...Be7."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Nc3": {
+      "text": "8.Nc3."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Nc3 O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Nc3 O-O Re1": {
+      "text": "9.Re1."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1": {
+      "text": "8.Re1 reaches the same position as 8.Nc3 in a different move order.",
+      "arrows": [
+        "e1e6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3": {
+      "text": "9.Nc3.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3 a6": {
+      "text": "9...a6 prepares ...b5. This is the main line again.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3 a6 Bf4": {
+      "text": "10.Bf4 develops the bishop.",
+      "arrows": [
+        "f4b8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3 a6 Bf4 b5": {
+      "text": "10...b5 attacks the bishop on c4.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3 a6 Bf4 b5 Bb3": {
+      "text": "11.Bb3 retreats the bishop."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 exd4 Be7 Re1 O-O Nc3 a6 Bf4 b5 Bb3 Bb7": {
+      "text": "11...Bb7. Black is equal and has an easy game.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4": {
+      "text": "7.Qxd4 puts the queen in the center and offers the trade.",
+      "arrows": [
+        "d4d8:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4": {
+      "text": "7...Qxd4 trades queens."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4": {
+      "text": "8.Nxd4 recaptures, and the knight is well placed.",
+      "squares": [
+        "d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7": {
+      "text": "8...Be7."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3": {
+      "text": "9.Nc3."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O": {
+      "text": "9...O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O b3": {
+      "text": "10.b3 prepares Bb2.",
+      "arrows": [
+        "b3b2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O b3 a6": {
+      "text": "10...a6 prepares ...b5.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2": {
+      "text": "11.Bb2.",
+      "arrows": [
+        "b2g7:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2 b5": {
+      "text": "11...b5 attacks the bishop on c4.",
+      "arrows": [
+        "b5c4:red"
+      ],
+      "squares": [
+        "c4:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2 b5 Be2": {
+      "text": "12.Be2."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 O-O cxd4 Qxd4 Qxd4 Nxd4 Be7 Nc3 O-O b3 a6 Bb2 b5 Be2 Bb7": {
+      "text": "12...Bb7. The endgame is equal.",
+      "arrows": [
+        "b7g2:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3": {
+      "text": "6.Nc3 develops the knight and delays castling.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3 cxd4": {
+      "text": "6...cxd4."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3 cxd4 exd4": {
+      "text": "7.exd4.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3 cxd4 exd4 Be7": {
+      "text": "7...Be7."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3 cxd4 exd4 Be7 O-O": {
+      "text": "8.O-O. This transposes to the main line."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3 cxd4 exd4 Be7 O-O O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 c5 Nc3 cxd4 exd4 Be7 O-O O-O Re1": {
+      "text": "9.Re1. Same main-line position."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3": {
+      "text": "5.Nc3 develops the knight first.",
+      "arrows": [
+        "c3d5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5": {
+      "text": "5...c5 hits the center.",
+      "arrows": [
+        "c5d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2": {
+      "text": "6.Nge2 keeps the f-pawn free and the knight can go to g3 or f4.",
+      "arrows": [
+        "e2g3:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4": {
+      "text": "6...cxd4."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4 exd4": {
+      "text": "7.exd4.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4 exd4 Be7": {
+      "text": "7...Be7."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4 exd4 Be7 O-O": {
+      "text": "8.O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4 exd4 Be7 O-O O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4 exd4 Be7 O-O O-O Bf4": {
+      "text": "9.Bf4.",
+      "arrows": [
+        "f4b8:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nge2 cxd4 exd4 Be7 O-O O-O Bf4 a6": {
+      "text": "9...a6. Black has an easy equal game.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3": {
+      "text": "6.Nf3 transposes again to the main line.",
+      "arrows": [
+        "f3d4:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4": {
+      "text": "6...cxd4."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4": {
+      "text": "7.exd4.",
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7": {
+      "text": "7...Be7."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O": {
+      "text": "8.O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O": {
+      "text": "8...O-O."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1": {
+      "text": "9.Re1."
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6": {
+      "text": "9...a6 prepares ...b5.",
+      "arrows": [
+        "a6b5:blue"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6 a4": {
+      "text": "10.a4 stops ...b5.",
+      "arrows": [
+        "a4b5:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6 a4 Nc6": {
+      "text": "10...Nc6 attacks the pawn on d4.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6 a4 Nc6 Bg5": {
+      "text": "11.Bg5 pins the knight.",
+      "arrows": [
+        "g5f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6 a4 Nc6 Bg5 h6": {
+      "text": "11...h6 asks the bishop.",
+      "arrows": [
+        "h6g5:red"
+      ],
+      "squares": [
+        "g5:yellow"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6 a4 Nc6 Bg5 h6 Bh4": {
+      "text": "12.Bh4 keeps the pin.",
+      "arrows": [
+        "h4f6:red"
+      ]
+    },
+    "d4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nc3 c5 Nf3 cxd4 exd4 Be7 O-O O-O Re1 a6 a4 Nc6 Bg5 h6 Bh4 Bd7": {
+      "text": "12...Bd7 develops the last piece. Black has a solid game.",
+      "squares": [
+        "d7:blue"
+      ]
+    }
+  }
+}

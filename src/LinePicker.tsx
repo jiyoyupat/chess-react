@@ -45,12 +45,18 @@ export function LinePicker({ items, current, anyLabel, onPick }: Props) {
     }
     window.addEventListener('mousedown', onDown)
     window.addEventListener('keydown', onKey)
-    window.addEventListener('resize', close)
+    // Mobile browsers fire resize when the address bar hides, so only a width change closes the list.
+    let width = window.innerWidth
+    const onResize = () => {
+      if (window.innerWidth !== width) close()
+      width = window.innerWidth
+    }
+    window.addEventListener('resize', onResize)
     window.addEventListener('scroll', onScroll, true)
     return () => {
       window.removeEventListener('mousedown', onDown)
       window.removeEventListener('keydown', onKey)
-      window.removeEventListener('resize', close)
+      window.removeEventListener('resize', onResize)
       window.removeEventListener('scroll', onScroll, true)
     }
   }, [pos])
