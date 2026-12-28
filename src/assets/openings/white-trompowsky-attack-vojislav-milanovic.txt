@@ -1,0 +1,62 @@
+1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 5. Nf3 d6 6. c3 Nd7 7. Bd3
+1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 5. Nf3 d5 6. e5 Qd8 7. Bd3 c5 8. c3 Nc6 9. O-O Qb6 10. b3 Bd7 11. dxc5
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Qxe7 6. c4 Nb6 7. Nc3 d6 8. Nf3 O-O 9. Bd3
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Qxe7 6. c4 Nb6 7. Nc3 d6 8. Nf3 O-O 9. Bd3 dxe5 10. Nxe5 N8d7 11. O-O
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Qxe7 6. c4 Qb4+ 7. Qd2 Qxd2+ 8. Nxd2 Nb4 9. Kd1 N8c6 10. a3 Na6 11. Ngf3 O-O 12. Bd3
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Nxe7 6. Nf3 O-O 7. Bd3 d6 8. Bxh7+ Kxh7 9. Ng5+ Kg6 10. Qg4 f5 11. exf6 gxf6 12. Nxe6+
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Nxe7 6. Nf3 O-O 7. Bd3 d6 8. Bxh7+ Kxh7 9. Ng5+ Kg6 10. Qg4 f5 11. exf6 Kxf6 12. Nc3
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Nxe7 6. Nf3 d5 7. Bd3 c5 8. c3 Nbc6 9. O-O Qb6 10. Qd2 Bd7 11. dxc5 Qxc5 12. Na3
+1. d4 Nf6 2. Bg5 e6 3. e4 d5 4. e5 h6 5. Be3 Nfd7 6. f4 c5 7. c3 Nc6 8. Nf3
+1. d4 Nf6 2. Bg5 e6 3. e4 d6 4. Nc3 Be7 5. Nf3 O-O 6. Bd3 Nbd7 7. O-O
+1. d4 Nf6 2. Bg5 Ne4 3. h4 Nxg5 4. hxg5 g6 5. e3 Bg7 6. Bd3 c5 7. c3
+1. d4 Nf6 2. Bg5 Ne4 3. h4 Nxg5 4. hxg5 e6 5. Nf3 Be7 6. Qd2 d5 7. Nc3 c5 8. dxc5 Bxc5 9. e4 d4 10. O-O-O
+1. d4 Nf6 2. Bg5 Ne4 3. h4 Nxg5 4. hxg5 d5 5. e3 Bf5 6. Bd3 Bxd3 7. Qxd3 e6 8. g6 fxg6 9. Rxh7
+1. d4 Nf6 2. Bg5 Ne4 3. h4 h6 4. Bf4 d5 5. Nd2 Bf5 6. Ngf3 e6 7. e3 Bd6 8. Ne5 Nd7 9. g4 Bh7 10. f3 Nxd2 11. Qxd2
+1. d4 Nf6 2. Bg5 Ne4 3. h4 c5 4. d5 Qb6 5. Nd2 Nxg5 6. hxg5 Qxb2 7. e4 g6 8. Bc4 Bg7 9. Rb1 Qc3 10. Ne2 Qa5 11. O-O
+1. d4 Nf6 2. Bg5 Ne4 3. h4 d5 4. Nd2 Nxg5 5. hxg5 Bf5 6. e3 e6 7. f4 c5 8. c3 Nc6 9. Ngf3
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 4. e3 Bd6 5. c4 dxc4 6. Bxc4 O-O 7. Nc3 c6 8. Nge2 Nd7 9. O-O
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 4. e3 Bd6 5. c4 c6 6. cxd5 cxd5 7. Nc3 Be6 8. Bd3 O-O 9. Qh5 g6 10. Qh6
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 4. e3 c6
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 gxf6 4. c4 dxc4 5. e3 c5 6. Bxc4 cxd4 7. exd4 Nc6 8. Ne2
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 Bg7 5. h4 O-O 6. h5 d5 7. hxg6 fxg6 8. c4 c6 9. Nc3 Be6 10. cxd5 cxd5 11. Nge2 Nc6 12. Nf4 Bf7 13. Qf3
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 Bg7 5. h4 h5 6. Bd3 f5 7. Ne2 O-O 8. c3
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 d5 5. c4 dxc4 6. Bxc4 Bd6 7. Nc3 O-O 8. h4 h5 9. Qc2
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 f5 5. c4 Bg7 6. Nc3 O-O 7. Bd3 d6 8. Nge2 Nd7 9. O-O
+1. d4 Nf6 2. Bg5 h6 3. Bxf6 exf6 4. e3 d5 5. c4 Bb4+ 6. Nc3 O-O 7. Qb3 Bxc3+ 8. Qxc3
+1. d4 Nf6 2. Bg5 h6 3. Bxf6 gxf6 4. e4 e5 5. Nf3 d6 6. Nc3 Bg4 7. Be2
+1. d4 Nf6 2. Bg5 c5 3. Bxf6 gxf6 4. d5 Qb6 5. Qc1 f5 6. e3 Bg7 7. c3 d6 8. Nh3 Nd7 9. Nf4 Nf6 10. Be2
+1. d4 Nf6 2. Bg5 c5 3. Bxf6 exf6 4. d5 d6 5. e4 g6 6. Nc3 Bg7 7. Bb5+ Bd7 8. Bxd7+ Nxd7 9. Nf3 O-O 10. O-O
+1. d4 Nf6 2. Bg5 d6 3. Bxf6 exf6 4. e3 g6 5. Bd3 Bg7 6. h4 O-O 7. h5 f5 8. hxg6 fxg6 9. Qf3
+1. d4 Nf6 2. Bg5 d6 3. Bxf6 gxf6 4. e3 e5 5. Qh5 Be6 6. Nc3 c6 7. O-O-O Nd7 8. Nf3 Qa5 9. Nd2
+1. d4 Nf6 2. Bg5 c6 3. Bxf6 exf6 4. e3 d5 5. c4 dxc4 6. Bxc4 Bd6 7. Nc3 O-O 8. Qc2
+1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 5. Nf3 d6 6. c3 Nd7 7. Bd3
+1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 5. Nf3 d5 6. e5 Qd8 7. Bd3 c5 8. c3 Nc6 9. O-O Qb6 10. b3 Bd7 11. dxc5
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Qxe7 6. c4 Nb6 7. Nc3 d6 8. Nf3 O-O 9. Bd3
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Qxe7 6. c4 Nb6 7. Nc3 d6 8. Nf3 O-O 9. Bd3 dxe5 10. Nxe5 N8d7 11. O-O
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Qxe7 6. c4 Qb4+ 7. Qd2 Qxd2+ 8. Nxd2 Nb4 9. Kd1 N8c6 10. a3 Na6 11. Ngf3 O-O 12. Bd3
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Nxe7 6. Nf3 O-O 7. Bd3 d6 8. Bxh7+ Kxh7 9. Ng5+ Kg6 10. Qg4 f5 11. exf6 gxf6 12. Nxe6+
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Nxe7 6. Nf3 O-O 7. Bd3 d6 8. Bxh7+ Kxh7 9. Ng5+ Kg6 10. Qg4 f5 11. exf6 Kxf6 12. Nc3
+1. d4 Nf6 2. Bg5 e6 3. e4 Be7 4. e5 Nd5 5. Bxe7 Nxe7 6. Nf3 d5 7. Bd3 c5 8. c3 Nbc6 9. O-O Qb6 10. Qd2 Bd7 11. dxc5 Qxc5 12. Na3
+1. d4 Nf6 2. Bg5 e6 3. e4 d5 4. e5 h6 5. Be3 Nfd7 6. f4 c5 7. c3 Nc6 8. Nf3
+1. d4 Nf6 2. Bg5 e6 3. e4 d6 4. Nc3 Be7 5. Nf3 O-O 6. Bd3 Nbd7 7. O-O
+1. d4 Nf6 2. Bg5 Ne4 3. h4 Nxg5 4. hxg5 g6 5. e3 Bg7 6. Bd3 c5 7. c3
+1. d4 Nf6 2. Bg5 Ne4 3. h4 Nxg5 4. hxg5 e6 5. Nf3 Be7 6. Qd2 d5 7. Nc3 c5 8. dxc5 Bxc5 9. e4 d4 10. O-O-O
+1. d4 Nf6 2. Bg5 Ne4 3. h4 Nxg5 4. hxg5 d5 5. e3 Bf5 6. Bd3 Bxd3 7. Qxd3 e6 8. g6 fxg6 9. Rxh7
+1. d4 Nf6 2. Bg5 Ne4 3. h4 h6 4. Bf4 d5 5. Nd2 Bf5 6. Ngf3 e6 7. e3 Bd6 8. Ne5 Nd7 9. g4 Bh7 10. f3 Nxd2 11. Qxd2
+1. d4 Nf6 2. Bg5 Ne4 3. h4 c5 4. d5 Qb6 5. Nd2 Nxg5 6. hxg5 Qxb2 7. e4 g6 8. Bc4 Bg7 9. Rb1 Qc3 10. Ne2 Qa5 11. O-O
+1. d4 Nf6 2. Bg5 Ne4 3. h4 d5 4. Nd2 Nxg5 5. hxg5 Bf5 6. e3 e6 7. f4 c5 8. c3 Nc6 9. Ngf3
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 4. e3 Bd6 5. c4 dxc4 6. Bxc4 O-O 7. Nc3 c6 8. Nge2 Nd7 9. O-O
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 4. e3 Bd6 5. c4 c6 6. cxd5 cxd5 7. Nc3 Be6 8. Bd3 O-O 9. Qh5 g6 10. Qh6
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 4. e3 c6
+1. d4 Nf6 2. Bg5 d5 3. Bxf6 gxf6 4. c4 dxc4 5. e3 c5 6. Bxc4 cxd4 7. exd4 Nc6 8. Ne2
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 Bg7 5. h4 O-O 6. h5 d5 7. hxg6 fxg6 8. c4 c6 9. Nc3 Be6 10. cxd5 cxd5 11. Nge2 Nc6 12. Nf4 Bf7 13. Qf3
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 Bg7 5. h4 h5 6. Bd3 f5 7. Ne2 O-O 8. c3
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 d5 5. c4 dxc4 6. Bxc4 Bd6 7. Nc3 O-O 8. h4 h5 9. Qc2
+1. d4 Nf6 2. Bg5 g6 3. Bxf6 exf6 4. e3 f5 5. c4 Bg7 6. Nc3 O-O 7. Bd3 d6 8. Nge2 Nd7 9. O-O
+1. d4 Nf6 2. Bg5 h6 3. Bxf6 exf6 4. e3 d5 5. c4 Bb4+ 6. Nc3 O-O 7. Qb3 Bxc3+ 8. Qxc3
+1. d4 Nf6 2. Bg5 h6 3. Bxf6 gxf6 4. e4 e5 5. Nf3 d6 6. Nc3 Bg4 7. Be2
+1. d4 Nf6 2. Bg5 c5 3. Bxf6 gxf6 4. d5 Qb6 5. Qc1 f5 6. e3 Bg7 7. c3 d6 8. Nh3 Nd7 9. Nf4 Nf6 10. Be2
+1. d4 Nf6 2. Bg5 c5 3. Bxf6 exf6 4. d5 d6 5. e4 g6 6. Nc3 Bg7 7. Bb5+ Bd7 8. Bxd7+ Nxd7 9. Nf3 O-O 10. O-O
+1. d4 Nf6 2. Bg5 d6 3. Bxf6 exf6 4. e3 g6 5. Bd3 Bg7 6. h4 O-O 7. h5 f5 8. hxg6 fxg6 9. Qf3
+1. d4 Nf6 2. Bg5 d6 3. Bxf6 gxf6 4. e3 e5 5. Qh5 Be6 6. Nc3 c6 7. O-O-O Nd7 8. Nf3 Qa5 9. Nd2
+1. d4 Nf6 2. Bg5 c6 3. Bxf6 exf6 4. e3 d5 5. c4 dxc4 6. Bxc4 Bd6 7. Nc3 O-O 8. Qc2

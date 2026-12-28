@@ -1,0 +1,454 @@
+{
+  "name": "Jobava London System",
+  "author": "Vladyslav Fishchuk",
+  "color": "w",
+  "notes": {
+    "d4": {
+      "text": "White takes the center and prepares Nc3 and Bf4.",
+      "arrows": [
+        "d4c5",
+        "d4e5",
+        "c1f4:blue"
+      ]
+    },
+    "d4 d5": {
+      "text": "Black answers symmetrically and controls c4 and e4.",
+      "arrows": [
+        "d5c4",
+        "d5e4"
+      ]
+    },
+    "d4 d5 Nc3": {
+      "text": "The Jobava London. Nc3 instead of the usual Nf3 controls b5, d5 and e4, and prepares Bf4 followed by e3. It keeps ideas like Nb5, e4 and the g4/h4 pawn storm in reserve. It is sharper than the standard London and often catches opponents unprepared.",
+      "arrows": [
+        "c3b5",
+        "c3d5",
+        "c3e4"
+      ]
+    },
+    "d4 d5 Nc3 Nf6": {
+      "text": "Black develops and controls e4. White usually continues with Bf4, though the engine also likes Bg5.",
+      "arrows": [
+        "f6e4"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4": {
+      "text": "The bishop comes out before e3 and attacks c7, which is defended only by the queen. Nb5 is now a real threat in many lines, and White can castle long and attack on the kingside.",
+      "arrows": [
+        "f4c7:red",
+        "c3b5:blue"
+      ],
+      "squares": [
+        "c7:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Bf5": {
+      "text": "Black copies White's idea and puts the bishop on f5, where it eyes c2 (protected by the queen). White plays e3 and develops normally, and g4 may come later to hit the bishop.",
+      "arrows": [
+        "f5c2:red"
+      ],
+      "squares": [
+        "c2:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Nc6": {
+      "text": "Black leaves c7 defended only by the queen, while the bishop on f4 attacks it. White increases the pressure at once with Nb5.",
+      "arrows": [
+        "f4c7:red",
+        "c3b5:blue"
+      ],
+      "squares": [
+        "c7:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 a6": {
+      "text": "...a6 stops Nb5, because the pawn controls b5. White continues with e3 and can switch to Nf3 or the g4 pawn storm.",
+      "arrows": [
+        "a6b5:red"
+      ],
+      "squares": [
+        "b5:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5": {
+      "text": "Black attacks d4, which only the queen defends. The pawn on c5 is attacked by d4 too. White can play the quiet e3, or the sharp e4 break based on the lead in development.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6": {
+      "text": "A Slav-style setup. White plays e3 and develops the knight to f3, usually followed by Ne5 and g4 against a bishop on f5.",
+      "arrows": [
+        "g1f3:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6": {
+      "text": "Black opens the f8-bishop and prepares ...Bd6 or ...Bb4. White plays Nb5 anyway to hit c7 and provoke weaknesses.",
+      "arrows": [
+        "f8d6:blue",
+        "c3b5:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 g6": {
+      "text": "Black prepares ...Bg7 and ...O-O. White can play the standard e3 or go straight for h4 and h5.",
+      "arrows": [
+        "h2h4:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Nc6 Nb5": {
+      "text": "Nb5 attacks c7 twice (knight and bishop) against one defender. The threat is Nxc7+ Qxc7 Bxc7, which wins the queen for a knight. Black's only good answer is ...e5; ...e6, ...a6 or ...Bd7 all lose to Nxc7+ (about +5.5).",
+      "arrows": [
+        "b5c7:red",
+        "f4c7:red"
+      ],
+      "squares": [
+        "c7:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4": {
+      "text": "e4! A typical Jobava idea: White opens the center before Black is developed. The pawn attacks d5, and if Black takes, the lines open for White's pieces: ...dxe4 dxc5 wins the pawn back, and ...Nxe4 Nxe4 dxe4 dxc5 is equal.",
+      "arrows": [
+        "e4d5:red",
+        "d4c5:blue"
+      ],
+      "squares": [
+        "c5:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5": {
+      "text": "Nb5 attacks c7 again, with the knight and the bishop. Black has to cover it with ...Na6 or ...Bd6.",
+      "arrows": [
+        "b5c7:red",
+        "f4c7:red"
+      ],
+      "squares": [
+        "c7:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Nc6 Nb5 e5": {
+      "text": "Black counterattacks: the pawn on e5 attacks d4 and the loose bishop on f4, but the knight on b5 still hits c7. White has to calculate; the main line is Bxe5 Nxe5 dxe5 Ne4 Qxd5!, which is a tactic.",
+      "arrows": [
+        "e5f4:red",
+        "e5d4:red",
+        "b5c7:red"
+      ],
+      "squares": [
+        "c7:red",
+        "f4:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Bd6": {
+      "text": "Black attacks the London bishop. White does not need to retreat: Nxd6+ cxd6 and the bishop on f4 attacks the d6 pawn.",
+      "arrows": [
+        "d6f4:red",
+        "b5d6"
+      ],
+      "squares": [
+        "d6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Na6": {
+      "text": "...Na6 covers c7, but the knight stands badly on the rim. White continues with e3, which keeps everything protected.",
+      "arrows": [
+        "a6c7:red"
+      ],
+      "squares": [
+        "a6:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Bf5 e3 e6 Nf3": {
+      "text": "Both sides are developed symmetrically. The knight goes to f3, and Ne5 or Bd3 will follow.",
+      "arrows": [
+        "f3e5:blue",
+        "f1d3:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 a6 e3 c5 dxc5": {
+      "text": "White takes the pawn on c5. Black will try to win it back with ...Nc6 and ...e6, but White keeps the better structure (about +0.3).",
+      "squares": [
+        "c5:green"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 a6 e3 e6 g4": {
+      "text": "g4! The Jobava pawn storm. The pawn is protected by the queen (d1-g4 is open), so ...Nxg4? loses a piece to Qxg4. Next g5 will kick the knight on f6.",
+      "arrows": [
+        "g4g5:blue"
+      ],
+      "squares": [
+        "f6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4 cxd4 Qxd4": {
+      "text": "The queen recaptures in the center and eyes f6. White has a lead in development, and ...Nc6 hits the queen, which is the main reply.",
+      "arrows": [
+        "d4f6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4 dxe4 dxc5": {
+      "text": "White wins the pawn back on c5. The queens face each other on the open d-file and the knight attacks the pawn on e4, so Black cannot keep the extra pawn and White is slightly better.",
+      "arrows": [
+        "d1d8:red",
+        "c3e4:red"
+      ],
+      "squares": [
+        "e4:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 g6 e3 Bg7 h4": {
+      "text": "An aggressive Jobava idea: h4 and h5 aim at the kingside and the pawn on g6. Black has to take it seriously, and the position is balanced.",
+      "arrows": [
+        "h4h5:blue"
+      ],
+      "squares": [
+        "g6:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Bf5 e3 e6 Nf3 Bb4 Bd3": {
+      "text": "Black pins the knight on c3 to the king, but Bd3 challenges the bishop on f5. After a trade on d3 the pin does not matter much, because the b2-pawn protects c3. The position is roughly equal.",
+      "arrows": [
+        "d3f5:red",
+        "b4c3:red"
+      ],
+      "squares": [
+        "c3:yellow",
+        "f5:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Bf5 e3 e6 Nf3 Bd6 Ne5": {
+      "text": "Ne5 centralizes the knight, which is protected by the pawn on d4 and the bishop on f4. It attacks f7 and prepares g4 against the bishop on f5.",
+      "arrows": [
+        "e5f7:red",
+        "g2g4:blue"
+      ],
+      "squares": [
+        "f5:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 a6 e3 e6 g4 Bb4 Ne2": {
+      "text": "Ne2 breaks the pin, but it blocks the queen's protection of g4, so ...Nxg4 is possible. After ...Nxg4 Rg1 the knight is attacked and White gets active play. The position is roughly balanced.",
+      "arrows": [
+        "f6g4:red",
+        "h1g1:blue"
+      ],
+      "squares": [
+        "g4:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4 Nxe4 Nxe4 dxe4 dxc5": {
+      "text": "The position is roughly equal. The queens face each other on the open d-file (...Qxd1+ is natural) and White will regain the pawn on e4 or c5.",
+      "arrows": [
+        "d1d8:red"
+      ],
+      "squares": [
+        "e4:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4 cxd4 Qxd4 Nc6 Bb5": {
+      "text": "Bb5 pins the knight on c6 to the king, so it cannot take the queen on d4. After ...Bd7 Bxc6 Bxc6 e5 White has a small initiative.",
+      "arrows": [
+        "b5e8:red",
+        "c6d4:red"
+      ],
+      "squares": [
+        "c6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Bd6 Nxd6+ cxd6 e3": {
+      "text": "Now the bishop on f4 attacks the d6 pawn and White has a healthy, comfortable position. The evaluation is roughly equal with a small edge for White.",
+      "arrows": [
+        "f4d6:red"
+      ],
+      "squares": [
+        "d6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Na6 e3 c6 Nc3": {
+      "text": "...c6 kicked the knight and White retreats. Black's knight on a6 is still misplaced and the position is balanced.",
+      "squares": [
+        "a6:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 g6 e3 Bg7 h4 O-O h5": {
+      "text": "h5 attacks the pawn on g6, which is defended by f7 and h7, and opens the h-file for the rook on h1. Black can take with ...Nxh5 or play ...c5.",
+      "arrows": [
+        "h5g6:red"
+      ],
+      "squares": [
+        "g6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Bf5 e3 e6 Nf3 Bd6 Ne5 Nbd7 Qd2": {
+      "text": "Qd2 prepares long castling and the kingside attack with g4 and h4. White has a small, comfortable edge.",
+      "squares": [
+        "c1:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Bf5 e3 e6 Nf3 Bd6 Ne5 O-O g4": {
+      "text": "g4 hits the bishop on f5, which is protected only once. After ...Bxe5 dxe5 Nxg4 f3 Nh6 h4 White keeps a lasting edge of about +1.",
+      "arrows": [
+        "g4f5:red"
+      ],
+      "squares": [
+        "f5:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Nc6 Nb5 e5 Bxe5 Nxe5 dxe5 Ne4 Qxd5": {
+      "text": "Taking on d5 is the point: the queen on d8 attacks the queen on d5 and the knight on e4 hangs too, but after ...Qxd5 Nxc7+ forks the king, the queen and the rook on a8.",
+      "arrows": [
+        "b5c7:blue",
+        "d8d5:red"
+      ],
+      "squares": [
+        "c7:green"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 a6 e3 e6 g4 c5 g5 Nfd7 Qg4": {
+      "text": "The queen swings to g4 and White castles long with a kingside attack. The engine gives about +0.4.",
+      "squares": [
+        "g4:green",
+        "c1:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4 dxe4 dxc5 Qxd1+ Rxd1 a6 Nge2": {
+      "text": "An endgame with a lead in development for White. White has regained the pawn, the rook controls the open d-file, and there is a small edge.",
+      "arrows": [
+        "d1d8:blue"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6 e3 Bf5 Nf3 e6 Ne5 Nbd7 g4": {
+      "text": "g4 attacks the bishop on f5, which has to decide where to go. This is the main idea of the line.",
+      "arrows": [
+        "g4f5:red"
+      ],
+      "squares": [
+        "f5:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6 e3 e6 Nf3 Bd6 Ne5 Nbd7 Nxf7": {
+      "text": "A trap. After ...Nbd7? Nxf7! the knight attacks the queen on d8, the rook on h8 and the bishop on d6 at once. After ...Kxf7 Bxd6 the knight on d7 blocks the queen's defense of d6, so White wins the bishop for a knight and Black's king is exposed (about +3).",
+      "arrows": [
+        "f7d8:red",
+        "f7h8:red",
+        "f4d6:red"
+      ],
+      "squares": [
+        "d6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 g6 e3 Bg7 h4 O-O h5 Nxh5 Rxh5": {
+      "text": "The exchange sacrifice for the attack. The rook takes the knight and after ...gxh5 Qxh5 White has a strong attack against the weakened king, and the engine gives about +1.4.",
+      "arrows": [
+        "g6h5:red",
+        "d1h5:blue"
+      ],
+      "squares": [
+        "h5:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 g6 e3 Bg7 h4 O-O h5 c5 hxg6": {
+      "text": "White opens the h-file after hxg6 hxg6 and Qd2 follows. The pawn on g6 attacks f7 and h7. Roughly equal with a pleasant game for White.",
+      "arrows": [
+        "g6f7",
+        "g6h7"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 g6 e3 Bg7 h4 h5 Nf3 O-O Ne5": {
+      "text": "The knight goes to e5 and White continues with Qd2 and f3. Roughly equal, with an easy plan for White.",
+      "arrows": [
+        "e5f7:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 Nc6 Nb5 e5 Bxe5 Nxe5 dxe5 Ne4 Qxd5 Qxd5 Nxc7+": {
+      "text": "The fork. Nxc7+ hits the king, the queen on d5 and the rook on a8, so White wins the queen. After ...Kd7 Nxd5 the engine gives White about +4.",
+      "arrows": [
+        "c7e8:red",
+        "c7d5:red",
+        "c7a8:red"
+      ],
+      "squares": [
+        "c7:green"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c5 e4 Nxe4 Nxe4 dxe4 dxc5 Qa5+ c3 Qxc5 Qa4+": {
+      "text": "Qa4+ checks the king and attacks the loose pawn on e4, so after the check is parried White wins it back with Qxe4. The position is equal.",
+      "arrows": [
+        "a4e8:red",
+        "a4e4:red"
+      ],
+      "squares": [
+        "e4:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6 e3 Bf5 Nf3 e6 Ne5 Nbd7 g4 Bg6 h4": {
+      "text": "h4 threatens h5, which would kick the bishop off g6 and leave it with very few squares. Black has to react precisely, and ...Nxe5 is the best way.",
+      "arrows": [
+        "h4h5:blue",
+        "e5g6"
+      ],
+      "squares": [
+        "g6:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6 e3 Bf5 Nf3 e6 Ne5 Nbd7 g4 Nxe5 gxf5": {
+      "text": "Black takes on e5 and White takes the bishop on f5. The knight on e5 is attacked by the pawn on d4 and the bishop on f4, so after ...Ned7 exf5 White has the open g-file and a slightly better game (about +0.4).",
+      "arrows": [
+        "d4e5:red",
+        "f4e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Na6 e3 c6 Nc3 Bd6 Bxa6 bxa6 Na4": {
+      "text": "White trades the bishop for the rim knight, wrecking Black's queenside structure. After ...Bxf4 exf4 White is slightly better thanks to Black's doubled a-pawns, and Na4 heads for c5 and b6.",
+      "arrows": [
+        "a4c5",
+        "a4b6"
+      ],
+      "squares": [
+        "a6:red",
+        "a7:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6 e3 Bf5 Nf3 e6 Ne5 Nbd7 g4 Bg6 h4 h6 Nxg6": {
+      "text": "...h6 is a mistake. White takes on g6, which also attacks the rook on h8, wrecks Black's pawns and then attacks the weak g6 pawn with Bd3. The engine gives about +2.",
+      "arrows": [
+        "g6h8:red",
+        "f1d3:blue"
+      ],
+      "squares": [
+        "g6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Na6 e3 c6 Nc3 Nc7 Nf3 Bd6 Ne5 O-O g4": {
+      "text": "The Jobava pawn storm: g4 is protected by the queen and aimed at the knight on f6 and the kingside. Bd3 is the quieter option. White has a pleasant, slightly better game.",
+      "arrows": [
+        "g4g5:blue"
+      ],
+      "squares": [
+        "f6:red"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Bd6 Nxd6+ cxd6 e3 Nc6 Nf3 O-O c3 Re8 h3 e5 Bh2": {
+      "text": "The bishop retreats to h2 instead of giving up the pair, and keeps an eye on e5. White has a solid position.",
+      "arrows": [
+        "h2e5:blue"
+      ],
+      "squares": [
+        "e5:yellow"
+      ]
+    },
+    "d4 d5 Nc3 Nf6 Bf4 c6 e3 Bf5 Nf3 e6 Ne5 Nbd7 g4 Bg6 h4 Nxe5 dxe5 Ne4 Nxe4 Bxe4 f3": {
+      "text": "The point. After f3 the bishop on e4 is attacked by the pawn and has very few retreat squares. The engine gives about +3.4, so ...Ne4 is a mistake.",
+      "arrows": [
+        "f3e4:red"
+      ],
+      "squares": [
+        "e4:red"
+      ]
+    }
+  }
+}

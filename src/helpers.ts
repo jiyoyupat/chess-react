@@ -117,7 +117,7 @@ export function buildSquareStyles(o: {
 }): Record<string, CSSProperties> {
   const styles: Record<string, CSSProperties> = {}
   if (o.last) {
-    for (const sq of [o.last.from, o.last.to]) styles[sq] = { backgroundColor: 'rgba(255, 170, 0, 0.5)' }
+    for (const sq of [o.last.from, o.last.to]) styles[sq] = { backgroundColor: 'rgba(255, 255, 51, 0.5)' }
   }
   if (o.tintFor) {
     for (const t of findThreats(o.game, o.tintFor)) {

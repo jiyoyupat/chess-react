@@ -7,15 +7,17 @@ import type { Color } from './helpers'
 import Play from './Play'
 import Review, { type ReviewRequest } from './Review'
 import Train from './Train'
+import Openings from './Openings'
 import Puzzles from './Puzzles'
 import Traps from './Traps'
 
-type Tab = 'play' | 'review' | 'train' | 'puzzles' | 'traps'
+type Tab = 'play' | 'review' | 'train' | 'openings' | 'puzzles' | 'traps'
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'play', label: 'Play' },
   { id: 'review', label: 'Review' },
   { id: 'train', label: 'Train to 1k' },
+  { id: 'openings', label: 'Openings' },
   { id: 'puzzles', label: 'Puzzles' },
   { id: 'traps', label: 'Traps' },
 ]
@@ -37,7 +39,7 @@ export default function App() {
       <header className="header">
         <img src="/knight.svg" alt="" width={30} height={30} />
         <h1>
-          Jiyo <span>against the</span> odds
+          Jiyo <span>main catur</span>
         </h1>
         <nav className="tabs" role="tablist">
           {TABS.map((t) => (
@@ -79,6 +81,9 @@ export default function App() {
       </div>
       <div hidden={tab !== 'train'}>
         <Train store={store} active={tab === 'train'} onReview={sendToReview} />
+      </div>
+      <div hidden={tab !== 'openings'}>
+        <Openings store={store} active={tab === 'openings'} />
       </div>
       <div hidden={tab !== 'puzzles'}>
         <Puzzles active={tab === 'puzzles'} />

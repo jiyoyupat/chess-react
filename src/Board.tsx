@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { Chessboard } from 'react-chessboard'
 import { RATINGS, formatEval, winPct, type Analysis, type Rating } from './analysis'
 import { GLYPH, PROMOTIONS, type Arrow, type Color, type PromotionPiece } from './helpers'
@@ -18,7 +18,8 @@ export type BoardProps = {
   current: Analysis | undefined // evaluation of the shown position
   hideEval?: boolean
   fog?: boolean // hazy squares: the position is off the imported PGN (custom branch)
-  badge: { square: string; rating: Rating | 'pending' } | null
+  badge: { square: string; rating: Rating | 'pending' | 'wrong' | 'right' } | null
+  onBadgeClick?: () => void // clicking the red cross
   promo: { from: string; to: string; color: Color } | null
   onPromote: (from: string, to: string, piece: PromotionPiece) => void
   onCancelPromo: () => void
@@ -35,6 +36,21 @@ export function Board(p: BoardProps) {
   const opponent: Color = p.player === 'w' ? 'b' : 'w'
   const whitePct = p.current ? winPct(p.current.cp) : 50
   const { badge, promo } = p
+
+  // Right-click marks a square in red (like chess.com). The marks belong to one position and go away with it, or on any left click.
+  const posKey = typeof p.position === 'string' ? p.position : JSON.stringify(p.position)
+  const [marks, setMarks] = useState<{ pos: string; squares: string[] }>({ pos: posKey, squares: [] })
+  const marked = marks.pos === posKey ? marks.squares : []
+  const clearMarks = () => {
+    if (marked.length > 0) setMarks({ pos: posKey, squares: [] })
+  }
+  const squareStyles = { ...p.squareStyles }
+  for (const sq of marked) {
+    squareStyles[sq] = {
+      ...squareStyles[sq],
+      backgroundImage: 'linear-gradient(rgba(235, 97, 80, 0.8), rgba(235, 97, 80, 0.8))',
+    }
+  }
   return (
     <>
       <div className="captured" aria-label="Captured pieces">
@@ -74,9 +90,24 @@ export function Board(p: BoardProps) {
           >
             <span
               className={`badge ${badge.rating}`}
-              title={badge.rating === 'pending' ? 'Analyzing…' : RATINGS[badge.rating].label}
+              onClick={badge.rating === 'wrong' ? p.onBadgeClick : undefined}
+              title={
+                badge.rating === 'pending'
+                  ? 'Analyzing…'
+                  : badge.rating === 'wrong'
+                    ? 'Not a move of this repertoire'
+                    : badge.rating === 'right'
+                      ? 'In the repertoire'
+                      : RATINGS[badge.rating].label
+              }
             >
-              {badge.rating === 'pending' ? '…' : RATINGS[badge.rating].symbol}
+              {badge.rating === 'pending'
+                ? '…'
+                : badge.rating === 'wrong'
+                  ? '✕'
+                  : badge.rating === 'right'
+                    ? '✓'
+                    : RATINGS[badge.rating].symbol}
             </span>
           </div>
         )}
@@ -100,13 +131,27 @@ export function Board(p: BoardProps) {
             position: p.position,
             boardOrientation: p.flipped ? 'black' : 'white',
             onPieceDrop: p.onPieceDrop,
-            onPieceDrag: p.onPieceDrag,
-            onSquareClick: p.onSquareClick,
-            squareStyles: p.squareStyles,
+            onPieceDrag: (a) => {
+              clearMarks()
+              p.onPieceDrag?.(a)
+            },
+            onSquareClick: (a) => {
+              clearMarks()
+              p.onSquareClick(a)
+            },
+            onSquareRightClick: ({ square }) =>
+              setMarks({
+                pos: posKey,
+                squares: marked.includes(square) ? marked.filter((s) => s !== square) : [...marked, square],
+              }),
+            squareStyles,
             arrows: p.arrows,
             allowDragOffBoard: true,
-            lightSquareNotationStyle: { color: '#6b3f1d' },
-            darkSquareNotationStyle: { color: '#fff6e5' },
+            lightSquareStyle: { backgroundColor: '#ebecd0' },
+            darkSquareStyle: { backgroundColor: '#739552' },
+            boardStyle: { borderRadius: 6, overflow: 'hidden', boxShadow: '0 4px 16px rgba(0, 0, 0, 0.4)' },
+            lightSquareNotationStyle: { color: '#739552' },
+            darkSquareNotationStyle: { color: '#ebecd0' },
             alphaNotationStyle: {
               fontWeight: 900,
               fontSize: 15,

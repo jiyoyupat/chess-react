@@ -1,0 +1,662 @@
+{
+  "name": "Vienna Gambit",
+  "author": "GM Nikita Meshkovs",
+  "color": "w",
+  "notes": {
+    "e4": {
+      "text": "White claims the center. The pawn controls d5 and f5 and opens lines for the queen and the f1-bishop.",
+      "arrows": [
+        "e4d5",
+        "e4f5"
+      ]
+    },
+    "e4 e5": {
+      "text": "Black mirrors with the most classical reply. The pawn on e5 controls d4 and f4, which is why White's later f4 is a real gambit: Black is allowed to take it.",
+      "arrows": [
+        "e5d4:red",
+        "e5f4:red"
+      ]
+    },
+    "e4 e5 Nc3": {
+      "text": "The Vienna Game. The knight protects e4, controls d5 and b5, and leaves the f-pawn free, so f4 is the next idea.",
+      "arrows": [
+        "c3e4",
+        "c3d5",
+        "c3b5"
+      ]
+    },
+    "e4 e5 Nc3 Nf6": {
+      "text": "Black develops and attacks e4, but the pawn is already protected by the knight on c3, so there is no threat. Now White chooses between the quiet Bc4 and the gambit f4.",
+      "arrows": [
+        "f6e4:red"
+      ],
+      "squares": [
+        "e4:blue"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4": {
+      "text": "The Vienna Gambit. The pawn on f4 attacks e5, while Black's pawn on e5 attacks f4, and neither is defended, so the first capture matters. If Black ignores the pawn, fxe5 wins a pawn and the pawn on e5 attacks the knight on f6. White's plan is d4 for a big center and the open f-file for the attack. Black's main answers are 3...exf4, 3...d5, 3...d6 and 3...Nc6.",
+      "arrows": [
+        "f4e5"
+      ],
+      "squares": [
+        "e5:red",
+        "f4:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4": {
+      "text": "The critical test: Black takes the pawn. It is only borrowed, because the pawn on f4 is undefended and the bishop on c1 will soon attack it again after d4. White's next move, e5, gains a tempo on the knight.",
+      "arrows": [
+        "e4e5:blue"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5": {
+      "text": "4.e5! The pawn attacks the knight on f6, and the knight has no good square: ...Nh5? 5.Qxh5 and ...Ne4? 5.Nxe4 both lose a piece (about +4), ...Ng4? loses to Qxg4, and ...Nd5? is met by Nxd5. That leaves ...Ng8 and ...Qe7, so White gets space and quick development for the pawn.",
+      "arrows": [
+        "e5f6"
+      ],
+      "squares": [
+        "f6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8": {
+      "text": "4...Ng8 is the main line. Black keeps the extra pawn, but the knight is back on its starting square, so White leads in development and the pawn on e5 cramps Black. White's plan is Nf3, d4 and Bxf4 to win the pawn back.",
+      "arrows": [
+        "f1c4:blue",
+        "d2d4:blue"
+      ],
+      "squares": [
+        "g8:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3": {
+      "text": "5.Nf3 develops, prepares d4 and Bxf4, and covers h4, so ...Qh4+ is impossible: Nxh4 wins the queen (the engine shows about +9). Black's main choices are 5...d6, 5...Nc6, 5...d5, 5...g5, 5...Bc5, 5...Bb4 and 5...f6.",
+      "arrows": [
+        "f3h4",
+        "d2d4:blue"
+      ],
+      "squares": [
+        "h4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7": {
+      "text": "4...Qe7 attacks e5 and pins that pawn to the white king: e2, e3 and e4 are empty, so the pawn on e5 cannot be defended by capturing, and exf6 is not possible. Black threatens ...Qxe5+. It is Black's most annoying reply, but the queen will soon be in the way of its own pieces.",
+      "arrows": [
+        "e7e1:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2": {
+      "text": "5.Qe2! The queen steps between e5 and the king, which breaks the pin and defends e5. Now exf6 is a threat again, so the knight must move, and ...Qxe5? would lose the queen to Qxe5+. The only good retreat is ...Ng8.",
+      "arrows": [
+        "e2e5",
+        "e5f6"
+      ],
+      "squares": [
+        "f6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3": {
+      "text": "6.Nf3 develops and covers h4, so ...Qh4+ would just lose the queen. It also threatens Nd5, which would attack the queen and c7 at the same time. Black's queen on e7 blocks its own bishop and king, so untangling is hard.",
+      "arrows": [
+        "f3h4",
+        "c3d5:blue"
+      ],
+      "squares": [
+        "h4:red",
+        "e7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3 d6 Nd5": {
+      "text": "7.Nd5! The knight attacks the queen on e7 and the pawn on c7, and the pawn on f4 is loose as well. After 7...Qd7 8.Nxc7+ Qxc7 9.exd6+ is a discovered check from the queen on e2 that also attacks the queen on c7, so White wins the queen.",
+      "arrows": [
+        "d5e7:red",
+        "d5c7:red"
+      ],
+      "squares": [
+        "e7:red",
+        "c7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3 Nc6 d4": {
+      "text": "7.d4 builds a full pawn center: the pawn protects e5 and opens the c1-bishop against f4. Black's king is stuck in the middle and the queen has no good squares. White threatens d5, kicking the knight, and Nd5, hitting the queen.",
+      "arrows": [
+        "d4d5:blue",
+        "c3d5:blue",
+        "c1f4:blue"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3 Nc6 d4 g5 Nd5": {
+      "text": "8.Nd5 attacks the queen again, and the pawn on c7 is attacked too. After 8...Qd8 9.Nf6+ Nxf6 10.exf6+ Be7 11.fxe7 the queens come off and White has won a piece.",
+      "arrows": [
+        "d5e7:red",
+        "d5c7:red"
+      ],
+      "squares": [
+        "e7:red",
+        "c7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3 Nc6 d4 f6 Nd5": {
+      "text": "8.Nd5! attacks the queen and c7, and the pawn on f4 is hanging too. After 8...Qd8 9.exf6+ Black's king is hunted down the board: a pretty mating line that shows how weak the king is once the queen has left e7.",
+      "arrows": [
+        "d5e7:red",
+        "d5c7:red"
+      ],
+      "squares": [
+        "e7:red",
+        "c7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3 Nc6 d4 Qb4 d5": {
+      "text": "8.d5! The pawn attacks the knight on c6. The knight on c3 is pinned to the king by the queen on b4, but it is protected by the b2-pawn, so Black has no time for ...Qxc3+. The knight on c6 has to move and White keeps the initiative.",
+      "arrows": [
+        "d5c6:red",
+        "b4e1:red"
+      ],
+      "squares": [
+        "c6:red",
+        "c3:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Qe7 Qe2 Ng8 Nf3 c6 Ne4": {
+      "text": "7.Ne4! The knight eyes c5 and g5. From g5 it attacks f7 and h7, and the queen on e7 blocks Black's bishop and king, so Black cannot untangle quickly. The engine gives about +3.9.",
+      "arrows": [
+        "e4c5",
+        "e4g5"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng4": {
+      "text": "A blunder: the knight is attacked by the queen on d1 along the open d1-g4 diagonal and is undefended, so it simply hangs.",
+      "arrows": [
+        "d1g4:red"
+      ],
+      "squares": [
+        "g4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng4 Qxg4": {
+      "text": "5.Qxg4 wins a whole piece (about +5). The queen also attacks the pawn on f4, so White may collect that too. After ...d6 and ...dxe5 Black has only a pawn or two for the piece.",
+      "arrows": [
+        "g4f4:red"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Nd5": {
+      "text": "A tricky try: the knight centralizes, but it is undefended and the knight on c3 can take it. Black's idea is ...Qh4+ once the knight is gone.",
+      "arrows": [
+        "c3d5"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Nd5 Nxd5": {
+      "text": "5.Nxd5! The knight takes. ...Qh4+ looks scary because the knight left f6 and the f2-pawn is gone, so the diagonal to the king is open, but White's king is safe enough.",
+      "arrows": [
+        "d8h4:red"
+      ],
+      "squares": [
+        "h4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Nd5 Nxd5 Qh4+ Ke2": {
+      "text": "6.Ke2 is the safest square: the king hides behind the center and no more checks are available. White now threatens Nxc7+, forking the king and the rook on a8, and Black cannot easily meet that.",
+      "arrows": [
+        "d5c7",
+        "c7a8:red"
+      ],
+      "squares": [
+        "c7:green",
+        "a8:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Nd5 Nxd5 Qh4+ Ke2 d6 Nxc7+ Kd8 Nxa8": {
+      "text": "8.Nxa8 wins the rook. White's king is exposed, but Black's pieces lack coordination and White is up a lot of material (about +4).",
+      "squares": [
+        "a8:green"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6": {
+      "text": "5...d6 attacks e5 and is the most solid reply. Black wants to break the pawn chain with ...dxe5 before White can play d4.",
+      "arrows": [
+        "d6e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4": {
+      "text": "6.d4 supports e5, builds the center and opens the c1-bishop, which now attacks the f4 pawn. Black's best is ...dxe5, as ...g5 loosens the kingside.",
+      "arrows": [
+        "d4e5",
+        "c1f4"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4 dxe5 Qe2": {
+      "text": "7.Qe2! The pawn on e5 is attacked three times (d4, Nf3 and Qe2) and it is pinned to the king, so it cannot capture on d4. Black has to block the file, usually with ...Be7, otherwise White wins the pawn back with a lead in development.",
+      "arrows": [
+        "e2e8:red",
+        "d4e5",
+        "f3e5"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4 dxe5 Qe2 Be7 Qxe5": {
+      "text": "The quiet main line. The queen on e5 pins the bishop on e7 to the king, attacks g7 and eyes f4, which the bishop on c1 also attacks. Black must meet the threat on g7 with ...Nf6 and then White picks up f4: a small but lasting edge (about +0.7).",
+      "arrows": [
+        "e5e7:red",
+        "e5g7:red",
+        "c1f4"
+      ],
+      "squares": [
+        "g7:red",
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4 dxe5 Qe2 Bg4 Qxe5+": {
+      "text": "7...Bg4? 8.Qxe5+ gains a tempo with check along the open e-file, and White still wins f4 as well. After 8...Qe7 9.Nd5! the knight forces a queen trade and 10.Nxe5 hits the bishop on g4 (about +4.9).",
+      "arrows": [
+        "e5e8:red",
+        "c3d5:blue"
+      ],
+      "squares": [
+        "g4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4 g5 Bc4": {
+      "text": "7.Bc4! White ignores the pawn thrust and aims at f7, which is defended only by the king. After 7...g4 8.Bxf4 gxf3 9.Qxf3 Black's kingside is in ruins.",
+      "arrows": [
+        "c4f7:red"
+      ],
+      "squares": [
+        "f7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d5 d4": {
+      "text": "5...d5 challenges the center, but 6.d4 builds one: e5 is protected and the c1-bishop attacks f4, so Black has to spend time on ...g5 or ...Nc6 to keep the pawn. White enjoys the better center (about +1.2).",
+      "arrows": [
+        "d4e5",
+        "c1f4"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d5 d4 g5 h4": {
+      "text": "7.h4! Undermines the g5 pawn. After 7...g4 8.Ng5 h6 9.Nxf7 Kxf7 10.Bxf4 White gives up a knight to get the pawn back and attack the exposed king.",
+      "arrows": [
+        "h4g5:red"
+      ],
+      "squares": [
+        "g5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Nc6": {
+      "text": "5...Nc6 develops and attacks e5, which at the moment is protected only by the knight on f3. White supports it with d4.",
+      "arrows": [
+        "c6e5:red"
+      ],
+      "squares": [
+        "e5:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Nc6 d4 d6 Qe2": {
+      "text": "7.Qe2! The queen protects e5 once more and prepares Bxf4 and dxe5. Black's pawn on d6 and knight on c6 are under pressure from the central pawns and White keeps developing with tempo.",
+      "arrows": [
+        "e2e5",
+        "c1f4"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Nc6 d4 Bb4 Bxf4 Bxc3+ bxc3 Nge7 Bd3 O-O Bxh7+": {
+      "text": "10.Bxh7+! The Greek gift sacrifice. It works because Black has no knight on f6 to guard h7. After 10...Kxh7 11.Ng5+ Kg8 12.Qh5 the threat of Qh7# cannot be stopped (about +5.4).",
+      "arrows": [
+        "h7g8:red",
+        "f3g5:blue"
+      ],
+      "squares": [
+        "h7:green",
+        "g8:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Bc5": {
+      "text": "5...Bc5 eyes f2 and the white king, but the bishop is undefended and exposed to a pawn push. The engine already gives about +2.4.",
+      "arrows": [
+        "c5f2:red"
+      ],
+      "squares": [
+        "c5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Bc5 d4": {
+      "text": "6.d4! The pawn attacks the bishop, builds the center and opens the c1-bishop against f4. After 6...Bb6 7.Bxf4 White regains the pawn with a strong position (about +2.6).",
+      "arrows": [
+        "d4c5:red",
+        "c1f4"
+      ],
+      "squares": [
+        "c5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Bc5 d4 Bb6 Bxf4 Ne7 Bc4 O-O Ng5": {
+      "text": "9.Ng5! The bishop on c4 pins the f7 pawn to the king, and the knight attacks f7 and h7. After 9...d5 10.exd6 cxd6 11.Qh5 White's attack is hard to meet (about +3.1).",
+      "arrows": [
+        "g5f7",
+        "g5h7",
+        "c4f7"
+      ],
+      "squares": [
+        "f7:red",
+        "h7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Bb4": {
+      "text": "5...Bb4 attacks the knight on c3 and threatens ...Bxc3+ to damage White's pawns, but the bishop is loose on b4.",
+      "arrows": [
+        "b4c3:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Bb4 Nd5": {
+      "text": "6.Nd5! The knight attacks the undefended bishop on b4, the pawn on c7 and the pawn on f4. The d2-pawn is pinned by the bishop, so d4 is not possible yet, but after 6...Bc5 7.d4 Bb6 8.Bxf4 White has a lead in development.",
+      "arrows": [
+        "d5b4:red",
+        "d5c7:red",
+        "d5f4:red"
+      ],
+      "squares": [
+        "b4:red",
+        "c7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 g5": {
+      "text": "5...g5 tries to hold on to the f4 pawn, but it loosens Black's kingside: f6 and h6 become weak, and the pawn is attacked by the knight on f3 and soon by d4 and h4.",
+      "arrows": [
+        "f3g5"
+      ],
+      "squares": [
+        "g5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 g5 d4 g4 Bxf4": {
+      "text": "7.Bxf4! White ignores the pawn that attacks the knight on f3. After ...gxf3 Qxf3 White has regained the pawn, Black's knight on g8 is stuck and f7 is weak, which gives a big attack (about +2).",
+      "squares": [
+        "f3:yellow",
+        "f7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 g5 d4 g4 Bxf4 gxf3 Qxf3 Nc6 Bc4": {
+      "text": "9.Bc4 threatens Bxf7+ and Qxf7, since the queen on f3 and the bishop on c4 both attack f7. If 9...Nxd4? 10.Bxf7+ Kxf7 11.Qh5+ White's attack is dangerous.",
+      "arrows": [
+        "c4f7:red",
+        "f3f7:red"
+      ],
+      "squares": [
+        "f7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 f6": {
+      "text": "5...f6 attacks e5 but weakens the king and the e6 square, and opens the e8-h5 and a2-g8 diagonals. The engine gives White about +2.8.",
+      "arrows": [
+        "f6e5:red"
+      ],
+      "squares": [
+        "e6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 f6 d4 fxe5 dxe5 d6 Bxf4 dxe5 Qxd8+ Kxd8 Nxe5": {
+      "text": "10.Nxe5 threatens Nf7+, forking the king on d8 and the rook on h8. Black has lost the right to castle, which makes his position very uncomfortable (about +3.2).",
+      "arrows": [
+        "e5f7"
+      ],
+      "squares": [
+        "h8:red",
+        "d8:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 Nc6 d4": {
+      "text": "6.d4 supports e5 a second time and opens the c1-bishop against f4. White threatens d5, kicking the knight, and Bxf4.",
+      "arrows": [
+        "d4e5",
+        "d4d5:blue",
+        "c1f4"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6": {
+      "text": "3...d6 holds e5 solidly. The pawn on f4 is attacked by e5 and undefended, so White has to decide between developing with Nf3 and trading on e5. The engine gives about +0.65.",
+      "arrows": [
+        "e5f4:red"
+      ],
+      "squares": [
+        "f4:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3": {
+      "text": "4.Nf3 develops and attacks e5 a second time (with f4), so Black has to take on f4 or defend. White usually follows with Bc4, d3 and O-O, or takes on e5.",
+      "arrows": [
+        "f3e5",
+        "f4e5"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 Be7 Bc4": {
+      "text": "5.Bc4 aims at f7, Black's weakest square, which is defended only by the king. Black's d6 and e7 setup is solid but passive.",
+      "arrows": [
+        "c4f7:red"
+      ],
+      "squares": [
+        "f7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 Be7 Bc4 O-O d3": {
+      "text": "6.d3 is solid: it protects e4, opens the c1-bishop and keeps White's king safe after O-O. The bishop on c4 pins the f7 pawn to the king on g8, so Black cannot play ...f5 or ...f6, and White can prepare f5 or fxe5.",
+      "arrows": [
+        "c4g8:red"
+      ],
+      "squares": [
+        "f7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 Be7 Bc4 O-O d3 Nc6 f5": {
+      "text": "7.f5!? gains space and prepares g4 and g5 against the knight on f6. After 7...Na5 8.g4 Nxc4 9.dxc4 White's kingside pawn storm is rolling.",
+      "arrows": [
+        "g2g4:blue"
+      ],
+      "squares": [
+        "f6:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 exf4 d4": {
+      "text": "5.d4 takes the center and prepares Bxf4: the bishop on c1 attacks the undefended pawn on f4, so White regains the pawn with a good position.",
+      "arrows": [
+        "c1f4"
+      ],
+      "squares": [
+        "f4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 exf4 d4 Be7 Bxf4": {
+      "text": "6.Bxf4 regains the pawn. The bishop attacks d6 (pawn), and Bd3 will aim at h7 before White castles. Material is equal and White has a small edge (about +0.9).",
+      "arrows": [
+        "f4d6",
+        "f1d3:blue"
+      ],
+      "squares": [
+        "d6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 exf4 d4 Nh5 Nd5": {
+      "text": "6.Nd5! The knight attacks c7 and the knight on h5 is awkward. If 6...g5? 7.Nxg5! Qxg5 8.Qxh5 Qxh5 9.Nf6+ forks the king and the queen, and White comes out clearly ahead.",
+      "arrows": [
+        "d5c7:red"
+      ],
+      "squares": [
+        "h5:yellow",
+        "c7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 Bg4 h3": {
+      "text": "5.h3 attacks the bishop and it has to decide. After 5...Bxf3 6.Qxf3 White has the bishop pair and an open f-file.",
+      "arrows": [
+        "h3g4:red"
+      ],
+      "squares": [
+        "g4:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d6 Nf3 Nc6 Bb5": {
+      "text": "5.Bb5 pins the knight on c6 to the king (d7 is empty). The knight is a key defender of e5, so White prepares Bxc6 and fxe5. Black can still take on f4 with the e-pawn.",
+      "arrows": [
+        "b5e8:red"
+      ],
+      "squares": [
+        "c6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5": {
+      "text": "The most principled reply: Black fights for the center. Both f4 and e5 are loose, so White takes fxe5. The position is roughly equal.",
+      "arrows": [
+        "f4e5"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5 fxe5": {
+      "text": "4.fxe5 wins a pawn and opens the f-file. The pawn on e5 attacks the knight on f6, so ...Nxe4 is practically forced.",
+      "arrows": [
+        "e5f6"
+      ],
+      "squares": [
+        "f6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4": {
+      "text": "Black takes back the pawn and the knight lands in the center, defended by d5. It attacks the knight on c3, and ...Qh4+ is another idea because the diagonal to the king is open.",
+      "arrows": [
+        "e4c3:red",
+        "d8h4:red"
+      ],
+      "squares": [
+        "e4:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3": {
+      "text": "5.Qf3! attacks the knight on e4, which is held only by the d5 pawn, and eyes f7 along the open f-file. White's compensation is the open f-file, the center and a lead in development.",
+      "arrows": [
+        "f3e4:red",
+        "f3f7:red"
+      ],
+      "squares": [
+        "e4:red",
+        "f7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3": {
+      "text": "6.bxc3 accepts doubled c-pawns in return for the open b-file and a strong center. Black's ...Qh4+ is met by g3, and the engine gives roughly equality.",
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nc6 Bb5": {
+      "text": "6.Bb5 pins the knight on c6 to the king, so ...Nxe5 is not possible, and adds pressure on the knight on e4. After 6...Nxc3 7.dxc3 Qh4+ 8.g3 Qe4+ the queens come off and the game is equal.",
+      "arrows": [
+        "b5e8:red",
+        "f3e4:red"
+      ],
+      "squares": [
+        "c6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 f5 d3 Nxc3 bxc3 d4 Qg3 dxc3 Be2 Nc6 Bh5+": {
+      "text": "10.Bh5+ forces matters. After 10...g6? 11.Bxg6+! hxg6 12.Qxg6+ wins, with the queen on g3 doing the work.",
+      "arrows": [
+        "h5e8:red",
+        "g3g6"
+      ],
+      "squares": [
+        "g6:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 Nc6": {
+      "text": "Black gives up the central tension. After 4.fxe5 the pawn attacks the knight on f6 and White gets a clear edge (about +1.7).",
+      "arrows": [
+        "f4e5"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 Nc6 fxe5 Nxe5 d4": {
+      "text": "5.d4! The pawn attacks the undefended knight on e5 and takes the center with tempo. 5...Nxe4? loses a piece (about +5.3), and after 5...Ng6 6.e5 the knight on f6 must retreat, so White enjoys a big space advantage.",
+      "arrows": [
+        "d4e5:red"
+      ],
+      "squares": [
+        "e5:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 Bb4": {
+      "text": "3...Bb4? attacks the knight but ignores the center. White simply takes on e5, and the knight on f6 is attacked as well.",
+      "arrows": [
+        "f4e5"
+      ],
+      "squares": [
+        "e5:red",
+        "c3:yellow"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 Bb4 fxe5 Bxc3 bxc3 Nxe4 Qg4": {
+      "text": "6.Qg4! attacks both the knight on e4 and the pawn on g7, which are both undefended. Black cannot hold both.",
+      "arrows": [
+        "g4e4:red",
+        "g4g7:red"
+      ],
+      "squares": [
+        "e4:red",
+        "g7:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 Bc5": {
+      "text": "3...Bc5? looks active, because the bishop eyes f2, but after 4.fxe5 Nxe4 5.Nxe4 Qh4+ 6.Ng3 the attack on f2 falls short.",
+      "arrows": [
+        "c5f2:red"
+      ],
+      "squares": [
+        "f2:red"
+      ]
+    },
+    "e4 e5 Nc3 Nf6 f4 Bc5 fxe5 Nxe4 Nxe4 Qh4+ Ng3 Bxg1 Rxg1 Qxh2 Kf2": {
+      "text": "8.Kf2 defends the rook on g1 and the g2 pawn, which is pinned by the queen on h2 but protected by the king and the rook. Black's queen raid runs out of steam and White ends up with extra material and a safe king (about +6).",
+      "arrows": [
+        "h2g1:red",
+        "f2g1"
+      ],
+      "squares": [
+        "g2:yellow"
+      ]
+    }
+  }
+}

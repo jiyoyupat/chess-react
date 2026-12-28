@@ -1,0 +1,337 @@
+{
+  "name": "London System",
+  "author": "ChessReps",
+  "color": "w",
+  "notes": {
+    "d4": {
+      "text": "White takes the center. The pawn controls c5 and e5 and opens the c1-bishop, which will come out to f4 before e3 is played.",
+      "arrows": [
+        "d4c5",
+        "d4e5",
+        "c1f4:blue"
+      ]
+    },
+    "d4 d5": {
+      "text": "Black mirrors the center. The pawn on d5 controls c4 and e4, so White has no quick central break and prefers a slow, solid setup.",
+      "arrows": [
+        "d5c4",
+        "d5e4"
+      ]
+    },
+    "d4 d5 Bf4": {
+      "text": "The London System. The bishop develops outside the pawn chain before e3 closes the diagonal, which is the whole point of the opening: the c1-bishop is never locked in. It eyes c7 along the b8-h2 diagonal. The usual setup is e3, Nf3, Bd3, c3 and Nbd2 against almost any reply.",
+      "arrows": [
+        "f4c7"
+      ],
+      "squares": [
+        "c7:yellow"
+      ]
+    },
+    "d4 d5 Bf4 Nc6": {
+      "text": "Black attacks d4, which is defended only by the queen for now. White adds a pawn with e3 and a piece with Nf3, and chooses c4 or c3 depending on how Black develops.",
+      "arrows": [
+        "c6d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3": {
+      "text": "e3 supports d4 and opens the diagonal for the f1-bishop, which will go to d3 and aim at h7.",
+      "arrows": [
+        "e3d4",
+        "f1d3:blue"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3 Bf5 c4": {
+      "text": "With Black's bishop already on f5, c4 attacks d5 and White fights for the initiative. Black has to be careful about ...Nb4, which looks active but runs into Qa4+.",
+      "arrows": [
+        "c4d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3 Bf5 c4 Nb4 Qa4+": {
+      "text": "Qa4+ attacks the king and the loose knight on b4. After ...Bd7 Qxb4 White wins the knight for a pawn or two (about +1.2), and ...Nc6 gives up the center to cxd5 (about +2.8). ...Qd7?? loses even more.",
+      "arrows": [
+        "a4e8:red",
+        "a4b4:red"
+      ],
+      "squares": [
+        "b4:red"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3 Bf5 c4 e6 Nc3 Bb4 cxd5": {
+      "text": "cxd5 attacks the knight on c6 with a pawn. The knight on c3 is pinned to the king by the bishop on b4, but Black must recapture ...exd5 first, and then Bb5 pins the knight on c6 in turn. Black's pieces are active but White has the simpler position.",
+      "arrows": [
+        "d5c6:red",
+        "b4e1:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3 e6 Nf3 Bd6 Bg3": {
+      "text": "Black's bishop on d6 attacks the London bishop. Bg3 retreats rather than being traded on f4, so after ...Bxg3 hxg3 White keeps the d4-e3 center and gets the half-open h-file.",
+      "arrows": [
+        "d6g3:red"
+      ],
+      "squares": [
+        "d6:yellow"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3 Bf5 c4 dxc4 Bxc4 e6 Nf3": {
+      "text": "White regains the pawn with Bxc4 and leads in development. The bishop on c4 eyes e6, and the knight on f3 prepares castling.",
+      "arrows": [
+        "c4e6"
+      ]
+    },
+    "d4 d5 Bf4 c5": {
+      "text": "Black attacks d4 at once. The pawn on c5 is undefended and attacked by d4, but taking it gives up the center, so White answers with e3, which keeps d4 protected and recaptures with exd4 if Black takes.",
+      "arrows": [
+        "c5d4:red"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 Bf4 c5 e3": {
+      "text": "e3 supports d4 and frees the f1-bishop. The pawn on c5 is still attacked by d4, so Black has to take on d4 or support the pawn with ...Nc6 or ...e6. After ...cxd4 exd4 White has a solid structure and the open e-file.",
+      "arrows": [
+        "e3d4",
+        "d4c5:red"
+      ]
+    },
+    "d4 d5 Bf4 c5 e3 Nc6 Nf3 Bg4 Nbd2": {
+      "text": "Nbd2 develops and protects both d4 and f3. Black's bishop on g4 pins the knight on f3 to the queen, but nothing is threatened because the knight is protected twice. Watch out for a trap if Black plays ...cxd4 exd4 Nxd4.",
+      "arrows": [
+        "g4d1:red",
+        "d2f3"
+      ]
+    },
+    "d4 d5 Bf4 c5 e3 Nc6 Nf3 Bg4 Nbd2 cxd4 exd4 Nxd4 Nxd4 Bxd1 Bb5+": {
+      "text": "The trap. Black took on d4 and then the queen, but Bb5+ forces ...Qd7, and after Bxd7+ Kxd7 Rxd1 White has traded queen and bishop for queen, bishop and knight, a clean extra piece (about +4.8).",
+      "arrows": [
+        "b5e8:red",
+        "a1d1"
+      ],
+      "squares": [
+        "d1:red"
+      ]
+    },
+    "d4 d5 Bf4 c5 e3 cxd4 exd4 Nc6 c3": {
+      "text": "c3 supports d4, stops ...Nb4 ideas and prepares Bd3 and Nf3. White has a solid structure and free development.",
+      "arrows": [
+        "c3d4",
+        "f1d3:blue"
+      ]
+    },
+    "d4 d5 Bf4 Nf6": {
+      "text": "Black develops and controls e4 (and h5, g4). White continues with e3 and then Nf3 or c4, depending on the setup.",
+      "arrows": [
+        "f6e4"
+      ]
+    },
+    "d4 d5 Bf4 Nf6 e3": {
+      "text": "e3 supports the pawn on d4 and opens the bishop on f1, so Bd3 is possible next.",
+      "arrows": [
+        "e3d4",
+        "f1d3:blue"
+      ]
+    },
+    "d4 d5 Bf4 Nf6 e3 Bf5 c4": {
+      "text": "c4 attacks d5. With the bishop on f5 the pawn is defended only by the knight and the queen. Black usually answers with ...e6 and ...c6 or ...Bb4.",
+      "arrows": [
+        "c4d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 Bf4 Nf6 e3 Bf5 c4 e6 Nc3 c6 Qb3": {
+      "text": "Qb3 attacks b7 and d5 together, and b7 is undefended because the bishop has left c8. After ...Qb6 c5 Qxb3 axb3 White gets the a-file and a small edge in the endgame.",
+      "arrows": [
+        "b3b7:red",
+        "b3d5:red"
+      ],
+      "squares": [
+        "b7:red"
+      ]
+    },
+    "d4 d5 Bf4 Nc6 e3 Nf6 Nf3": {
+      "text": "Nf3 develops and protects d4 a second time (with e3). c4 or c3 will follow, depending on Black's setup.",
+      "arrows": [
+        "f3d4",
+        "e3d4"
+      ]
+    },
+    "d4 d5 Bf4 Nf6 e3 Nc6 Nf3": {
+      "text": "The same position as above after a different move order. Nf3 protects d4 twice and White keeps a flexible structure, with c4 or c3 to follow.",
+      "arrows": [
+        "f3d4",
+        "e3d4"
+      ]
+    },
+    "d4 d5 Bf4 Nf6 e3 c5 Nf3": {
+      "text": "White ignores the ...c5 pawn and develops. If Black takes on d4, exd4 gives White a healthy pawn structure, and the c5 pawn is attacked by d4 anyway.",
+      "arrows": [
+        "c5d4:red",
+        "f3d4"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 Bf4 Nf6 e3 Bg4 Nf3 e6 c4": {
+      "text": "White develops and then attacks d5 with c4. The bishop on g4 pins the knight on f3 to the queen but nothing follows, as g2 and the queen protect it.",
+      "arrows": [
+        "g4f3:red",
+        "c4d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 Bf4 e6": {
+      "text": "Black opens the f8-bishop and prepares ...Bd6 to challenge the London bishop. White continues with e3 and, if needed, retreats to g3.",
+      "arrows": [
+        "f8d6:blue"
+      ]
+    },
+    "d4 d5 Bf4 e6 e3 Nf6 Nf3 Bd6 Bg3": {
+      "text": "The bishop retreats to g3 rather than being traded on f4, so after ...Bxg3 hxg3 White keeps a good structure.",
+      "arrows": [
+        "d6g3:red"
+      ]
+    },
+    "d4 d5 Bf4 e6 e3 Bd6 Bg3": {
+      "text": "Bg3 avoids the damage to the pawn structure and keeps the bishop on its good diagonal. If Black trades with ...Bxg3, hxg3 opens the h-file for the rook.",
+      "arrows": [
+        "d6g3:red"
+      ]
+    },
+    "d4 d5 Bf4 e6 e3 Bd6 Bg3 Bxg3 hxg3": {
+      "text": "The recapture with the h-pawn opens the h-file for the rook and keeps the d4-e3 center. White gives up the bishop but gets a solid, easy-to-play position.",
+      "arrows": [
+        "h1h7:blue"
+      ],
+      "squares": [
+        "g3:green"
+      ]
+    },
+    "d4 d5 Bf4 e6 e3 c5 c3": {
+      "text": "c3 supports d4 and prepares Nd2 and Ngf3. White plays solid and makes ...cxd4 less attractive.",
+      "arrows": [
+        "c3d4",
+        "b1d2:blue",
+        "g1f3:blue"
+      ]
+    },
+    "d4 d5 Bf4 Bf5": {
+      "text": "Black copies White's idea and develops the bishop outside the pawn chain. The bishop on f5 eyes c2, which the queen protects.",
+      "arrows": [
+        "f5c2:red"
+      ],
+      "squares": [
+        "c2:yellow"
+      ]
+    },
+    "d4 d5 Bf4 Bf5 c4": {
+      "text": "c4 strikes at d5 right away. The pawn on c4 is loose, but after ...dxc4 White regains it with e3 and Bxc4. Black's bishop on f5 is already committed.",
+      "arrows": [
+        "c4d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 Bf4 Bf5 c4 dxc4 e3": {
+      "text": "e3 opens the f1-bishop, which attacks the undefended pawn on c4, so White gets the pawn back with Bxc4 and has a lead in development.",
+      "arrows": [
+        "f1c4"
+      ],
+      "squares": [
+        "c4:red"
+      ]
+    },
+    "d4 d5 Bf4 Bf5 c4 c6 Nc3 e6 Qb3": {
+      "text": "Qb3 attacks the undefended pawn on b7 and hits the queenside. After ...Qb6 c5 Qxb3 axb3 White gets a small edge.",
+      "arrows": [
+        "b3b7:red"
+      ],
+      "squares": [
+        "b7:red"
+      ]
+    },
+    "d4 d5 Bf4 Bf5 c4 e6 Nc3 Bb4 cxd5": {
+      "text": "cxd5 exd5. The knight on c3 is pinned to the king by the bishop on b4, so White continues e3 or Bd3 to break the pin. Black's pieces are active but there is no direct threat.",
+      "arrows": [
+        "b4e1:red"
+      ],
+      "squares": [
+        "c3:yellow"
+      ]
+    },
+    "d4 d5 Bf4 c6": {
+      "text": "A Slav-like setup. White plays e3 and then challenges the center with c4.",
+      "arrows": [
+        "c2c4:blue"
+      ]
+    },
+    "d4 d5 Bf4 c6 e3 Nf6 c4": {
+      "text": "c4 challenges d5 and builds the Queen's Gambit structure with the bishop already outside on f4.",
+      "arrows": [
+        "c4d5:red"
+      ],
+      "squares": [
+        "d5:red"
+      ]
+    },
+    "d4 d5 Bf4 f6": {
+      "text": "2...f6 weakens the king and blocks the knight on g8. White simply plays e3, after which Qh5+ is in the air, and punishes the loose center.",
+      "squares": [
+        "e6:yellow",
+        "e8:yellow"
+      ]
+    },
+    "d4 d5 Bf4 f6 e3 e5 dxe5": {
+      "text": "White wins a pawn. The pawn on e5 attacks f6, and after ...fxe5 Bxe5 White is a clean pawn up with a dominant bishop in the center (about +1.7).",
+      "arrows": [
+        "e5f6:red"
+      ],
+      "squares": [
+        "f6:red"
+      ]
+    },
+    "d4 d5 Bf4 g6 e3 Bg7 Nf3": {
+      "text": "Black fianchettoes. The bishop on g7 aims at d4, but d4 is protected by e3 and Nf3. White continues with Nbd2 and c3 and will play h3 and Bd3 on a solid setup.",
+      "arrows": [
+        "g7d4:red",
+        "f3d4",
+        "e3d4"
+      ],
+      "squares": [
+        "d4:yellow"
+      ]
+    },
+    "d4 d5 Bf4 h6": {
+      "text": "Black asks the bishop a question, but it already has a good diagonal. White continues with e3, and if ...g5 then Be5.",
+      "arrows": [
+        "h6g5"
+      ],
+      "squares": [
+        "g5:yellow"
+      ]
+    },
+    "d4 d5 Bf4 h6 e3 g5 Be5": {
+      "text": "...g5? weakens the kingside: the g-pawn has left the long diagonal, so Be5 attacks the rook on h8 at once. Black has to block with ...Nf6 or ...f6, and White comes out slightly ahead (about +0.9).",
+      "arrows": [
+        "e5h8:red"
+      ],
+      "squares": [
+        "h8:red"
+      ]
+    }
+  }
+}

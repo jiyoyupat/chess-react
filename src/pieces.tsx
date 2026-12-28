@@ -12,6 +12,8 @@ export const PIECES: PieceRenderObject = {}
 for (const [path, url] of Object.entries(urls)) {
   const type = path.match(/\/([wb][KQRBNP])\.svg$/)![1]
   PIECES[type] = () => (
-    <img src={url} alt="" draggable={false} style={{ width: '100%', height: '100%', display: 'block' }} />
+    <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <img src={url} alt="" draggable={false} style={{ width: '90%', height: '90%', display: 'block' }} />
+    </div>
   )
 }
