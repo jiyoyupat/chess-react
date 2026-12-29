@@ -39,6 +39,9 @@ export function Board(p: BoardProps) {
 
   // Right-click marks a square in red (like chess.com). The marks belong to one position and go away with it, or on any left click.
   const posKey = typeof p.position === 'string' ? p.position : JSON.stringify(p.position)
+  // Only the side to move can grab pieces (read from the FEN; the editor passes a piece map and may grab anything).
+  // Other pieces stay plain click targets, so clicking an enemy piece to capture it still works.
+  const turn = typeof p.position === 'string' ? p.position.split(' ')[1] : null
   const [marks, setMarks] = useState<{ pos: string; squares: string[] }>({ pos: posKey, squares: [] })
   const marked = marks.pos === posKey ? marks.squares : []
   const clearMarks = () => {
@@ -130,7 +133,9 @@ export function Board(p: BoardProps) {
             id: p.id,
             position: p.position,
             boardOrientation: p.flipped ? 'black' : 'white',
-            onPieceDrop: p.onPieceDrop,
+            onPieceDrop: (a) => (a.sourceSquare === a.targetSquare ? false : p.onPieceDrop(a)), // a click without moving: the piece just stays selected
+            canDragPiece: ({ piece }) => turn === null || piece.pieceType[0] === turn,
+            dragActivationDistance: 0, // the piece is grabbed (and follows the cursor) the moment the button goes down
             onPieceDrag: (a) => {
               clearMarks()
               p.onPieceDrag?.(a)
@@ -149,7 +154,7 @@ export function Board(p: BoardProps) {
             allowDragOffBoard: true,
             lightSquareStyle: { backgroundColor: '#ebecd0' },
             darkSquareStyle: { backgroundColor: '#739552' },
-            boardStyle: { borderRadius: 6, overflow: 'hidden', boxShadow: '0 4px 16px rgba(0, 0, 0, 0.4)' },
+            boardStyle: { borderRadius: 2, overflow: 'hidden', boxShadow: '0 4px 16px rgba(0, 0, 0, 0.4)' },
             lightSquareNotationStyle: { color: '#739552' },
             darkSquareNotationStyle: { color: '#ebecd0' },
             alphaNotationStyle: {
@@ -171,7 +176,9 @@ export function Board(p: BoardProps) {
             pieces: PIECES,
             dropSquareStyle: { boxShadow: 'inset 0 0 0 4px rgba(255, 255, 255, 0.6)' },
             showAnimations: p.animate,
-            animationDurationInMs: 360,
+            animationDurationInMs: 180,
+            draggingPieceStyle: { transform: 'scale(1.08)' },
+            draggingPieceGhostStyle: { opacity: 0.3 },
             allowDragging: p.allowDragging,
           }}
         />

@@ -89,13 +89,12 @@ export function useMoveSound(game: Chess, fen: string, player: Color) {
     plies.current = h.length
     if (!added) return
     const last = h[h.length - 1]
-    if (game.isCheckmate()) {
-      playGameEnd(last.color === player ? 'win' : 'loss')
-    } else if (game.isDraw()) {
-      playGameEnd('draw')
+    if (game.isCheckmate() || game.isDraw()) {
+      playGameEnd()
     } else {
       let kind: MoveSound = 'move'
       if (game.inCheck()) kind = 'check'
+      else if (last.promotion) kind = 'promote'
       else if (last.captured) kind = 'capture'
       else if (last.isKingsideCastle() || last.isQueensideCastle()) kind = 'castle'
       playMove(kind)

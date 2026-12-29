@@ -128,13 +128,13 @@ export function buildSquareStyles(o: {
     styles[t.square] = { ...styles[t.square], boxShadow: 'inset 0 0 0 4px rgba(255, 60, 60, 0.9)' }
   }
   if (o.selected) {
-    styles[o.selected] = { ...styles[o.selected], boxShadow: 'inset 0 0 0 4px rgba(255, 200, 0, 0.9)' }
+    styles[o.selected] = { ...styles[o.selected], backgroundColor: 'rgba(255, 255, 51, 0.5)' } // same tint as the last move
     for (const m of o.game.moves({ square: o.selected as Square, verbose: true })) {
       styles[m.to] = {
         ...styles[m.to],
         backgroundImage: m.captured
           ? 'radial-gradient(circle, transparent 58%, rgba(0, 0, 0, 0.3) 60%)'
-          : 'radial-gradient(circle, rgba(0, 0, 0, 0.3) 26%, transparent 28%)',
+          : 'radial-gradient(circle, rgba(0, 0, 0, 0.3) 17%, transparent 19%)',
       }
     }
   }
