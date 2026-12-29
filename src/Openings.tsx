@@ -3,7 +3,7 @@ import { Chess, type Square } from 'chess.js'
 import { Board } from './Board'
 import { useMoveSound, type EvalStore } from './hooks'
 import { REPERTOIRES, noteFor, type Tone } from './repertoire'
-import { buildSquareStyles, capturedPieces, dedupeArrows, keepInView, type Arrow } from './helpers'
+import { buildSquareStyles, capturedPieces, dedupeArrows, keepInView, type Arrow, type Color } from './helpers'
 import { LinePicker } from './LinePicker'
 import { Icon } from './icons'
 import { NoteText } from './NoteText'
@@ -36,7 +36,15 @@ function format(moves: string[], from: number, count: number): string {
     .join(' ')
 }
 
-export default function Openings({ store, active }: { store: EvalStore; active: boolean }) {
+export default function Openings({
+  store,
+  active,
+  onPlay,
+}: {
+  store: EvalStore
+  active: boolean
+  onPlay: (moves: string[], player: Color) => void
+}) {
   const { evals, analyze } = store
   const [id, setId] = useState(() => {
     const saved = localStorage.getItem('openingId')
@@ -493,6 +501,12 @@ export default function Openings({ store, active }: { store: EvalStore; active: 
                     </label>
                   </>
                 )}
+                <button
+                  onClick={() => onPlay(practice ? path : line.slice(0, ply), player)}
+                  title="Continue this position as a game against Stockfish"
+                >
+                  Play from here
+                </button>
               </div>
             </div>
             <div className="editor">

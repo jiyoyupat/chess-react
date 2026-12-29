@@ -4,7 +4,7 @@ import { Icon } from './icons'
 import { isMuted, setMuted } from './sound'
 import { ANALYSIS_LEVELS, useEvals } from './hooks'
 import type { Color } from './helpers'
-import Play from './Play'
+import Play, { type PlayRequest } from './Play'
 import Review, { type ReviewRequest } from './Review'
 import Train from './Train'
 import Openings from './Openings'
@@ -25,12 +25,18 @@ const TABS: { id: Tab; label: string }[] = [
 export default function App() {
   const [tab, setTab] = useState<Tab>('play')
   const [incoming, setIncoming] = useState<ReviewRequest | null>(null)
+  const [playIncoming, setPlayIncoming] = useState<PlayRequest | null>(null)
   const [mute, setMute] = useState(isMuted())
   const store = useEvals() // one analyzer and evaluation cache shared by all pages
 
   function sendToReview(pgn: string, player: Color) {
     setIncoming({ pgn, player, nonce: Date.now() })
     setTab('review')
+  }
+
+  function playFrom(moves: string[], player: Color) {
+    setPlayIncoming({ moves, player, nonce: Date.now() })
+    setTab('play')
   }
 
   // Pages stay mounted (just hidden) so switching tabs keeps the game, analysis and review in place.
@@ -74,7 +80,7 @@ export default function App() {
         </button>
       </header>
       <div hidden={tab !== 'play'}>
-        <Play store={store} active={tab === 'play'} onReview={sendToReview} />
+        <Play store={store} active={tab === 'play'} onReview={sendToReview} incoming={playIncoming} />
       </div>
       <div hidden={tab !== 'review'}>
         <Review store={store} active={tab === 'review'} incoming={incoming} />
@@ -83,7 +89,7 @@ export default function App() {
         <Train store={store} active={tab === 'train'} onReview={sendToReview} />
       </div>
       <div hidden={tab !== 'openings'}>
-        <Openings store={store} active={tab === 'openings'} />
+        <Openings store={store} active={tab === 'openings'} onPlay={playFrom} />
       </div>
       <div hidden={tab !== 'puzzles'}>
         <Puzzles active={tab === 'puzzles'} />

@@ -75,14 +75,18 @@ function editorFen(e: Editor): string {
   return `${rows.join('/')} ${e.turn} ${castling || '-'} - 0 1`
 }
 
+export type PlayRequest = { moves: string[]; player: Color; nonce: number }
+
 export default function Play({
   store,
   active,
   onReview,
+  incoming,
 }: {
   store: EvalStore
   active: boolean
   onReview: (pgn: string, player: Color) => void
+  incoming: PlayRequest | null
 }) {
   const { evals, evalsRef, analyze } = store
   const gameRef = useRef(new Chess())
@@ -208,17 +212,32 @@ export default function Play({
     else setSelected(null)
   }
 
-  function newGame(color: Color) {
-    gameRef.current = new Chess()
+  function startGame(g: Chess, color: Color) {
+    gameRef.current = g
     setCustom(false)
     setEditor(null)
     setRedoStack([])
     setSelected(null)
     setPendingPromo(null)
+    setHintFen(null)
     setPlayer(color)
     setFlip(false)
-    setFen(gameRef.current.fen())
+    setFen(g.fen())
   }
+
+  function newGame(color: Color) {
+    startGame(new Chess(), color)
+  }
+
+  // A game continued from the Openings tab: the moves so far are replayed, then you play on against Stockfish.
+  const handled = useRef(0)
+  useEffect(() => {
+    if (!incoming || incoming.nonce === handled.current) return
+    handled.current = incoming.nonce
+    const g = new Chess()
+    for (const san of incoming.moves) g.move(san)
+    startGame(g, incoming.player)
+  }, [incoming])
 
   function switchSide() {
     setPlayer(player === 'w' ? 'b' : 'w')
